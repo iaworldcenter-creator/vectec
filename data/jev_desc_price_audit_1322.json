@@ -1,0 +1,1024 @@
+{
+  "week": "1322",
+  "model": "typesafe/jev-1.13",
+  "flagged_prices_count": 81,
+  "flagged_prices": [
+    {
+      "sku": "B-MM000LOG77-B1",
+      "p_calc": 1649998.35,
+      "raw_price": 999999.0,
+      "h_flag": "m",
+      "conf": 0.98,
+      "cat": "diademas_headsets",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "Logitech Zone Vibe 100 - Auricular - tamaño completo. Bluetooth-inalámbrico-rosa"
+    },
+    {
+      "sku": "B-MM110JBL07-B1",
+      "p_calc": 1649998.35,
+      "raw_price": 999999.0,
+      "h_flag": "m",
+      "conf": 0.98,
+      "cat": "diademas_headsets",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "JBL TUNE 720BT - Auriculares con diadema con micro - tamaño completo. Bluetooth-inalámbrico-negro"
+    },
+    {
+      "sku": "B-MM115JBL51-B2",
+      "p_calc": 1649998.35,
+      "raw_price": 999999.0,
+      "h_flag": "m",
+      "conf": 0.98,
+      "cat": "bocinas_sonido",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "JBL - Headphones - Vibe Flex 2 TWS Black"
+    },
+    {
+      "sku": "B-MM123JBL03-B1",
+      "p_calc": 1649998.35,
+      "raw_price": 999999.0,
+      "h_flag": "m",
+      "conf": 0.98,
+      "cat": "bocinas_sonido",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "JBL TUNE - 530 - Headphones. Headband-Black"
+    },
+    {
+      "sku": "B-MM123JBL16-B1",
+      "p_calc": 1649998.35,
+      "raw_price": 999999.0,
+      "h_flag": "m",
+      "conf": 0.98,
+      "cat": "bocinas_sonido",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "JBL TUNE - 780 NC - Headphones. Headband-Black-Sonido JBL Pure Bass de alta- resolución con tecnología Spatial Sound- Cancelación de ruido a"
+    },
+    {
+      "sku": "B-MM123JBL03-B2",
+      "p_calc": 1649998.35,
+      "raw_price": 999999.0,
+      "h_flag": "m",
+      "conf": 0.98,
+      "cat": "bocinas_sonido",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "JBL TUNE - 530 - Headphones. Headband-Black"
+    },
+    {
+      "sku": "B-MM106JBX10-B2",
+      "p_calc": 1649998.35,
+      "raw_price": 999999.0,
+      "h_flag": "m",
+      "conf": 0.98,
+      "cat": "bocinas_sonido",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "JBL - Barra de sonido - Negra. JBLSB510BLKAM"
+    },
+    {
+      "sku": "B-MM106JBX11-B2",
+      "p_calc": 1649998.35,
+      "raw_price": 999999.0,
+      "h_flag": "m",
+      "conf": 0.98,
+      "cat": "bocinas_sonido",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "JBL - Barra de sonido - Negra. JBLSB550BLKAM"
+    },
+    {
+      "sku": "B-MM109JBL13-B1",
+      "p_calc": 1649998.35,
+      "raw_price": 999999.0,
+      "h_flag": "m",
+      "conf": 0.96,
+      "cat": "bocinas_sonido",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "JBL PartyBox Stage 320 - Altavoz de fiesta - para uso portátil. inalámbrico-Bluetooth-controlado por aplicación-240 vatios-2 vías-negro"
+    },
+    {
+      "sku": "B-MM109JBL13-B2",
+      "p_calc": 1649998.35,
+      "raw_price": 999999.0,
+      "h_flag": "m",
+      "conf": 0.96,
+      "cat": "bocinas_sonido",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "JBL PartyBox Stage 320 - Altavoz de fiesta - para uso portátil. inalámbrico-Bluetooth-controlado por aplicación-240 vatios-2 vías-negro"
+    },
+    {
+      "sku": "B-MM114JBL97-B1",
+      "p_calc": 1649998.35,
+      "raw_price": 999999.0,
+      "h_flag": "m",
+      "conf": 0.98,
+      "cat": "bocinas_sonido",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "JBL PartyBox - Party speaker - Black"
+    },
+    {
+      "sku": "B-MM114JBL37-B2",
+      "p_calc": 1649998.35,
+      "raw_price": 999999.0,
+      "h_flag": "m",
+      "conf": 0.98,
+      "cat": "bocinas_sonido",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "JBL Flip 7 - Altavoz - Bluetooth. Negro"
+    },
+    {
+      "sku": "B-MM115JBL45-B2",
+      "p_calc": 1649998.35,
+      "raw_price": 999999.0,
+      "h_flag": "m",
+      "conf": 0.96,
+      "cat": "bocinas_sonido",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "JBL PartyBox Encore Essential 2 - Altavoces - Negro. Up to 15 Hours of play time"
+    },
+    {
+      "sku": "B-MM114JBL97-B2",
+      "p_calc": 1649998.35,
+      "raw_price": 999999.0,
+      "h_flag": "m",
+      "conf": 0.96,
+      "cat": "bocinas_sonido",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "JBL PartyBox - Party speaker - Black"
+    },
+    {
+      "sku": "B-MM188JBL76-B2",
+      "p_calc": 1649998.35,
+      "raw_price": 999999.0,
+      "h_flag": "m",
+      "conf": 0.96,
+      "cat": "bocinas_sonido",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "JBL PartyBox 720 - Altavoz de fiesta - Negro. Sonido JBL Pro Sound superior-Espectáculo de luces futurista-Hasta 15 horas de reproducción-Ma"
+    },
+    {
+      "sku": "B-MM123JBL20-B1",
+      "p_calc": 1649998.35,
+      "raw_price": 999999.0,
+      "h_flag": "m",
+      "conf": 0.96,
+      "cat": "bocinas_sonido",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "JBL PartyBox 130 - Altavoz de fiesta"
+    },
+    {
+      "sku": "B-MM116JBL46-B1",
+      "p_calc": 1649998.35,
+      "raw_price": 999999.0,
+      "h_flag": "m",
+      "conf": 0.96,
+      "cat": "bocinas_sonido",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "JBL - Speaker - XTREME 5 Black"
+    },
+    {
+      "sku": "B-MM116JBL54-B2",
+      "p_calc": 1649998.35,
+      "raw_price": 999999.0,
+      "h_flag": "m",
+      "conf": 0.96,
+      "cat": "bocinas_sonido",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "JBL PartyBox - Party speaker - Encore 2 AI 2 negro. Adjust your presentation-Instant karaoke with EasySing AI"
+    },
+    {
+      "sku": "B-MM113JBL36-B2",
+      "p_calc": 1649998.35,
+      "raw_price": 999999.0,
+      "h_flag": "m",
+      "conf": 0.98,
+      "cat": "bocinas_sonido",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "JBL SB595 - Sound bar - Black"
+    },
+    {
+      "sku": "B-MM123JBL20-B2",
+      "p_calc": 1649998.35,
+      "raw_price": 999999.0,
+      "h_flag": "m",
+      "conf": 0.96,
+      "cat": "bocinas_sonido",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "JBL PartyBox 130 - Altavoz de fiesta"
+    },
+    {
+      "sku": "B-MM101HNK93-B1",
+      "p_calc": 1649998.35,
+      "raw_price": 999999.0,
+      "h_flag": "m",
+      "conf": 0.96,
+      "cat": "bocinas_sonido",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "Harman Kardon - Altavoz - Negro. Onyx studio 9-Bluetooth"
+    },
+    {
+      "sku": "B-MM116JBL68-B1",
+      "p_calc": 1649998.35,
+      "raw_price": 999999.0,
+      "h_flag": "m",
+      "conf": 0.98,
+      "cat": "bocinas_sonido",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "JBL - Speaker - Flip 7 Speaker Bluetooth White"
+    },
+    {
+      "sku": "B-CE001GOO06-B1",
+      "p_calc": 1649998.35,
+      "raw_price": 999999.0,
+      "h_flag": "m",
+      "conf": 0.98,
+      "cat": "smartphones_celulares",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "Google - 16 GB Pixel 10 Pro XL - Smartphone. 256 GB-Moonstone-Touch"
+    },
+    {
+      "sku": "B-CE001GOO02-B1",
+      "p_calc": 1649998.35,
+      "raw_price": 999999.0,
+      "h_flag": "m",
+      "conf": 0.98,
+      "cat": "smartphones_celulares",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "Google - 16 GB Pixel 10 Pro XL - Smartphone. 512 GB-Obsidian-Touch"
+    },
+    {
+      "sku": "B-PT001EPS09-B2",
+      "p_calc": 1649998.35,
+      "raw_price": 999999.0,
+      "h_flag": "m",
+      "conf": 0.96,
+      "cat": "punto_de_venta",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "Epson - Miniprinter OmniLink TM-T88V-DT - Termica 80mm. Intel Atom 4GB RAM Windows Embedded-Conexion in, Ethernet, Wireless-N ( opcional ), "
+    },
+    {
+      "sku": "B-MM724EPS52-B2",
+      "p_calc": 1649998.35,
+      "raw_price": 999999.0,
+      "h_flag": "m",
+      "conf": 0.94,
+      "cat": "proyectores_presentacion",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "Epson - PowerLite X49 - 1024 x 768. 4:3-Portable-3,600 Lumenes"
+    },
+    {
+      "sku": "B-AS151BRO30-B1",
+      "p_calc": 1649998.35,
+      "raw_price": 999999.0,
+      "h_flag": "m",
+      "conf": 0.98,
+      "cat": "tintas_cartuchos",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "Brother BT5001M - Súper Alto Rendimiento - magenta. original-recarga de tinta-para Brother DCP-T300, DCP-T820DW, MFC-T800W"
+    },
+    {
+      "sku": "A-DDUHPE1140",
+      "p_calc": 652576.74,
+      "raw_price": 20282.105263157897,
+      "h_flag": "usd",
+      "conf": 0.82,
+      "cat": "discos_duros_hdd_internos",
+      "buckets": [
+        "precio_alto_sin_m",
+        "precio_alto_general"
+      ],
+      "desc": "HPE SSD (P40505-B21) 3.84TB SATA 6G Mixed Used SFF (2.5in) SCC 3 Years Wty Digitally Signed Firmware."
+    },
+    {
+      "sku": "A-MEMHPE500",
+      "p_calc": 629952.63,
+      "raw_price": 19578.947368421053,
+      "h_flag": "usd",
+      "conf": 0.72,
+      "cat": "memorias_ram_servidor",
+      "buckets": [
+        "precio_alto_sin_m",
+        "precio_alto_general"
+      ],
+      "desc": "Memory RAM HPE (P43331-K21) 64 GB (1 x 64 GB) rango dual x4 DDR5-4800 CAS-40-39-39 EC8 para Servidor HPE."
+    },
+    {
+      "sku": "A-DDUHPE1190",
+      "p_calc": 319176.0,
+      "raw_price": 9920.0,
+      "h_flag": "usd",
+      "conf": 0.76,
+      "cat": "discos_duros_hdd_internos",
+      "buckets": [
+        "precio_alto_sin_m",
+        "precio_alto_general"
+      ],
+      "desc": "HPE SSD (P40511-B21) 1.92TB SATA 6G Mixed Used SFF (2.5in) SCC 3 Years Wty Digitally Signed Firmware."
+    },
+    {
+      "sku": "A-MEMHPE490",
+      "p_calc": 307118.84,
+      "raw_price": 9545.263157894737,
+      "h_flag": "usd",
+      "conf": 0.66,
+      "cat": "memorias_ram_servidor",
+      "buckets": [
+        "precio_alto_sin_m",
+        "precio_alto_general"
+      ],
+      "desc": "Memoria RAM HPE (P43328-K21) 32 GB (1 x 32 GB) rango dual x8 DDR5-4800 CAS-40-39-39 EC8 para Servidor HPE."
+    },
+    {
+      "sku": "A-DDUHPE1210",
+      "p_calc": 275401.07,
+      "raw_price": 8559.473684210527,
+      "h_flag": "usd",
+      "conf": 0.62,
+      "cat": "discos_duros_hdd_internos",
+      "buckets": [
+        "precio_alto_sin_m",
+        "precio_alto_general"
+      ],
+      "desc": "Disco Duro HPE SSD MSA 1.92 TB SAS 12G (R0Q47A) lectura intensiva SFF (2.5 pulg.). 3 años de garantía."
+    },
+    {
+      "sku": "A-DDUHPE1050",
+      "p_calc": 178960.74,
+      "raw_price": 5562.105263157895,
+      "h_flag": "usd",
+      "conf": 0.66,
+      "cat": "discos_duros_hdd_internos",
+      "buckets": [
+        "precio_alto_sin_m"
+      ],
+      "desc": "Disco Duro HPE (P37009-B21) 960GB SAS 12G Mixed Use LFF (3.5in) Low Profile Carrier Value Multi Vendor SSD."
+    },
+    {
+      "sku": "A-MEMHPE570",
+      "p_calc": 171891.44,
+      "raw_price": 5342.391304347826,
+      "h_flag": "usd",
+      "conf": 0.66,
+      "cat": "memorias_ram_servidor",
+      "buckets": [
+        "precio_alto_sin_m"
+      ],
+      "desc": "Memoria RAM HPE 32GB (P64706-B21) Dual Rank x8 DDR5-5600 CAS-46-45-45 EC8 Registered. 1 año de garantia."
+    },
+    {
+      "sku": "A-DDUHPE1110",
+      "p_calc": 166632.63,
+      "raw_price": 5178.9473684210525,
+      "h_flag": "usd",
+      "conf": 0.76,
+      "cat": "discos_duros_hdd_internos",
+      "buckets": [
+        "precio_alto_sin_m"
+      ],
+      "desc": "HPE SSD (P40502-B21) 480GB SATA 6G Mixed Used SFF (2.5in) SCC 3 Years Wty Digitally Signed Firmware."
+    },
+    {
+      "sku": "A-MEMHPE480",
+      "p_calc": 164194.1,
+      "raw_price": 5103.1578947368425,
+      "h_flag": "usd",
+      "conf": 0.62,
+      "cat": "memorias_ram_servidor",
+      "buckets": [
+        "precio_alto_sin_m"
+      ],
+      "desc": "Memoria RAM HPE (P43322-B21) 16 GB (1 x 16GB) rango único x8 DDR5-4800 CAS-40-39-39 EC8 para Servidor HPE."
+    },
+    {
+      "sku": "A-DDUHPE1130",
+      "p_calc": 154778.68,
+      "raw_price": 4810.526315789474,
+      "h_flag": "usd",
+      "conf": 0.68,
+      "cat": "discos_duros_hdd_internos",
+      "buckets": [
+        "precio_alto_sin_m"
+      ],
+      "desc": "HPE SSD (P40504-B21) 1.92TB SATA 6G Mixed Used SFF (2.5in) SCC 3 Years Wty Digitally Signed Firmware."
+    },
+    {
+      "sku": "A-DDUHPE1320",
+      "p_calc": 151053.16,
+      "raw_price": 4694.736842105263,
+      "h_flag": "usd",
+      "conf": 0.64,
+      "cat": "discos_duros_hdd_internos",
+      "buckets": [
+        "precio_alto_sin_m"
+      ],
+      "desc": "Disco Duro HPE (P40497-B21) 480GB SSD SATA 6G Read Intensive SFF (2.5in) Basic Carrier."
+    },
+    {
+      "sku": "A-DDUHPE1100",
+      "p_calc": 137505.79,
+      "raw_price": 4273.684210526316,
+      "h_flag": "usd",
+      "conf": 0.6,
+      "cat": "discos_duros_hdd_internos",
+      "buckets": [
+        "precio_alto_sin_m"
+      ],
+      "desc": "HPE SSD (P47808-B21) 960GB SATA 6G RI LFF (3.5in) SCC 3 Years Wty Digitally Signed Firmware."
+    },
+    {
+      "sku": "A-ACCMTD270",
+      "p_calc": 135764.51,
+      "raw_price": 4219.565217391304,
+      "h_flag": "usd",
+      "conf": 0.6,
+      "cat": "monitores_pantallas",
+      "buckets": [
+        "precio_alto_sin_m"
+      ],
+      "desc": "Pantalla interactiva JC touch led 75\", 10 toques, disponible con Windows, Android o sistema dual. Cristal Templado anti Reflejos JCT-75K"
+    },
+    {
+      "sku": "A-MEMHPE530",
+      "p_calc": 123384.13,
+      "raw_price": 3834.782608695652,
+      "h_flag": "usd",
+      "conf": 0.76,
+      "cat": "memorias_ram_servidor",
+      "buckets": [
+        "precio_alto_sin_m"
+      ],
+      "desc": "Memoria RAM HPE (P64336-B21) 16GB (1x16GB) Single Rank x8 DDR5-4800 CAS-40-39-39 Unbuffered Standard Memory."
+    },
+    {
+      "sku": "A-MEMLEN460",
+      "p_calc": 110072.37,
+      "raw_price": 3421.0526315789475,
+      "h_flag": "usd",
+      "conf": 0.62,
+      "cat": "memorias_ram_servidor",
+      "buckets": [
+        "precio_alto_sin_m"
+      ],
+      "desc": "Memoria Ram Lenovo ThinkSystem (4X77A90965) 32GB TruDDR5 6400MHz (2Rx8) ECC RDIMM. Compatible solo con ST50V3 y SR250 V3."
+    },
+    {
+      "sku": "A-DDUKGT2300",
+      "p_calc": 106576.11,
+      "raw_price": 3312.3888888888887,
+      "h_flag": "usd",
+      "conf": 0.78,
+      "cat": "ssds_m2_nvme",
+      "buckets": [
+        "precio_alto_sin_m"
+      ],
+      "desc": "SSD DC600M 2.5 KINGSTON 7680GB SEDC600M/7680G"
+    },
+    {
+      "sku": "A-DDUHPE1430",
+      "p_calc": 99613.8,
+      "raw_price": 3096.0,
+      "h_flag": "usd",
+      "conf": 0.8,
+      "cat": "discos_duros_hdd_internos",
+      "buckets": [
+        "precio_alto_sin_m"
+      ],
+      "desc": "Disco Duro HPE (881787-B21) 12TB SATA 6G Business Critical 7.2K LFF. 1 año de garantía."
+    },
+    {
+      "sku": "A-DDUHPE1120",
+      "p_calc": 91783.42,
+      "raw_price": 2852.631578947369,
+      "h_flag": "usd",
+      "conf": 0.86,
+      "cat": "discos_duros_hdd_internos",
+      "buckets": [
+        "precio_alto_sin_m"
+      ],
+      "desc": "HPE SSD (P40503-B21) 960GB SATA 6G Mixed Used SFF (2.5in) SCC 3 Years Wty Digitally Signed Firmware."
+    },
+    {
+      "sku": "A-DDUHPE1290",
+      "p_calc": 91309.26,
+      "raw_price": 2837.8947368421054,
+      "h_flag": "usd",
+      "conf": 0.72,
+      "cat": "ssds_m2_nvme",
+      "buckets": [
+        "precio_alto_sin_m"
+      ],
+      "desc": "Disco duro SSD HPE (P47818-H21) 480 GB SATA 6G lectura intensiva M.2. IOPS de lectura:\nIOPs de lectura aleatoria (4 KiB, Q = 16) = 65 000 IO"
+    },
+    {
+      "sku": "A-ACCMTD220",
+      "p_calc": 83899.81,
+      "raw_price": 2607.608695652174,
+      "h_flag": "usd",
+      "conf": 0.74,
+      "cat": "accesorios_perifericos",
+      "buckets": [
+        "precio_alto_sin_m",
+        "acc_hardware_posible"
+      ],
+      "desc": "Soporte motorizado para pantalla interactiva JC touch JC-SMPIT"
+    },
+    {
+      "sku": "A-DDULEN1090",
+      "p_calc": 76974.11,
+      "raw_price": 2392.357894736842,
+      "h_flag": "usd",
+      "conf": 0.7,
+      "cat": "discos_duros_hdd_internos",
+      "buckets": [
+        "precio_alto_sin_m"
+      ],
+      "desc": "Disco Duro Lenovo ThinkSystem SFF/2.5\" (4XB7A90875) 1.92TB Read Intensive SATA 6Gb HS SSD v2. No tiene soporte para SED (Self-Encrypting Dri"
+    },
+    {
+      "sku": "A-DDUHPE1340",
+      "p_calc": 70486.96,
+      "raw_price": 2190.736842105263,
+      "h_flag": "usd",
+      "conf": 0.8,
+      "cat": "discos_duros_hdd_internos",
+      "buckets": [
+        "precio_alto_sin_m"
+      ],
+      "desc": "Disco Duro HPE (834028-B21) 8TB SATA 6G Business Critical 7.2K LFF. 1 año de garantía."
+    },
+    {
+      "sku": "A-DDUKGT2340",
+      "p_calc": 67622.91,
+      "raw_price": 2101.722222222222,
+      "h_flag": "usd",
+      "conf": 0.7,
+      "cat": "ssds_m2_nvme",
+      "buckets": [
+        "precio_alto_sin_m"
+      ],
+      "desc": "SSD DC600M 2.5 KINGSTON 3840GB SEDC600M/3840G"
+    },
+    {
+      "sku": "A-MEMKGN4580",
+      "p_calc": 66463.9,
+      "raw_price": 2065.7000000000003,
+      "h_flag": "usd",
+      "conf": 0.8,
+      "cat": "memorias_ram_pc",
+      "buckets": [
+        "precio_alto_sin_m"
+      ],
+      "desc": "Memoria KINGSTON 128GB 5200MT/s DDR5 CL40 DIMM (Kit of 4) FURY Beast Black XMP KF552C40BBK4-128"
+    },
+    {
+      "sku": "A-MEMLEN420",
+      "p_calc": 52360.58,
+      "raw_price": 1627.3684210526317,
+      "h_flag": "usd",
+      "conf": 0.78,
+      "cat": "memorias_ram_servidor",
+      "buckets": [
+        "precio_alto_sin_m"
+      ],
+      "desc": "Memoria Lenovo ThinkSystem (4X77A93556) ThinkSystem 16GB TruDDR5 5600MHz (1Rx8) ECC UDIMM-A ST45V3, 1 año de garantía, Compatible con SERLEN"
+    },
+    {
+      "sku": "A-MEMXFN020",
+      "p_calc": 45552.95,
+      "raw_price": 1415.787234042553,
+      "h_flag": "usd",
+      "conf": 0.66,
+      "cat": "memorias_ram_servidor",
+      "buckets": [
+        "precio_alto_sin_m"
+      ],
+      "desc": "Memoria marca XFUSION (0251Y325), 32 GB DDR5 6400MHz (2Rx8) ECC RDIMM, de 288 pines, 1 año de garantía, Compatible con SERVIDORES XFUSION."
+    },
+    {
+      "sku": "A-MEMKGN5840",
+      "p_calc": 42655.04,
+      "raw_price": 1325.72,
+      "h_flag": "usd",
+      "conf": 0.62,
+      "cat": "memorias_ram_servidor",
+      "buckets": [
+        "precio_alto_sin_m"
+      ],
+      "desc": "Memoria Kingston Propietaria 32GB DDR5 5600MT/s ECC Registered DIMM CL46 2RX8 1.1V 288-pin 16Gbit KTL-TS556D8-32G"
+    },
+    {
+      "sku": "A-MEMKGN5740",
+      "p_calc": 42655.04,
+      "raw_price": 1325.72,
+      "h_flag": "usd",
+      "conf": 0.72,
+      "cat": "memorias_ram_servidor",
+      "buckets": [
+        "precio_alto_sin_m"
+      ],
+      "desc": "Memoria Kingston Propietaria 32GB DDR5 5600MT/s Non-ECC Unbuffered DIMM CL46 1RX16 1.1V 288-pin 16Gbit KTH-PL556D8-32G"
+    },
+    {
+      "sku": "A-MEMKGN5810",
+      "p_calc": 42452.97,
+      "raw_price": 1319.4395604395604,
+      "h_flag": "usd",
+      "conf": 0.66,
+      "cat": "memorias_ram_servidor",
+      "buckets": [
+        "precio_alto_sin_m"
+      ],
+      "desc": "Memoria Kingston Propietaria 32GB DDR5 5600MT/s ECC Registered DIMM CL46 2RX8 1.1V 288-pin 16Gbit KTD-PE556D8-32G"
+    },
+    {
+      "sku": "A-MEMKGN5790",
+      "p_calc": 42427.57,
+      "raw_price": 1318.65,
+      "h_flag": "usd",
+      "conf": 0.66,
+      "cat": "memorias_ram_servidor",
+      "buckets": [
+        "precio_alto_sin_m"
+      ],
+      "desc": "Memoria Kingston Propietaria 32GB DDR5 5600MT/s ECC Unbuffered DIMM CL46 2RX8 1.1V 288-pin 16Gbit KTH-PL556E-32G"
+    },
+    {
+      "sku": "A-ACCQIA450",
+      "p_calc": 40964.14,
+      "raw_price": 1273.1666666666665,
+      "h_flag": "usd",
+      "conf": 0.6,
+      "cat": "monitores_pantallas",
+      "buckets": [
+        "precio_alto_sin_m"
+      ],
+      "desc": "Qian Tótem Interactivo Touch 55\", 4K Ultra HD, Android 11, 4GB RAM, 32GB eMMC - Modelo: QOI-A55TC Equipado con el procesador CPU rockchip 35"
+    },
+    {
+      "sku": "A-MEMTRD160",
+      "p_calc": 39224.18,
+      "raw_price": 1219.088888888889,
+      "h_flag": "usd",
+      "conf": 0.74,
+      "cat": "memorias_ram_servidor",
+      "buckets": [
+        "precio_alto_sin_m"
+      ],
+      "desc": "Synology D4ES03-16G Memoria RAM especializada para NAS Synology Compatible con Synology DS1825+, DS1525+, DS925+, DS725+."
+    },
+    {
+      "sku": "A-MEMLEN450",
+      "p_calc": 38580.53,
+      "raw_price": 1199.084210526316,
+      "h_flag": "usd",
+      "conf": 0.76,
+      "cat": "memorias_ram_servidor",
+      "buckets": [
+        "precio_alto_sin_m"
+      ],
+      "desc": "Memoria Ram Lenovo ThinkSystem (4X77A99751) 16GB TruDDR5 5600MHz (1Rx8) ECC UDIMM. Compatible solo con ST50V3 y SR250 V3."
+    },
+    {
+      "sku": "A-DDUKGT2330",
+      "p_calc": 36698.81,
+      "raw_price": 1140.6,
+      "h_flag": "usd",
+      "conf": 0.62,
+      "cat": "ssds_m2_nvme",
+      "buckets": [
+        "precio_alto_sin_m"
+      ],
+      "desc": "SSD DC600M 2.5 KINGSTON 1920GB SEDC600M/1920G"
+    },
+    {
+      "sku": "A-ACCRBT9410",
+      "p_calc": 34125.0,
+      "raw_price": 1060.6060606060605,
+      "h_flag": "usd",
+      "conf": 0.7,
+      "cat": "accesorios_perifericos",
+      "buckets": [
+        "precio_alto_sin_m"
+      ],
+      "desc": "ESTACIÓN DE CARGA USB-C Y USB-A DE 900W CON 30 PUERTOS (6008324), Brobotix Nuevo Gabinete de Carga BRobotix® diseñado para instituciones edu"
+    },
+    {
+      "sku": "A-ACCMTD330",
+      "p_calc": 31475.54,
+      "raw_price": 978.2608695652174,
+      "h_flag": "usd",
+      "conf": 0.88,
+      "cat": "accesorios_perifericos",
+      "buckets": [
+        "precio_alto_sin_m"
+      ],
+      "desc": "Magic Mirror Ram 2 GB ROM 8GB , conectividad bluetooth 4.0, versión Android. Display 21.5\" JC-MIRROR"
+    },
+    {
+      "sku": "A-ACCMTD560",
+      "p_calc": 31475.54,
+      "raw_price": 978.2608695652174,
+      "h_flag": "usd",
+      "conf": 0.74,
+      "cat": "accesorios_perifericos",
+      "buckets": [
+        "precio_alto_sin_m"
+      ],
+      "desc": "Soporte universal motorizado Multimedia, Modelo CMMOT300 para proyector, medida de 3 mts. soporta 20 kg (botonera y c.r.inalámbrico)."
+    },
+    {
+      "sku": "A-ACCMTD290",
+      "p_calc": 25517.57,
+      "raw_price": 793.0869565217391,
+      "h_flag": "usd",
+      "conf": 0.62,
+      "cat": "mini_pcs_nuc",
+      "buckets": [
+        "acc_hardware_posible"
+      ],
+      "desc": "OPS para pantalla interactiva JC touch version I5, 4GB RAM, 500 GB disco duro JC-OPS"
+    },
+    {
+      "sku": "A-ACCMTD210",
+      "p_calc": 13989.13,
+      "raw_price": 434.78260869565213,
+      "h_flag": "usd",
+      "conf": 0.66,
+      "cat": "accesorios_perifericos",
+      "buckets": [
+        "acc_hardware_posible"
+      ],
+      "desc": "Soporte movible para pantalla interactiva JC touch JC-SUPIT"
+    },
+    {
+      "sku": "A-ACCLXM720",
+      "p_calc": 11974.05,
+      "raw_price": 372.1538461538462,
+      "h_flag": "usd",
+      "conf": 0.8,
+      "cat": "accesorios_perifericos",
+      "buckets": [
+        "acc_hardware_posible"
+      ],
+      "desc": "Soporte de impresora Lexmark 40C2300 La altura de la estantería en el soporte ajustable puede variar de un mínimo de 161 mm (6,33 pulgadas) "
+    },
+    {
+      "sku": "A-ACCPCM1940",
+      "p_calc": 5899.36,
+      "raw_price": 183.35227272727272,
+      "h_flag": "usd",
+      "conf": 0.6,
+      "cat": "etiquetas_ribbons",
+      "buckets": [
+        "ct_nuevo_1322"
+      ],
+      "desc": "Etiqueta Termica Directa 05846B0003A R/1000 102X51MM"
+    },
+    {
+      "sku": "A-MEMKGN5320",
+      "p_calc": 3102.86,
+      "raw_price": 96.4367816091954,
+      "h_flag": "usd",
+      "conf": 0.7,
+      "cat": "tarjetas_microsd",
+      "buckets": [
+        "oscilacion_extrema"
+      ],
+      "desc": "Micro Endurance 256GB Kingston SDCE/256GB"
+    },
+    {
+      "sku": "A-ACCPCM1960",
+      "p_calc": 2837.25,
+      "raw_price": 88.18181818181817,
+      "h_flag": "usd",
+      "conf": 0.7,
+      "cat": "etiquetas_ribbons",
+      "buckets": [
+        "ct_nuevo_1322"
+      ],
+      "desc": "Etiqueta Laser PL5164100 4 X 3 1/3 C/100"
+    },
+    {
+      "sku": "A-ACCPCM1950",
+      "p_calc": 2837.25,
+      "raw_price": 88.18181818181817,
+      "h_flag": "usd",
+      "conf": 0.84,
+      "cat": "etiquetas_ribbons",
+      "buckets": [
+        "ct_nuevo_1322"
+      ],
+      "desc": "Etiqueta Laser PL5165100 8 1/2 X 11 C/100"
+    },
+    {
+      "sku": "A-ACCHPE4560",
+      "p_calc": 2701.01,
+      "raw_price": 83.94736842105263,
+      "h_flag": "usd",
+      "conf": 0.6,
+      "cat": "accesorios_perifericos",
+      "buckets": [
+        "ct_nuevo_1322"
+      ],
+      "desc": "HPE ProLiant DL380 2U Standard Heat Sink Kit El disipador HPE P49145-B21 es un sistema de enfriamiento de alto rendimiento diseñado para la "
+    },
+    {
+      "sku": "A-MEMHPE470",
+      "p_calc": 1761.16,
+      "raw_price": 54.73684210526316,
+      "h_flag": "usd",
+      "conf": 0.7,
+      "cat": "memorias_ram_servidor",
+      "buckets": [
+        "memoria_en_accesorios"
+      ],
+      "desc": "Kit en blanco HPE (P07818-B21) para espacios de memoria sin ocupar DDR4 DIMM. Para servidores HPE."
+    },
+    {
+      "sku": "A-ACCSYB080",
+      "p_calc": 1038.74,
+      "raw_price": 32.28409090909091,
+      "h_flag": "usd",
+      "conf": 0.66,
+      "cat": "cargadores_baterias_powerbanks",
+      "buckets": [
+        "ct_nuevo_1322"
+      ],
+      "desc": "Batería de ion de litio (Li-Ion) de 7.4 V, 2500 mAh. Para impresora Urovo K329 (ACC-K329-5)"
+    },
+    {
+      "sku": "A-CABITL1350",
+      "p_calc": 706.43,
+      "raw_price": 21.956043956043956,
+      "h_flag": "usd",
+      "conf": 0.76,
+      "cat": "cables_adaptadores",
+      "buckets": [
+        "residual_hardware_en_accesorios"
+      ],
+      "desc": "Extensor de línea USB (179300) Extiende la distancia de cualquier dispoitivo USB hasta 60 m por medio de cable UTP. Compatible con Windows y"
+    },
+    {
+      "sku": "B-AB300KLX34",
+      "p_calc": 0.0,
+      "raw_price": 0.0,
+      "h_flag": "m",
+      "conf": 0.92,
+      "cat": "cables_adaptadores",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "Klip Xtreme - USB cable - Apple Lightning / Micro-USB Type B. 4 pin USB Type A-1 m-Black-2in1 Braided"
+    },
+    {
+      "sku": "B-MM110KLX31",
+      "p_calc": 0.0,
+      "raw_price": 0.0,
+      "h_flag": "m",
+      "conf": 0.96,
+      "cat": "diademas_headsets",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "Klip Xtreme - Headset - Bluetooth Sport Blk"
+    },
+    {
+      "sku": "B-MM111KLX78",
+      "p_calc": 0.0,
+      "raw_price": 0.0,
+      "h_flag": "m",
+      "conf": 0.96,
+      "cat": "diademas_headsets",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "Klip Xtreme - KTE-007WH - True wireless earphones. Para Home audio / Para Portable electronics / Para Tablet / Para Cellular phone-Wireless-"
+    },
+    {
+      "sku": "B-MM111KLX79",
+      "p_calc": 0.0,
+      "raw_price": 0.0,
+      "h_flag": "m",
+      "conf": 0.94,
+      "cat": "diademas_headsets",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "Klip Xtreme - KTE-007BL - True wireless earphones. Para Home audio / Para Portable electronics / Para Tablet / Para Cellular phone-Wireless-"
+    },
+    {
+      "sku": "B-NW999HPS51",
+      "p_calc": 0.0,
+      "raw_price": 0.0,
+      "h_flag": "m",
+      "conf": 0.9,
+      "cat": "servidores_enterprise",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "HPE Installation Service - Instalación / configuración - para ProLiant DL385p Gen8 Storage"
+    },
+    {
+      "sku": "B-100020525",
+      "p_calc": 0.0,
+      "raw_price": 0.0,
+      "h_flag": "m",
+      "conf": 0.9,
+      "cat": "accesorios_perifericos",
+      "buckets": [
+        "intcomex_outlier_precio"
+      ],
+      "desc": "Epson - Black Magenta Ink for C8000 SJ"
+    }
+  ],
+  "flagged_descs_count": 6,
+  "flagged_descs": [
+    {
+      "sku": "A-ACCLXM720",
+      "conf": 0.68,
+      "len": 222,
+      "desc": "Soporte de impresora Lexmark 40C2300 La altura de la estantería en el soporte ajustable puede variar de un mínimo de 161 mm (6,33 pulgadas) desde el piso a un máximo de 519 mm (20,45 pulgadas) con 10 ranuras para bandejas."
+    },
+    {
+      "sku": "A-ACCPCM1950",
+      "conf": 0.66,
+      "len": 41,
+      "desc": "Etiqueta Laser PL5165100 8 1/2 X 11 C/100"
+    },
+    {
+      "sku": "A-ACCNCB1160",
+      "conf": 0.84,
+      "len": 115,
+      "desc": "Base para Headset Marca NACEB; Eliminación RGB 5 modos; Interface 1 x 3.mm 2 x USB 2.0, Cable 1.5M, Modelo: NA-0952"
+    },
+    {
+      "sku": "B-100002150",
+      "conf": 0.9,
+      "len": 13,
+      "desc": "RAM - Soporte"
+    },
+    {
+      "sku": "B-AW250NXT09",
+      "conf": 0.98,
+      "len": 23,
+      "desc": "Nexxt Solutions - Nexxt"
+    },
+    {
+      "sku": "B-AW250NXT05",
+      "conf": 0.98,
+      "len": 23,
+      "desc": "Nexxt Solutions - Nexxt"
+    }
+  ]
+}

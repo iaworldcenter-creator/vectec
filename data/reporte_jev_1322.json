@@ -1,0 +1,15 @@
+{
+  "week": "1322",
+  "model": "typesafe/jev-1.13",
+  "elapsed_sec": 749.58,
+  "ct_valid_count": 16342,
+  "intcomex_valid_count": 1319,
+  "jev_audited_count": 822,
+  "jev_ok_count": 822,
+  "jev_error_count": 0,
+  "overrides_applied_count": 16,
+  "blocked_overrides_count": 0,
+  "blocked_overrides_sample": [],
+  "flagged_prices_count": 81,
+  "flagged_descs_count": 6
+}

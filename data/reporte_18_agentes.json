@@ -1,0 +1,150 @@
+{
+  "failed_agents": 0,
+  "agents": [
+    {
+      "agent": "01-procesadores-cpus",
+      "status": "PASS",
+      "departments": 1,
+      "checked_items": 100,
+      "issues_count": 0,
+      "issues": []
+    },
+    {
+      "agent": "02-tarjetas-madre",
+      "status": "PASS",
+      "departments": 1,
+      "checked_items": 108,
+      "issues_count": 0,
+      "issues": []
+    },
+    {
+      "agent": "03-memorias-ram-pc-laptop",
+      "status": "PASS",
+      "departments": 3,
+      "checked_items": 150,
+      "issues_count": 0,
+      "issues": []
+    },
+    {
+      "agent": "04-almacenamiento-ssds-nvme",
+      "status": "PASS",
+      "departments": 5,
+      "checked_items": 562,
+      "issues_count": 0,
+      "issues": []
+    },
+    {
+      "agent": "05-tarjetas-video-gpus",
+      "status": "PASS",
+      "departments": 1,
+      "checked_items": 54,
+      "issues_count": 0,
+      "issues": []
+    },
+    {
+      "agent": "06-fuentes-poder-gabinetes",
+      "status": "PASS",
+      "departments": 2,
+      "checked_items": 338,
+      "issues_count": 0,
+      "issues": []
+    },
+    {
+      "agent": "07-enfriamiento-disipadores",
+      "status": "PASS",
+      "departments": 1,
+      "checked_items": 220,
+      "issues_count": 0,
+      "issues": []
+    },
+    {
+      "agent": "08-laptops-portatiles",
+      "status": "PASS",
+      "departments": 7,
+      "checked_items": 942,
+      "issues_count": 0,
+      "issues": []
+    },
+    {
+      "agent": "09-monitores-pantallas",
+      "status": "PASS",
+      "departments": 3,
+      "checked_items": 1197,
+      "issues_count": 0,
+      "issues": []
+    },
+    {
+      "agent": "10-redes-switches-routers",
+      "status": "PASS",
+      "departments": 6,
+      "checked_items": 1538,
+      "issues_count": 0,
+      "issues": []
+    },
+    {
+      "agent": "11-impresoras-tintas-toners",
+      "status": "PASS",
+      "departments": 6,
+      "checked_items": 2521,
+      "issues_count": 0,
+      "issues": []
+    },
+    {
+      "agent": "12-seguridad-cctv-biometricos",
+      "status": "PASS",
+      "departments": 4,
+      "checked_items": 851,
+      "issues_count": 0,
+      "issues": []
+    },
+    {
+      "agent": "13-accesorios-teclados-mouse",
+      "status": "PASS",
+      "departments": 16,
+      "checked_items": 5704,
+      "issues_count": 0,
+      "issues": []
+    },
+    {
+      "agent": "14-punto-de-venta-scanners",
+      "status": "PASS",
+      "departments": 1,
+      "checked_items": 699,
+      "issues_count": 0,
+      "issues": []
+    },
+    {
+      "agent": "15-servidores-racks-enterprise",
+      "status": "PASS",
+      "departments": 2,
+      "checked_items": 325,
+      "issues_count": 0,
+      "issues": []
+    },
+    {
+      "agent": "16-energia-ups-reguladores",
+      "status": "PASS",
+      "departments": 3,
+      "checked_items": 1207,
+      "issues_count": 0,
+      "issues": []
+    },
+    {
+      "agent": "17-ensambles-turnkey-vectec",
+      "status": "PASS",
+      "departments": 5,
+      "checked_items": 1119,
+      "issues_count": 0,
+      "issues": []
+    },
+    {
+      "agent": "18-cruce-intcomex-y-cuarentena",
+      "status": "PASS",
+      "departments": 67,
+      "checked_items": 18548,
+      "quarantined_total": 913,
+      "issues_count": 0,
+      "issues": []
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "A-ACPUBI170": {
+    "cat": "routers_access_points",
+    "local_cat": "accesorios_perifericos",
+    "confidence": 0.83,
+    "buckets": [
+      "residual_hardware_en_accesorios"
+    ],
+    "desc": "Ubiquiti Access Point LOCOM5, CPE inalámbrico para exteriores MIMO 2x2. Frecuencia en la que opera 5Ghz. Cuenta con una antena inter-constru"
+  },
+  "A-ACPMIM040": {
+    "cat": "routers_access_points",
+    "local_cat": "accesorios_perifericos",
+    "confidence": 0.94,
+    "buckets": [
+      "residual_hardware_en_accesorios"
+    ],
+    "desc": "Punto de Acceso A5X, 4.9-6.4 GHz, Conectorizado, MU-MIMO 2X2, hasta 64 usuarios concurrentes, 700 Mbps, conectores SMA-hembra, Adaptación al"
+  },
+  "A-ACPMIM050": {
+    "cat": "routers_access_points",
+    "local_cat": "accesorios_perifericos",
+    "confidence": 0.81,
+    "buckets": [
+      "precio_alto_sin_m",
+      "residual_hardware_en_accesorios"
+    ],
+    "desc": "Punto de acceso MU-MIMO 8x8 A6X-AP, Capacidad de hasta 7 Gbps, Antena integrada de 24 dBi, Ángulo de apertura de 90°, Punto-Multipunto, 2 pu"
+  },
+  "A-ACPNET020": {
+    "cat": "routers_access_points",
+    "local_cat": "accesorios_perifericos",
+    "confidence": 0.8,
+    "buckets": [
+      "residual_hardware_en_accesorios"
+    ],
+    "desc": "E3 AC1200 Extensor de rango WiFi inalámbrico de doble banda, con botón WPS de un solo toque, 2 antenas de alta ganancia y puerto de expansió"
+  },
+  "A-ACCMTD290": {
+    "cat": "mini_pcs_nuc",
+    "local_cat": "accesorios_perifericos",
+    "confidence": 0.98,
+    "buckets": [
+      "acc_hardware_posible"
+    ],
+    "desc": "OPS para pantalla interactiva JC touch version I5, 4GB RAM, 500 GB disco duro JC-OPS"
+  },
+  "A-ACCECL290": {
+    "cat": "soportes_ergonomia",
+    "local_cat": "punto_de_venta",
+    "confidence": 0.93,
+    "buckets": [
+      "precio_alto_sin_m"
+    ],
+    "desc": "Base de pedestal (GE-PEDESTAL-K21-P). Marca EC Line para pantalla (EC-WCS21HA1) de metal color Negro, Dimensiones sin montaje 523.6w x 315.1"
+  },
+  "A-ACCQIA450": {
+    "cat": "monitores_pantallas",
+    "local_cat": "accesorios_perifericos",
+    "confidence": 0.91,
+    "buckets": [
+      "precio_alto_sin_m"
+    ],
+    "desc": "Qian Tótem Interactivo Touch 55\", 4K Ultra HD, Android 11, 4GB RAM, 32GB eMMC - Modelo: QOI-A55TC Equipado con el procesador CPU rockchip 35"
+  },
+  "A-RELLEN7020": {
+    "cat": "cargadores_baterias_powerbanks",
+    "local_cat": "accesorios_perifericos",
+    "confidence": 0.85,
+    "buckets": [
+      "residual_hardware_en_accesorios"
+    ],
+    "desc": "LENOVO Cargador Slim 65W AC Adapter (Type-C) 4X20V24674"
+  },
+  "A-CABITL1350": {
+    "cat": "cables_adaptadores",
+    "local_cat": "accesorios_perifericos",
+    "confidence": 0.89,
+    "buckets": [
+      "residual_hardware_en_accesorios"
+    ],
+    "desc": "Extensor de línea USB (179300) Extiende la distancia de cualquier dispoitivo USB hasta 60 m por medio de cable UTP. Compatible con Windows y"
+  },
+  "A-ACCBKR120": {
+    "cat": "soportes_ergonomia",
+    "local_cat": "cables_adaptadores",
+    "confidence": 0.92,
+    "buckets": [
+      "oscilacion_extrema"
+    ],
+    "desc": "Bases de Soporte Universal BlackRock, para Pantallas hasta 75\"-80\" (VESA máximo 800x500), soporta hasta 50 kg. Incluye cable HDMI de 1m."
+  }
+}
