@@ -77,7 +77,7 @@
       "agent": "10-redes-switches-routers",
       "status": "PASS",
       "departments": 6,
-      "checked_items": 1538,
+      "checked_items": 1557,
       "issues_count": 0,
       "issues": []
     },
@@ -93,7 +93,7 @@
       "agent": "12-seguridad-cctv-biometricos",
       "status": "PASS",
       "departments": 4,
-      "checked_items": 851,
+      "checked_items": 1018,
       "issues_count": 0,
       "issues": []
     },
@@ -101,7 +101,7 @@
       "agent": "13-accesorios-teclados-mouse",
       "status": "PASS",
       "departments": 16,
-      "checked_items": 5704,
+      "checked_items": 5720,
       "issues_count": 0,
       "issues": []
     },
@@ -117,7 +117,7 @@
       "agent": "15-servidores-racks-enterprise",
       "status": "PASS",
       "departments": 2,
-      "checked_items": 325,
+      "checked_items": 327,
       "issues_count": 0,
       "issues": []
     },
@@ -125,7 +125,7 @@
       "agent": "16-energia-ups-reguladores",
       "status": "PASS",
       "departments": 3,
-      "checked_items": 1207,
+      "checked_items": 1209,
       "issues_count": 0,
       "issues": []
     },
@@ -133,7 +133,7 @@
       "agent": "17-ensambles-turnkey-vectec",
       "status": "PASS",
       "departments": 5,
-      "checked_items": 1119,
+      "checked_items": 913,
       "issues_count": 0,
       "issues": []
     },

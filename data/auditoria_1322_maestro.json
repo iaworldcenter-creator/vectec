@@ -315,8 +315,8 @@
   "dropped_to_quarantine": 0,
   "kept_in_quarantine": 879,
   "jev_overrides_applied": 10,
-  "img_verified_1": 15647,
-  "img_honest_0": 2014,
+  "img_verified_1": 15668,
+  "img_honest_0": 1993,
   "img_mpn_inherited": 0,
   "img_placeholder_assigned": 0,
   "total_compact": 18548,
@@ -335,5 +335,5 @@
     "ofertas-y-liquidaciones": 200
   },
   "turnkey_configs_1322": 12,
-  "elapsed_sec": 107.35
+  "elapsed_sec": 235.72
 }
