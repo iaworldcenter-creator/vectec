@@ -48,10 +48,10 @@
         "sku": "MEMDAT6840",
         "cant": 1,
         "desc_resumen": "ADATA XPG Gammix D35 8GB DDR4 3200MHz CL16 con disipador",
-        "costo_unit": 1050.83,
-        "pub_unit": 2311.83,
-        "sub_costo": 1050.83,
-        "sub_pub": 2311.83,
+        "costo_unit": 1154.83,
+        "pub_unit": 2540.63,
+        "sub_costo": 1154.83,
+        "sub_pub": 2540.63,
         "stock": 15
       },
       {
@@ -88,9 +88,9 @@
         "stock": 15
       }
     ],
-    "suma_costo_lista": 5554.87,
-    "precio_publico_total": 12220.72,
-    "margen_bruto": 6665.85
+    "suma_costo_lista": 5658.87,
+    "precio_publico_total": 12449.52,
+    "margen_bruto": 6790.65
   },
   {
     "id": "1B",
@@ -141,10 +141,10 @@
         "sku": "MEMDAT6840",
         "cant": 1,
         "desc_resumen": "ADATA XPG Gammix D35 8GB DDR4 3200MHz CL16 con disipador",
-        "costo_unit": 1050.83,
-        "pub_unit": 2311.83,
-        "sub_costo": 1050.83,
-        "sub_pub": 2311.83,
+        "costo_unit": 1154.83,
+        "pub_unit": 2540.63,
+        "sub_costo": 1154.83,
+        "sub_pub": 2540.63,
         "stock": 15
       },
       {
@@ -163,10 +163,10 @@
         "sku": "TVIASS3750",
         "cant": 1,
         "desc_resumen": "ASUS Dual GeForce RTX 3050 6GB GDDR6 (70W TDP, doble ventilador axial)",
-        "costo_unit": 3319.36,
-        "pub_unit": 7302.59,
-        "sub_costo": 3319.36,
-        "sub_pub": 7302.59,
+        "costo_unit": 3670.59,
+        "pub_unit": 8075.3,
+        "sub_costo": 3670.59,
+        "sub_pub": 8075.3,
         "stock": 15
       },
       {
@@ -192,9 +192,9 @@
         "stock": 15
       }
     ],
-    "suma_costo_lista": 8762.0,
-    "precio_publico_total": 19276.4,
-    "margen_bruto": 10514.4
+    "suma_costo_lista": 9217.23,
+    "precio_publico_total": 20277.91,
+    "margen_bruto": 11060.68
   },
   {
     "id": "2A",
@@ -360,10 +360,10 @@
         "sku": "TVIASS3920",
         "cant": 1,
         "desc_resumen": "ASUS Dual Radeon RX 7600 EVO OC 8GB GDDR6 RDNA3 (165W TDP, 229mm)",
-        "costo_unit": 5380.85,
-        "pub_unit": 11837.87,
-        "sub_costo": 5380.85,
-        "sub_pub": 11837.87,
+        "costo_unit": 5850.0,
+        "pub_unit": 12870.0,
+        "sub_costo": 5850.0,
+        "sub_pub": 12870.0,
         "stock": 15
       },
       {
@@ -389,9 +389,9 @@
         "stock": 15
       }
     ],
-    "suma_costo_lista": 13668.93,
-    "precio_publico_total": 30071.64,
-    "margen_bruto": 16402.71
+    "suma_costo_lista": 14138.08,
+    "precio_publico_total": 31103.77,
+    "margen_bruto": 16965.69
   },
   {
     "id": "3A",
@@ -406,10 +406,10 @@
         "sku": "CPUINT4160",
         "cant": 1,
         "desc_resumen": "Intel Core i7-12700 (12C/20T hasta 4.9GHz, UHD Graphics 770 nativa)",
-        "costo_unit": 5965.92,
-        "pub_unit": 13125.02,
-        "sub_costo": 5965.92,
-        "sub_pub": 13125.02,
+        "costo_unit": 5958.33,
+        "pub_unit": 13108.33,
+        "sub_costo": 5958.33,
+        "sub_pub": 13108.33,
         "stock": 15
       },
       {
@@ -421,7 +421,7 @@
         "pub_unit": 2366.65,
         "sub_costo": 1075.75,
         "sub_pub": 2366.65,
-        "stock": 15
+        "stock": 0
       },
       {
         "cat": "Tarjeta Madre",
@@ -479,9 +479,9 @@
         "stock": 15
       }
     ],
-    "suma_costo_lista": 20861.23,
-    "precio_publico_total": 45894.7,
-    "margen_bruto": 25033.47
+    "suma_costo_lista": 20853.64,
+    "precio_publico_total": 45878.01,
+    "margen_bruto": 25024.37
   },
   {
     "id": "3B",
@@ -511,7 +511,7 @@
         "pub_unit": 2366.65,
         "sub_costo": 1075.75,
         "sub_pub": 2366.65,
-        "stock": 15
+        "stock": 0
       },
       {
         "cat": "Tarjeta Madre",
@@ -597,10 +597,10 @@
         "sku": "CPUINT4770",
         "cant": 1,
         "desc_resumen": "Intel Core Ultra 9 285 LGA1851 (24 núcleos [8P+16E], NPU IA integrada 13 TOPS)",
-        "costo_unit": 10898.33,
-        "pub_unit": 23976.33,
-        "sub_costo": 10898.33,
-        "sub_pub": 23976.33,
+        "costo_unit": 11993.58,
+        "pub_unit": 26385.88,
+        "sub_costo": 11993.58,
+        "sub_pub": 26385.88,
         "stock": 15
       },
       {
@@ -619,10 +619,10 @@
         "sku": "MBDECS2300",
         "cant": 1,
         "desc_resumen": "ECS Z890H8-A2 ATX LGA1851 (Chipset Z890, 4x DDR5 6400MHz, PCIe 5.0, 4x M.2)",
-        "costo_unit": 2112.87,
-        "pub_unit": 4648.31,
-        "sub_costo": 2112.87,
-        "sub_pub": 4648.31,
+        "costo_unit": 2459.66,
+        "pub_unit": 5411.25,
+        "sub_costo": 2459.66,
+        "sub_pub": 5411.25,
         "stock": 15
       },
       {
@@ -670,9 +670,9 @@
         "stock": 15
       }
     ],
-    "suma_costo_lista": 26294.81,
-    "precio_publico_total": 57848.58,
-    "margen_bruto": 31553.77
+    "suma_costo_lista": 27736.85,
+    "precio_publico_total": 61021.07,
+    "margen_bruto": 33284.22
   },
   {
     "id": "4B",

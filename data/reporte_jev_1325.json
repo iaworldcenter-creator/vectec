@@ -1,0 +1,24 @@
+{
+  "week": "1325",
+  "model": "typesafe/jev-1.13",
+  "elapsed_sec": 29.24,
+  "ct_valid_count": 17086,
+  "intcomex_valid_count": 1319,
+  "jev_audited_count": 714,
+  "jev_ok_count": 714,
+  "jev_error_count": 0,
+  "overrides_applied_count": 27,
+  "blocked_overrides_count": 1,
+  "blocked_overrides_sample": [
+    {
+      "sku": "A-MEMHPE470",
+      "from": "accesorios_perifericos",
+      "to": "memorias_ram_servidor",
+      "conf": 0.77,
+      "blocked_by": "guard_blank_dimm_filler",
+      "desc": "Kit en blanco HPE (P07818-B21) para espacios de memoria sin ocupar DDR4 DIMM. Para servidores HPE."
+    }
+  ],
+  "flagged_prices_count": 77,
+  "flagged_descs_count": 6
+}
