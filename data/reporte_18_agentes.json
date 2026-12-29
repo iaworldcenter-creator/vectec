@@ -5,7 +5,7 @@
       "agent": "01-procesadores-cpus",
       "status": "PASS",
       "departments": 1,
-      "checked_items": 100,
+      "checked_items": 90,
       "issues_count": 0,
       "issues": []
     },
@@ -13,7 +13,7 @@
       "agent": "02-tarjetas-madre",
       "status": "PASS",
       "departments": 1,
-      "checked_items": 108,
+      "checked_items": 113,
       "issues_count": 0,
       "issues": []
     },
@@ -29,7 +29,7 @@
       "agent": "04-almacenamiento-ssds-nvme",
       "status": "PASS",
       "departments": 5,
-      "checked_items": 562,
+      "checked_items": 591,
       "issues_count": 0,
       "issues": []
     },
@@ -37,7 +37,7 @@
       "agent": "05-tarjetas-video-gpus",
       "status": "PASS",
       "departments": 1,
-      "checked_items": 54,
+      "checked_items": 53,
       "issues_count": 0,
       "issues": []
     },
@@ -45,7 +45,7 @@
       "agent": "06-fuentes-poder-gabinetes",
       "status": "PASS",
       "departments": 2,
-      "checked_items": 338,
+      "checked_items": 372,
       "issues_count": 0,
       "issues": []
     },
@@ -53,7 +53,7 @@
       "agent": "07-enfriamiento-disipadores",
       "status": "PASS",
       "departments": 1,
-      "checked_items": 220,
+      "checked_items": 237,
       "issues_count": 0,
       "issues": []
     },
@@ -61,7 +61,7 @@
       "agent": "08-laptops-portatiles",
       "status": "PASS",
       "departments": 7,
-      "checked_items": 942,
+      "checked_items": 951,
       "issues_count": 0,
       "issues": []
     },
@@ -69,7 +69,7 @@
       "agent": "09-monitores-pantallas",
       "status": "PASS",
       "departments": 3,
-      "checked_items": 1197,
+      "checked_items": 1300,
       "issues_count": 0,
       "issues": []
     },
@@ -77,7 +77,7 @@
       "agent": "10-redes-switches-routers",
       "status": "PASS",
       "departments": 6,
-      "checked_items": 1557,
+      "checked_items": 1611,
       "issues_count": 0,
       "issues": []
     },
@@ -85,7 +85,7 @@
       "agent": "11-impresoras-tintas-toners",
       "status": "PASS",
       "departments": 6,
-      "checked_items": 2521,
+      "checked_items": 2483,
       "issues_count": 0,
       "issues": []
     },
@@ -93,7 +93,7 @@
       "agent": "12-seguridad-cctv-biometricos",
       "status": "PASS",
       "departments": 4,
-      "checked_items": 1018,
+      "checked_items": 1029,
       "issues_count": 0,
       "issues": []
     },
@@ -101,7 +101,7 @@
       "agent": "13-accesorios-teclados-mouse",
       "status": "PASS",
       "departments": 16,
-      "checked_items": 5720,
+      "checked_items": 6236,
       "issues_count": 0,
       "issues": []
     },
@@ -109,7 +109,7 @@
       "agent": "14-punto-de-venta-scanners",
       "status": "PASS",
       "departments": 1,
-      "checked_items": 699,
+      "checked_items": 706,
       "issues_count": 0,
       "issues": []
     },
@@ -117,7 +117,7 @@
       "agent": "15-servidores-racks-enterprise",
       "status": "PASS",
       "departments": 2,
-      "checked_items": 327,
+      "checked_items": 341,
       "issues_count": 0,
       "issues": []
     },
@@ -125,7 +125,7 @@
       "agent": "16-energia-ups-reguladores",
       "status": "PASS",
       "departments": 3,
-      "checked_items": 1209,
+      "checked_items": 1217,
       "issues_count": 0,
       "issues": []
     },
@@ -141,8 +141,8 @@
       "agent": "18-cruce-intcomex-y-cuarentena",
       "status": "PASS",
       "departments": 67,
-      "checked_items": 18548,
-      "quarantined_total": 913,
+      "checked_items": 19472,
+      "quarantined_total": 1079,
       "issues_count": 0,
       "issues": []
     }

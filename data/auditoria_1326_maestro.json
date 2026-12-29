@@ -1,0 +1,339 @@
+{
+  "week": "1326",
+  "ct_parsed": 17100,
+  "intc_parsed": 1319,
+  "new_ct_added": 32,
+  "returns_from_quarantine": [],
+  "quarantined_price_anomalies": [
+    {
+      "s": "B-AB300KLX34",
+      "p": 0.0,
+      "raw_p": 0.0,
+      "h": "m",
+      "c": "cables_adaptadores",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "Klip Xtreme - USB cable - Apple Lightning / Micro-USB Type B. 4 pin USB Type A-1"
+    },
+    {
+      "s": "B-MM000LOG77-B1",
+      "p": 1649998.35,
+      "raw_p": 999999.0,
+      "h": "m",
+      "c": "diademas_headsets",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "Logitech Zone Vibe 100 - Auricular - tamaño completo. Bluetooth-inalámbrico-rosa"
+    },
+    {
+      "s": "B-MM110JBL07-B1",
+      "p": 1649998.35,
+      "raw_p": 999999.0,
+      "h": "m",
+      "c": "diademas_headsets",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "JBL TUNE 720BT - Auriculares con diadema con micro - tamaño completo. Bluetooth-"
+    },
+    {
+      "s": "B-MM115JBL51-B2",
+      "p": 1649998.35,
+      "raw_p": 999999.0,
+      "h": "m",
+      "c": "diademas_headsets",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "JBL - Headphones - Vibe Flex 2 TWS Black"
+    },
+    {
+      "s": "B-MM123JBL16-B1",
+      "p": 1649998.35,
+      "raw_p": 999999.0,
+      "h": "m",
+      "c": "diademas_headsets",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "JBL TUNE - 780 NC - Headphones. Headband-Black-Sonido JBL Pure Bass de alta- res"
+    },
+    {
+      "s": "B-MM123JBL03-B1",
+      "p": 1649998.35,
+      "raw_p": 999999.0,
+      "h": "m",
+      "c": "diademas_headsets",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "JBL TUNE - 530 - Headphones. Headband-Black"
+    },
+    {
+      "s": "B-MM123JBL03-B2",
+      "p": 1649998.35,
+      "raw_p": 999999.0,
+      "h": "m",
+      "c": "diademas_headsets",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "JBL TUNE - 530 - Headphones. Headband-Black"
+    },
+    {
+      "s": "B-MM110KLX31",
+      "p": 0.0,
+      "raw_p": 0.0,
+      "h": "m",
+      "c": "diademas_headsets",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "Klip Xtreme - Headset - Bluetooth Sport Blk"
+    },
+    {
+      "s": "B-MM111KLX78",
+      "p": 0.0,
+      "raw_p": 0.0,
+      "h": "m",
+      "c": "diademas_headsets",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "Klip Xtreme - KTE-007WH - True wireless earphones. Para Home audio / Para Portab"
+    },
+    {
+      "s": "B-MM111KLX79",
+      "p": 0.0,
+      "raw_p": 0.0,
+      "h": "m",
+      "c": "diademas_headsets",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "Klip Xtreme - KTE-007BL - True wireless earphones. Para Home audio / Para Portab"
+    },
+    {
+      "s": "B-MM109JBL13-B1",
+      "p": 1649998.35,
+      "raw_p": 999999.0,
+      "h": "m",
+      "c": "bocinas_sonido",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "JBL PartyBox Stage 320 - Altavoz de fiesta - para uso portátil"
+    },
+    {
+      "s": "B-MM109JBL13-B2",
+      "p": 1649998.35,
+      "raw_p": 999999.0,
+      "h": "m",
+      "c": "bocinas_sonido",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "JBL PartyBox Stage 320 - Altavoz de fiesta - para uso portátil"
+    },
+    {
+      "s": "B-MM106JBX11-B2",
+      "p": 1649998.35,
+      "raw_p": 999999.0,
+      "h": "m",
+      "c": "bocinas_sonido",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "JBL - Barra de sonido - Negra. JBLSB550BLKAM"
+    },
+    {
+      "s": "B-MM106JBX10-B2",
+      "p": 1649998.35,
+      "raw_p": 999999.0,
+      "h": "m",
+      "c": "bocinas_sonido",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "JBL - Barra de sonido - Negra. JBLSB510BLKAM"
+    },
+    {
+      "s": "B-MM114JBL37-B2",
+      "p": 1649998.35,
+      "raw_p": 999999.0,
+      "h": "m",
+      "c": "bocinas_sonido",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "JBL Flip 7 - Altavoz - Bluetooth. Negro"
+    },
+    {
+      "s": "B-MM114JBL97-B1",
+      "p": 1649998.35,
+      "raw_p": 999999.0,
+      "h": "m",
+      "c": "bocinas_sonido",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "JBL PartyBox - Party speaker - Black"
+    },
+    {
+      "s": "B-MM115JBL45-B2",
+      "p": 1649998.35,
+      "raw_p": 999999.0,
+      "h": "m",
+      "c": "bocinas_sonido",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "JBL PartyBox Encore Essential 2 - Altavoces - Negro. Up to 15 Hours of play time"
+    },
+    {
+      "s": "B-MM114JBL97-B2",
+      "p": 1649998.35,
+      "raw_p": 999999.0,
+      "h": "m",
+      "c": "bocinas_sonido",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "JBL PartyBox - Party speaker - Black"
+    },
+    {
+      "s": "B-MM188JBL76-B2",
+      "p": 1649998.35,
+      "raw_p": 999999.0,
+      "h": "m",
+      "c": "bocinas_sonido",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "JBL PartyBox 720 - Altavoz de fiesta - Negro. Sonido JBL Pro Sound superior-Espe"
+    },
+    {
+      "s": "B-MM123JBL20-B1",
+      "p": 1649998.35,
+      "raw_p": 999999.0,
+      "h": "m",
+      "c": "bocinas_sonido",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "JBL PartyBox 130 - Altavoz de fiesta"
+    },
+    {
+      "s": "B-MM116JBL46-B1",
+      "p": 1649998.35,
+      "raw_p": 999999.0,
+      "h": "m",
+      "c": "bocinas_sonido",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "JBL - Speaker - XTREME 5 Black"
+    },
+    {
+      "s": "B-MM113JBL36-B2",
+      "p": 1649998.35,
+      "raw_p": 999999.0,
+      "h": "m",
+      "c": "bocinas_sonido",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "JBL SB595 - Sound bar - Black"
+    },
+    {
+      "s": "B-MM123JBL20-B2",
+      "p": 1649998.35,
+      "raw_p": 999999.0,
+      "h": "m",
+      "c": "bocinas_sonido",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "JBL PartyBox 130 - Altavoz de fiesta"
+    },
+    {
+      "s": "B-MM116JBL54-B2",
+      "p": 1649998.35,
+      "raw_p": 999999.0,
+      "h": "m",
+      "c": "bocinas_sonido",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "JBL PartyBox - Party speaker - Encore 2 AI 2 negro. Adjust your presentation-Ins"
+    },
+    {
+      "s": "B-MM101HNK93-B1",
+      "p": 1649998.35,
+      "raw_p": 999999.0,
+      "h": "m",
+      "c": "bocinas_sonido",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "Harman Kardon - Altavoz - Negro. Onyx studio 9-Bluetooth"
+    },
+    {
+      "s": "B-MM116JBL68-B1",
+      "p": 1649998.35,
+      "raw_p": 999999.0,
+      "h": "m",
+      "c": "bocinas_sonido",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "JBL - Speaker - Flip 7 Speaker Bluetooth White"
+    },
+    {
+      "s": "B-CE001GOO02-B1",
+      "p": 1649998.35,
+      "raw_p": 999999.0,
+      "h": "m",
+      "c": "smartphones_celulares",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "Google - 16 GB Pixel 10 Pro XL - Smartphone. 512 GB-Obsidian-Touch"
+    },
+    {
+      "s": "B-CE001GOO06-B1",
+      "p": 1649998.35,
+      "raw_p": 999999.0,
+      "h": "m",
+      "c": "smartphones_celulares",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "Google - 16 GB Pixel 10 Pro XL - Smartphone. 256 GB-Moonstone-Touch"
+    },
+    {
+      "s": "B-NW999HPS51",
+      "p": 0.0,
+      "raw_p": 0.0,
+      "h": "m",
+      "c": "servidores_enterprise",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "HPE Installation Service - Instalación / configuración - para ProLiant DL385p Ge"
+    },
+    {
+      "s": "B-100001762",
+      "p": 0.35,
+      "raw_p": 0.21,
+      "h": "m",
+      "c": "accesorios_perifericos",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "Elo - BOX REPLACEMENT ELO 2201L"
+    },
+    {
+      "s": "B-100020525",
+      "p": 0.0,
+      "raw_p": 0.0,
+      "h": "m",
+      "c": "accesorios_perifericos",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "Epson - Black Magenta Ink for C8000 SJ"
+    },
+    {
+      "s": "B-PT001EPS09-B2",
+      "p": 1649998.35,
+      "raw_p": 999999.0,
+      "h": "m",
+      "c": "punto_de_venta",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "Epson - Miniprinter OmniLink TM-T88V-DT - Termica 80mm"
+    },
+    {
+      "s": "B-MM724EPS52-B2",
+      "p": 1649998.35,
+      "raw_p": 999999.0,
+      "h": "m",
+      "c": "proyectores_presentacion",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "Epson - PowerLite X49 - 1024 x 768. 4:3-Portable-3,600 Lumenes"
+    },
+    {
+      "s": "B-AS151BRO30-B1",
+      "p": 1649998.35,
+      "raw_p": 999999.0,
+      "h": "m",
+      "c": "tintas_cartuchos",
+      "reason": "intcomex_sentinel_or_zero",
+      "n": "Brother BT5001M - Súper Alto Rendimiento - magenta. original-recarga de tinta-pa"
+    }
+  ],
+  "dropped_to_quarantine": 18,
+  "kept_in_quarantine": 1027,
+  "jev_overrides_applied": 29,
+  "img_verified_1": 15945,
+  "img_honest_0": 2474,
+  "img_mpn_inherited": 1,
+  "img_placeholder_assigned": 1,
+  "total_compact": 19472,
+  "total_active": 18393,
+  "total_quarantined": 1079,
+  "vitrina_stats": {
+    "total_active_partitioned": 18393,
+    "departments": 67
+  },
+  "boutique_stats": {
+    "bazar-viamx-nfl.gdl": 200,
+    "cigarros-bazar": 200,
+    "dulces-bazar": 200,
+    "kiosco-digital": 200,
+    "mi-puesto-bazar": 200,
+    "ofertas-y-liquidaciones": 200
+  },
+  "turnkey_configs_1322": 12,
+  "elapsed_sec": 283.23
+}

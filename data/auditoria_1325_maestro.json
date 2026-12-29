@@ -2,51 +2,8 @@
   "week": "1325",
   "ct_parsed": 17086,
   "intc_parsed": 1319,
-  "new_ct_added": 892,
-  "returns_from_quarantine": [
-    {
-      "s": "A-DDUTOS990",
-      "p": 3902.47,
-      "c": "discos_duros_externos",
-      "n": "Disco Portátil Toshiba 2TB 2.5\". USB 3.0.Canvio Basics. Para Mac/PC. Negro HDTB5"
-    },
-    {
-      "s": "A-GABACT220",
-      "p": 1261.76,
-      "c": "gabinetes",
-      "n": "Gabinete Mini Torre DOOM GI630 ACTECK Factor: Micro Atx, Mini ITX, Puertos: 1 US"
-    },
-    {
-      "s": "A-IMPHPI2875",
-      "p": 16566.78,
-      "c": "impresoras_multifuncionales",
-      "n": "HP LASERJET ENTERPRISE M507DN (1PV87A) Tecnología de impresión: Laser. Impresión"
-    },
-    {
-      "s": "A-MTFHPI1465",
-      "p": 7014.16,
-      "c": "impresoras_multifuncionales",
-      "n": "HP LaserJet M236SDW (9YG09A) Impresión,copia, escaneado Velocidad de impresión e"
-    },
-    {
-      "s": "A-RCKACC2560",
-      "p": 3756.7,
-      "c": "racks_gabinetes_servidor",
-      "n": "Rack abierto 19\" PARA MONTAJE EN PARED,4 POSTES,15U (716161) Rack abierto para m"
-    },
-    {
-      "s": "A-ACCACT4360",
-      "p": 211.35,
-      "c": "cargadores_baterias_powerbanks",
-      "n": "Cargador de pared 20w Energon Prime CP420W Advanced Series, 2 Puertos: 1 Puerto "
-    },
-    {
-      "s": "A-ACCITL3570",
-      "p": 1021.82,
-      "c": "soportes_ergonomia",
-      "n": "Soporte para pantalla 37\" a 70\" (424752) Asegura un monitor plano de televisión"
-    }
-  ],
+  "new_ct_added": 0,
+  "returns_from_quarantine": [],
   "quarantined_price_anomalies": [
     {
       "s": "B-AB300KLX34",
@@ -355,13 +312,13 @@
       "n": "Brother BT5001M - Súper Alto Rendimiento - magenta. original-recarga de tinta-pa"
     }
   ],
-  "dropped_to_quarantine": 155,
-  "kept_in_quarantine": 872,
-  "jev_overrides_applied": 0,
-  "img_verified_1": 15946,
-  "img_honest_0": 2459,
-  "img_mpn_inherited": 26,
-  "img_placeholder_assigned": 472,
+  "dropped_to_quarantine": 0,
+  "kept_in_quarantine": 1027,
+  "jev_overrides_applied": 27,
+  "img_verified_1": 15931,
+  "img_honest_0": 2474,
+  "img_mpn_inherited": 0,
+  "img_placeholder_assigned": 0,
   "total_compact": 19440,
   "total_active": 18379,
   "total_quarantined": 1061,
@@ -378,5 +335,5 @@
     "ofertas-y-liquidaciones": 200
   },
   "turnkey_configs_1322": 12,
-  "elapsed_sec": 1681.1
+  "elapsed_sec": 248.99
 }

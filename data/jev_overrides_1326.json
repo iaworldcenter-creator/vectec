@@ -1,0 +1,264 @@
+{
+  "A-DDUKGT2330": {
+    "cat": "ssds_m2_nvme",
+    "local_cat": "discos_duros_hdd_internos",
+    "confidence": 0.84,
+    "buckets": [
+      "precio_alto_sin_m"
+    ],
+    "desc": "SSD DC600M 2.5 KINGSTON 1920GB SEDC600M/1920G"
+  },
+  "A-DDUKGT2340": {
+    "cat": "ssds_m2_nvme",
+    "local_cat": "discos_duros_hdd_internos",
+    "confidence": 0.82,
+    "buckets": [
+      "precio_alto_sin_m"
+    ],
+    "desc": "SSD DC600M 2.5 KINGSTON 3840GB SEDC600M/3840G"
+  },
+  "A-DDUKGT2620": {
+    "cat": "ssds_m2_nvme",
+    "local_cat": "discos_duros_hdd_internos",
+    "confidence": 0.76,
+    "buckets": [
+      "precio_alto_sin_m"
+    ],
+    "desc": "SSD DC600M 2.5 KINGSTON 3840GB SEDC600ME/3840G"
+  },
+  "A-DDUKGT2630": {
+    "cat": "ssds_m2_nvme",
+    "local_cat": "discos_duros_hdd_internos",
+    "confidence": 0.77,
+    "buckets": [
+      "precio_alto_sin_m"
+    ],
+    "desc": "SSD DC600M 2.5 KINGSTON 7680GB SEDC600ME/7680G"
+  },
+  "A-MEMHYU700": {
+    "cat": "memorias_ram_laptop",
+    "local_cat": "accesorios_perifericos",
+    "confidence": 0.98,
+    "buckets": [
+      "memoria_en_accesorios"
+    ],
+    "desc": "Memoria RAM HYUNDAI 8GB DDR4 SODIMM/3200 MHz HT08GDR4S320001,para laptop, Non-ECC, CL22, 260-pin"
+  },
+  "A-DDUKGT2300": {
+    "cat": "ssds_m2_nvme",
+    "local_cat": "discos_duros_hdd_internos",
+    "confidence": 0.82,
+    "buckets": [
+      "precio_alto_sin_m"
+    ],
+    "desc": "SSD DC600M 2.5 KINGSTON 7680GB SEDC600M/7680G"
+  },
+  "A-ACPUBI170": {
+    "cat": "routers_access_points",
+    "local_cat": "accesorios_perifericos",
+    "confidence": 0.88,
+    "buckets": [
+      "residual_hardware_en_accesorios"
+    ],
+    "desc": "Ubiquiti Access Point LOCOM5, CPE inalámbrico para exteriores MIMO 2x2. Frecuencia en la que opera 5Ghz. Cuenta con una antena inter-constru"
+  },
+  "A-ACPMIM040": {
+    "cat": "routers_access_points",
+    "local_cat": "accesorios_perifericos",
+    "confidence": 0.94,
+    "buckets": [
+      "residual_hardware_en_accesorios"
+    ],
+    "desc": "Punto de Acceso A5X, 4.9-6.4 GHz, Conectorizado, MU-MIMO 2X2, hasta 64 usuarios concurrentes, 700 Mbps, conectores SMA-hembra, Adaptación al"
+  },
+  "A-ACPMIM050": {
+    "cat": "routers_access_points",
+    "local_cat": "accesorios_perifericos",
+    "confidence": 0.74,
+    "buckets": [
+      "precio_alto_sin_m",
+      "residual_hardware_en_accesorios"
+    ],
+    "desc": "Punto de acceso MU-MIMO 8x8 A6X-AP, Capacidad de hasta 7 Gbps, Antena integrada de 24 dBi, Ángulo de apertura de 90°, Punto-Multipunto, 2 pu"
+  },
+  "A-ACPNET020": {
+    "cat": "routers_access_points",
+    "local_cat": "accesorios_perifericos",
+    "confidence": 0.75,
+    "buckets": [
+      "residual_hardware_en_accesorios"
+    ],
+    "desc": "E3 AC1200 Extensor de rango WiFi inalámbrico de doble banda, con botón WPS de un solo toque, 2 antenas de alta ganancia y puerto de expansió"
+  },
+  "A-ACCMTD290": {
+    "cat": "mini_pcs_nuc",
+    "local_cat": "accesorios_perifericos",
+    "confidence": 0.97,
+    "buckets": [
+      "acc_hardware_posible"
+    ],
+    "desc": "OPS para pantalla interactiva JC touch version I5, 4GB RAM, 500 GB disco duro JC-OPS"
+  },
+  "A-ACCECL290": {
+    "cat": "soportes_ergonomia",
+    "local_cat": "punto_de_venta",
+    "confidence": 0.92,
+    "buckets": [
+      "precio_alto_sin_m"
+    ],
+    "desc": "Base de pedestal (GE-PEDESTAL-K21-P). Marca EC Line para pantalla (EC-WCS21HA1) de metal color Negro, Dimensiones sin montaje 523.6w x 315.1"
+  },
+  "A-ACCQIA470": {
+    "cat": "monitores_pantallas",
+    "local_cat": "punto_de_venta",
+    "confidence": 0.75,
+    "buckets": [
+      "precio_alto_sin_m"
+    ],
+    "desc": "Tótem interactivo táctil QIAN de 55'' Modelo QOI-A55TC-02, 4K Ultra HD- Android 14, CPU Rockchip 3576, RAM 4 GB, Almacenamiento 64GB, Blueto"
+  },
+  "A-RELLEN7020": {
+    "cat": "cargadores_baterias_powerbanks",
+    "local_cat": "accesorios_perifericos",
+    "confidence": 0.83,
+    "buckets": [
+      "residual_hardware_en_accesorios"
+    ],
+    "desc": "LENOVO Cargador Slim 65W AC Adapter (Type-C) 4X20V24674"
+  },
+  "A-ACCQIA450": {
+    "cat": "monitores_pantallas",
+    "local_cat": "accesorios_perifericos",
+    "confidence": 0.92,
+    "buckets": [
+      "precio_alto_sin_m"
+    ],
+    "desc": "Qian Tótem Interactivo Touch 55\", 4K Ultra HD, Android 11, 4GB RAM, 32GB eMMC - Modelo: QOI-A55TC Equipado con el procesador CPU rockchip 35"
+  },
+  "A-CABITL1350": {
+    "cat": "cables_adaptadores",
+    "local_cat": "accesorios_perifericos",
+    "confidence": 0.87,
+    "buckets": [
+      "residual_hardware_en_accesorios"
+    ],
+    "desc": "Extensor de línea USB (179300) Extiende la distancia de cualquier dispoitivo USB hasta 60 m por medio de cable UTP. Compatible con Windows y"
+  },
+  "A-CABSTA5090": {
+    "cat": "fibra_optica_transceivers",
+    "local_cat": "accesorios_perifericos",
+    "confidence": 0.93,
+    "buckets": [
+      "residual_hardware_en_accesorios"
+    ],
+    "desc": "Este cable de fibra óptica le permite conectar transceptores 40GBase-SR4 450FBLCLC5, 100GBase-SR10, SFP+ y QSFP+ en redes de 40 y 100 Gigabi"
+  },
+  "A-CABSTA5510": {
+    "cat": "fibra_optica_transceivers",
+    "local_cat": "accesorios_perifericos",
+    "confidence": 0.95,
+    "buckets": [
+      "residual_hardware_en_accesorios"
+    ],
+    "desc": "Este cable de red por fibra óptica dúplex multimodo LC a LC le ofrece conexiones confiables para transceptores 40GBase-SR4 450FBLCLC10, 100G"
+  },
+  "A-CABSTA5260": {
+    "cat": "fibra_optica_transceivers",
+    "local_cat": "accesorios_perifericos",
+    "confidence": 0.87,
+    "buckets": [
+      "residual_hardware_en_accesorios"
+    ],
+    "desc": "El cable de fibra óptica (30 m) 50FIBLCLC30, categoría LSZH, LC a LC, modelo 50FIBLCLC30, con fibra óptica de 50/125 micrones para alta velo"
+  },
+  "A-CABSTA5540": {
+    "cat": "fibra_optica_transceivers",
+    "local_cat": "accesorios_perifericos",
+    "confidence": 0.96,
+    "buckets": [
+      "residual_hardware_en_accesorios"
+    ],
+    "desc": "Este cable de red por fibra óptica dúplex multimodo LC a LC le ofrece conexiones confiables para transceptores 40GBase-SR4 450FBLCLC15, 100G"
+  },
+  "A-CABSTA5740": {
+    "cat": "fibra_optica_transceivers",
+    "local_cat": "accesorios_perifericos",
+    "confidence": 0.87,
+    "buckets": [
+      "residual_hardware_en_accesorios"
+    ],
+    "desc": "El cable de fibra óptica A50FBLCLC2 A50FBLCLC2, de 2 metros, 10 Gigabits, Aqua multimodo 50/125 dúplex LSZH está terminado en ambos extremos"
+  },
+  "A-CABSTA5890": {
+    "cat": "fibra_optica_transceivers",
+    "local_cat": "accesorios_perifericos",
+    "confidence": 0.95,
+    "buckets": [
+      "residual_hardware_en_accesorios"
+    ],
+    "desc": "Este cable de fibra óptica le permite conectar transceptores 40GBase-SR4 450FBLCLC3, 100GBase-SR10, SFP+ y QSFP+ en redes de 40 y 100 Gigabi"
+  },
+  "A-CABSTA6260": {
+    "cat": "fibra_optica_transceivers",
+    "local_cat": "accesorios_perifericos",
+    "confidence": 0.88,
+    "buckets": [
+      "residual_hardware_en_accesorios"
+    ],
+    "desc": "El cable de parcheo de fibra óptica dúplex monomodo LC a LC OS2 facilita la conectividad en redes 100G. Es compatible con la multiplexación "
+  },
+  "A-CABSTA6270": {
+    "cat": "fibra_optica_transceivers",
+    "local_cat": "accesorios_perifericos",
+    "confidence": 0.88,
+    "buckets": [
+      "residual_hardware_en_accesorios"
+    ],
+    "desc": "El cable de parcheo de fibra óptica dúplex monomodo LC a LC OS2 facilita la conectividad en redes 100G. Es compatible con la multiplexación "
+  },
+  "A-CABSTA6280": {
+    "cat": "fibra_optica_transceivers",
+    "local_cat": "accesorios_perifericos",
+    "confidence": 0.81,
+    "buckets": [
+      "residual_hardware_en_accesorios"
+    ],
+    "desc": "El cable de parcheo de fibra óptica dúplex monomodo LC a LC OS2 facilita la conectividad en redes 100G. Es compatible con la multiplexación "
+  },
+  "A-CABSTA6290": {
+    "cat": "fibra_optica_transceivers",
+    "local_cat": "accesorios_perifericos",
+    "confidence": 0.87,
+    "buckets": [
+      "residual_hardware_en_accesorios"
+    ],
+    "desc": "El cable de parcheo de fibra óptica simplex LC a LC OS2 monomodo facilita la conectividad en redes 40G/100G. Es compatible con la multiplexa"
+  },
+  "A-CABSTA6310": {
+    "cat": "fibra_optica_transceivers",
+    "local_cat": "accesorios_perifericos",
+    "confidence": 0.83,
+    "buckets": [
+      "residual_hardware_en_accesorios"
+    ],
+    "desc": "Este cable de conexión de fibra óptica dúplex OM4 LC a LC multimodo ofrece una conectividad fiable en redes de 40 y 100 Gigabits. La cubiert"
+  },
+  "A-CABSTA6700": {
+    "cat": "cables_adaptadores",
+    "local_cat": "accesorios_perifericos",
+    "confidence": 0.89,
+    "buckets": [
+      "residual_hardware_en_accesorios"
+    ],
+    "desc": "Conéctese de forma confiable a dispositivos USB Tipo-C® (USB4) 1M-40G-USB4-CABLE, Thunderbolt™ y habilitados para PCIe, ofreciendo hasta 40G"
+  },
+  "A-CABSTA6300": {
+    "cat": "fibra_optica_transceivers",
+    "local_cat": "accesorios_perifericos",
+    "confidence": 0.84,
+    "buckets": [
+      "residual_hardware_en_accesorios"
+    ],
+    "desc": "Este cable de conexión de fibra óptica dúplex OM4 LC a LC multimodo ofrece una conectividad fiable en redes de 40 y 100 Gigabits. La cubiert"
+  }
+}

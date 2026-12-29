@@ -209,10 +209,10 @@
         "sku": "CPUINT4070",
         "cant": 1,
         "desc_resumen": "Intel Core i5-12400 (6C/12T hasta 4.4GHz, UHD Graphics 730 nativa)",
-        "costo_unit": 3281.2,
-        "pub_unit": 7218.64,
-        "sub_costo": 3281.2,
-        "sub_pub": 7218.64,
+        "costo_unit": 2877.33,
+        "pub_unit": 6330.13,
+        "sub_costo": 2877.33,
+        "sub_pub": 6330.13,
         "stock": 15
       },
       {
@@ -285,9 +285,9 @@
         "stock": 15
       }
     ],
-    "suma_costo_lista": 8687.61,
-    "precio_publico_total": 19112.74,
-    "margen_bruto": 10425.13
+    "suma_costo_lista": 8283.74,
+    "precio_publico_total": 18224.23,
+    "margen_bruto": 9940.49
   },
   {
     "id": "2B",
@@ -406,10 +406,10 @@
         "sku": "CPUINT4160",
         "cant": 1,
         "desc_resumen": "Intel Core i7-12700 (12C/20T hasta 4.9GHz, UHD Graphics 770 nativa)",
-        "costo_unit": 5958.33,
-        "pub_unit": 13108.33,
-        "sub_costo": 5958.33,
-        "sub_pub": 13108.33,
+        "costo_unit": 5918.25,
+        "pub_unit": 13020.15,
+        "sub_costo": 5918.25,
+        "sub_pub": 13020.15,
         "stock": 15
       },
       {
@@ -479,9 +479,9 @@
         "stock": 15
       }
     ],
-    "suma_costo_lista": 20853.64,
-    "precio_publico_total": 45878.01,
-    "margen_bruto": 25024.37
+    "suma_costo_lista": 20813.56,
+    "precio_publico_total": 45789.83,
+    "margen_bruto": 24976.27
   },
   {
     "id": "3B",
