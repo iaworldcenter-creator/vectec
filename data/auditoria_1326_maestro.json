@@ -2,7 +2,7 @@
   "week": "1326",
   "ct_parsed": 17100,
   "intc_parsed": 1319,
-  "new_ct_added": 32,
+  "new_ct_added": 0,
   "returns_from_quarantine": [],
   "quarantined_price_anomalies": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "s": "B-MM000LOG77-B1",
-      "p": 1649998.35,
+      "p": 1249998.75,
       "raw_p": 999999.0,
       "h": "m",
       "c": "diademas_headsets",
@@ -25,7 +25,7 @@
     },
     {
       "s": "B-MM110JBL07-B1",
-      "p": 1649998.35,
+      "p": 1249998.75,
       "raw_p": 999999.0,
       "h": "m",
       "c": "diademas_headsets",
@@ -34,7 +34,7 @@
     },
     {
       "s": "B-MM115JBL51-B2",
-      "p": 1649998.35,
+      "p": 1249998.75,
       "raw_p": 999999.0,
       "h": "m",
       "c": "diademas_headsets",
@@ -43,7 +43,7 @@
     },
     {
       "s": "B-MM123JBL16-B1",
-      "p": 1649998.35,
+      "p": 1249998.75,
       "raw_p": 999999.0,
       "h": "m",
       "c": "diademas_headsets",
@@ -52,7 +52,7 @@
     },
     {
       "s": "B-MM123JBL03-B1",
-      "p": 1649998.35,
+      "p": 1249998.75,
       "raw_p": 999999.0,
       "h": "m",
       "c": "diademas_headsets",
@@ -61,7 +61,7 @@
     },
     {
       "s": "B-MM123JBL03-B2",
-      "p": 1649998.35,
+      "p": 1249998.75,
       "raw_p": 999999.0,
       "h": "m",
       "c": "diademas_headsets",
@@ -97,7 +97,7 @@
     },
     {
       "s": "B-MM109JBL13-B1",
-      "p": 1649998.35,
+      "p": 1249998.75,
       "raw_p": 999999.0,
       "h": "m",
       "c": "bocinas_sonido",
@@ -106,7 +106,7 @@
     },
     {
       "s": "B-MM109JBL13-B2",
-      "p": 1649998.35,
+      "p": 1249998.75,
       "raw_p": 999999.0,
       "h": "m",
       "c": "bocinas_sonido",
@@ -115,7 +115,7 @@
     },
     {
       "s": "B-MM106JBX11-B2",
-      "p": 1649998.35,
+      "p": 1249998.75,
       "raw_p": 999999.0,
       "h": "m",
       "c": "bocinas_sonido",
@@ -124,7 +124,7 @@
     },
     {
       "s": "B-MM106JBX10-B2",
-      "p": 1649998.35,
+      "p": 1249998.75,
       "raw_p": 999999.0,
       "h": "m",
       "c": "bocinas_sonido",
@@ -133,7 +133,7 @@
     },
     {
       "s": "B-MM114JBL37-B2",
-      "p": 1649998.35,
+      "p": 1249998.75,
       "raw_p": 999999.0,
       "h": "m",
       "c": "bocinas_sonido",
@@ -142,7 +142,7 @@
     },
     {
       "s": "B-MM114JBL97-B1",
-      "p": 1649998.35,
+      "p": 1249998.75,
       "raw_p": 999999.0,
       "h": "m",
       "c": "bocinas_sonido",
@@ -151,7 +151,7 @@
     },
     {
       "s": "B-MM115JBL45-B2",
-      "p": 1649998.35,
+      "p": 1249998.75,
       "raw_p": 999999.0,
       "h": "m",
       "c": "bocinas_sonido",
@@ -160,7 +160,7 @@
     },
     {
       "s": "B-MM114JBL97-B2",
-      "p": 1649998.35,
+      "p": 1249998.75,
       "raw_p": 999999.0,
       "h": "m",
       "c": "bocinas_sonido",
@@ -169,7 +169,7 @@
     },
     {
       "s": "B-MM188JBL76-B2",
-      "p": 1649998.35,
+      "p": 1249998.75,
       "raw_p": 999999.0,
       "h": "m",
       "c": "bocinas_sonido",
@@ -178,7 +178,7 @@
     },
     {
       "s": "B-MM123JBL20-B1",
-      "p": 1649998.35,
+      "p": 1249998.75,
       "raw_p": 999999.0,
       "h": "m",
       "c": "bocinas_sonido",
@@ -187,7 +187,7 @@
     },
     {
       "s": "B-MM116JBL46-B1",
-      "p": 1649998.35,
+      "p": 1249998.75,
       "raw_p": 999999.0,
       "h": "m",
       "c": "bocinas_sonido",
@@ -196,7 +196,7 @@
     },
     {
       "s": "B-MM113JBL36-B2",
-      "p": 1649998.35,
+      "p": 1249998.75,
       "raw_p": 999999.0,
       "h": "m",
       "c": "bocinas_sonido",
@@ -205,7 +205,7 @@
     },
     {
       "s": "B-MM123JBL20-B2",
-      "p": 1649998.35,
+      "p": 1249998.75,
       "raw_p": 999999.0,
       "h": "m",
       "c": "bocinas_sonido",
@@ -214,7 +214,7 @@
     },
     {
       "s": "B-MM116JBL54-B2",
-      "p": 1649998.35,
+      "p": 1249998.75,
       "raw_p": 999999.0,
       "h": "m",
       "c": "bocinas_sonido",
@@ -223,7 +223,7 @@
     },
     {
       "s": "B-MM101HNK93-B1",
-      "p": 1649998.35,
+      "p": 1249998.75,
       "raw_p": 999999.0,
       "h": "m",
       "c": "bocinas_sonido",
@@ -232,7 +232,7 @@
     },
     {
       "s": "B-MM116JBL68-B1",
-      "p": 1649998.35,
+      "p": 1249998.75,
       "raw_p": 999999.0,
       "h": "m",
       "c": "bocinas_sonido",
@@ -241,7 +241,7 @@
     },
     {
       "s": "B-CE001GOO02-B1",
-      "p": 1649998.35,
+      "p": 1249998.75,
       "raw_p": 999999.0,
       "h": "m",
       "c": "smartphones_celulares",
@@ -250,7 +250,7 @@
     },
     {
       "s": "B-CE001GOO06-B1",
-      "p": 1649998.35,
+      "p": 1249998.75,
       "raw_p": 999999.0,
       "h": "m",
       "c": "smartphones_celulares",
@@ -268,7 +268,7 @@
     },
     {
       "s": "B-100001762",
-      "p": 0.35,
+      "p": 0.26,
       "raw_p": 0.21,
       "h": "m",
       "c": "accesorios_perifericos",
@@ -286,7 +286,7 @@
     },
     {
       "s": "B-PT001EPS09-B2",
-      "p": 1649998.35,
+      "p": 1249998.75,
       "raw_p": 999999.0,
       "h": "m",
       "c": "punto_de_venta",
@@ -295,7 +295,7 @@
     },
     {
       "s": "B-MM724EPS52-B2",
-      "p": 1649998.35,
+      "p": 1249998.75,
       "raw_p": 999999.0,
       "h": "m",
       "c": "proyectores_presentacion",
@@ -304,7 +304,7 @@
     },
     {
       "s": "B-AS151BRO30-B1",
-      "p": 1649998.35,
+      "p": 1249998.75,
       "raw_p": 999999.0,
       "h": "m",
       "c": "tintas_cartuchos",
@@ -312,13 +312,13 @@
       "n": "Brother BT5001M - Súper Alto Rendimiento - magenta. original-recarga de tinta-pa"
     }
   ],
-  "dropped_to_quarantine": 18,
-  "kept_in_quarantine": 1027,
+  "dropped_to_quarantine": 0,
+  "kept_in_quarantine": 1045,
   "jev_overrides_applied": 29,
   "img_verified_1": 15945,
   "img_honest_0": 2474,
-  "img_mpn_inherited": 1,
-  "img_placeholder_assigned": 1,
+  "img_mpn_inherited": 0,
+  "img_placeholder_assigned": 0,
   "total_compact": 19472,
   "total_active": 18393,
   "total_quarantined": 1079,
@@ -335,5 +335,5 @@
     "ofertas-y-liquidaciones": 200
   },
   "turnkey_configs_1322": 12,
-  "elapsed_sec": 283.23
+  "elapsed_sec": 61.78
 }

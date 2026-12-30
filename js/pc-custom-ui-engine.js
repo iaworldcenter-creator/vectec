@@ -143,7 +143,7 @@ function renderCatalogView() {
             const sku = p.sku;
             const title = (p.nombre || p.descripcion_completa || '').replace(/'/g, "&#39;").replace(/"/g, '&quot;');
             const price = p.precio_mxn || p.precio;
-            const original = p.precio_original || p.original || (price * 1.25);
+            const original = price;
             const img = p.local_img || p.img || `https://static.ctonline.mx/imagenes/${sku}/${sku}_400.jpg`;
             const marca = p.marca || 'CT';
             const desc = (p.desc || p.descripcion_completa || '').slice(0, 75);
@@ -180,20 +180,9 @@ function renderCatalogView() {
                     </div>
 
                     <div>
-                        <!-- Etiqueta de Mayoreo -->
-                        <div class="mb-1.5 flex items-center justify-between">
-                            <span class="text-[8px] font-mono text-amber-300 bg-amber-500/10 border border-amber-500/30 px-1.5 py-0.5 rounded">
-                                Mayoreo 10+ pzs (-5%)
-                            </span>
-                        </div>
-
                         <div class="pt-1.5 border-t border-slate-900 mb-2 flex flex-col gap-0.5">
-                            <div class="flex items-center justify-between gap-1 text-[10px] font-mono">
-                                <span class="text-slate-400 font-bold uppercase text-[8px]">Antes:</span>
-                                <span class="text-red-400 font-bold line-through bg-red-950/50 border border-red-500/40 px-1 py-0.2 rounded">$${original.toLocaleString('es-MX', { minimumFractionDigits: 2 })}</span>
-                            </div>
                             <div class="flex items-baseline justify-between">
-                                <span class="text-[9px] font-mono text-emerald-400 font-bold uppercase">Contado:</span>
+                                <span class="text-[9px] font-mono text-emerald-400 font-bold uppercase">Precio Directo:</span>
                                 <span class="text-sm sm:text-base font-black font-mono text-amber-400">
                                     $${price.toLocaleString('es-MX', { minimumFractionDigits: 2 })} <span class="text-[9px] text-amber-300/80 font-normal">MXN</span>
                                 </span>
@@ -229,7 +218,7 @@ function renderCatalogView() {
             const sku = p.sku;
             const title = (p.nombre || p.descripcion_completa || '').replace(/'/g, "&#39;").replace(/"/g, '&quot;');
             const price = p.precio_mxn || p.precio;
-            const original = p.precio_original || p.original || (price * 1.25);
+            const original = price;
             const img = p.local_img || p.img || `https://static.ctonline.mx/imagenes/${sku}/${sku}_400.jpg`;
             const marca = p.marca || 'CT';
             const desc = p.descripcion_completa || p.desc || '';
@@ -265,9 +254,6 @@ function renderCatalogView() {
                         <p class="text-slate-400 text-xs leading-relaxed font-normal">${desc}</p>
                         
                         <div class="mt-2 flex items-center gap-2 flex-wrap">
-                            <span class="text-[10px] font-mono text-amber-300 bg-amber-500/10 border border-amber-500/30 px-2 py-0.5 rounded">
-                                🏷️ Precio de Mayoreo a partir de 10 piezas (-5%)
-                            </span>
                             <span class="text-[10px] font-mono text-cyan-300 bg-cyan-950/60 border border-cyan-500/30 px-2 py-0.5 rounded">
                                 🛡️ Garantía Física 48h Pedro Moreno 501 A
                             </span>
@@ -277,7 +263,6 @@ function renderCatalogView() {
                     <!-- Precios y Acciones de Compra -->
                     <div class="w-full md:w-56 flex flex-col justify-between items-end border-t md:border-t-0 md:border-l border-slate-800/80 pt-3 md:pt-0 md:pl-4 shrink-0">
                         <div class="text-right w-full mb-3">
-                            <span class="text-[10px] font-mono text-slate-400 block line-through">Antes: $${original.toLocaleString('es-MX', { minimumFractionDigits: 2 })}</span>
                             <div class="text-lg sm:text-xl font-black font-mono text-amber-400">
                                 $${price.toLocaleString('es-MX', { minimumFractionDigits: 2 })} <span class="text-xs text-amber-300 font-normal">MXN</span>
                             </div>

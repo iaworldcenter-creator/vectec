@@ -255,7 +255,7 @@ body { background-color: #020617; color: #f8fafc; margin: 0; font-family: system
                 <a href="https://iaworldcenter-creator.github.io/ofertas-y-liquidaciones-/" class="px-2.5 py-1 rounded-xl bg-slate-950/90 hover:bg-slate-900 border border-slate-800 hover:border-red-500 text-red-300 text-xs font-bold flex items-center gap-1.5 shrink-0 transition"><i class="fa-solid fa-tags text-[11px]"></i> Liquidaciones</a>
                 </div>
             <div class="shrink-0 flex items-center pl-1 border-l border-slate-800">
-                <button id="header-account-btn" onclick="toggleAccountModal()" aria-label="Mi Cuenta, Domicilio y Cashback" title="Mi Cuenta y Cashback" class="cursor-pointer active:scale-95 transition"></button>
+                <button id="header-account-btn" onclick="toggleAccountModal()" aria-label="Mi Cuenta y Domicilio" title="Mi Cuenta y Domicilio" class="cursor-pointer active:scale-95 transition"></button>
             </div>
         </div>
 
@@ -326,26 +326,22 @@ body { background-color: #020617; color: #f8fafc; margin: 0; font-family: system
         }
     </style>
     <div class="marquee-track-active flex gap-8 items-center text-xs font-black uppercase tracking-wider whitespace-nowrap">
-        <span class="flex items-center gap-1.5">🚚 ¡ENVÍO GRATIS en compras a partir de ,500 MXN!</span>
+        <span class="flex items-center gap-1.5">🚚 ¡ENVÍO GRATIS en piezas compactas a partir de $3,000 MXN!</span>
         <span class="text-slate-900 font-bold">•</span>
-        <span class="flex items-center gap-1.5">💰 5% DE CASHBACK acumulable con registro activo.</span>
+        <span class="flex items-center gap-1.5">🏷️ PRECIOS DIRECTOS VECTEC (+25%) desde la primera pieza.</span>
         <span class="text-slate-900 font-bold">•</span>
-        <span class="flex items-center gap-1.5">📦 PRECIO DE MAYOREO: 15% de descuento directo a partir de 10 piezas.</span>
-        <span class="text-slate-900 font-bold">•</span>
-        <span class="flex items-center gap-1.5">⚠️ CONDICIÓN: Sin registro no hay cashback acumulable.</span>
+        <span class="flex items-center gap-1.5">📍 RECOLECCIÓN GRATIS en Pedro Moreno 501 A, GDL Centro.</span>
         <span class="text-slate-900 font-bold">•</span>
         <span class="flex items-center gap-1.5">🛒 BOUTIQUES ESPECIALIZADAS, UN SOLO CARRITO GLOBAL.</span>
         <span class="text-slate-900 font-bold">•</span>
         <span class="flex items-center gap-1.5">💳 Pagos con tarjeta bancaria y transferencias SPEI.</span>
         <span class="text-slate-900 font-bold">•</span>
         <!-- Bucle duplicado para ciclo continuo -->
-        <span class="flex items-center gap-1.5">🚚 ¡ENVÍO GRATIS en compras a partir de ,500 MXN!</span>
+        <span class="flex items-center gap-1.5">🚚 ¡ENVÍO GRATIS en piezas compactas a partir de $3,000 MXN!</span>
         <span class="text-slate-900 font-bold">•</span>
-        <span class="flex items-center gap-1.5">💰 5% DE CASHBACK acumulable con registro activo.</span>
+        <span class="flex items-center gap-1.5">🏷️ PRECIOS DIRECTOS VECTEC (+25%) desde la primera pieza.</span>
         <span class="text-slate-900 font-bold">•</span>
-        <span class="flex items-center gap-1.5">📦 PRECIO DE MAYOREO: 15% de descuento directo a partir de 10 piezas.</span>
-        <span class="text-slate-900 font-bold">•</span>
-        <span class="flex items-center gap-1.5">⚠️ CONDICIÓN: Sin registro no hay cashback acumulable.</span>
+        <span class="flex items-center gap-1.5">📍 RECOLECCIÓN GRATIS en Pedro Moreno 501 A, GDL Centro.</span>
         <span class="text-slate-900 font-bold">•</span>
         <span class="flex items-center gap-1.5">🛒 BOUTIQUES ESPECIALIZADAS, UN SOLO CARRITO GLOBAL.</span>
         <span class="text-slate-900 font-bold">•</span>
@@ -1230,36 +1226,7 @@ body { background-color: #020617; color: #f8fafc; margin: 0; font-family: system
         const priceNum = parseFloat(product.precio);
         const shippingFee = priceNum >= 1500 ? 0 : 49;
         const shippingText = shippingFee === 0 ? "GRATIS" : `$${shippingFee.toFixed(2)} MXN`;
-        const shippingSubnotice = shippingFee === 0 ? "¡Califica para Envío Gratis!" : "Envío gratis a partir de $1,500.00 MXN";
-        
-        const wholesaleText = `Precio especial para mayoristas: Obtén 15% de descuento a partir de la pieza 10.`;
-        
-        const storedAddress = localStorage.getItem("user_delivery_address");
-        let cashbackHtml = "";
-        const cashbackAmount = (priceNum * 0.05).toFixed(2);
-        
-        if (storedAddress) {
-            const addr = JSON.parse(storedAddress);
-            if (addr.email && addr.phone) {
-                cashbackHtml = `
-                    <div class="bg-emerald-500/10 border border-emerald-500/30 rounded-2xl p-3 flex flex-col gap-1 text-[11px] text-slate-200">
-                        <span class="text-emerald-400 font-black flex items-center gap-1.5"><i class="fa-solid fa-circle-check"></i> Cashback del 5% Activo</span>
-                        <span>Se acreditarán <strong class="text-white">$${cashbackAmount} MXN</strong> a tu cuenta de usuario al finalizar la compra.</span>
-                    </div>
-                `;
-            }
-        }
-        
-        if (!cashbackHtml) {
-            cashbackHtml = `
-                <div class="bg-slate-900 border border-slate-800 rounded-2xl p-3.5 flex flex-col gap-2 text-[11px] text-slate-400">
-                    <span class="text-amber-500 font-black flex items-center gap-1.5"><i class="fa-solid fa-gift"></i> Desbloquear 5% de Cashback</span>
-                    <span>Obtén <strong class="text-white">$${cashbackAmount} MXN</strong> de saldo de regalo en esta compra. Regístrate gratis o ingresa tus datos en el newsletter para activar el beneficio.</span>
-                    <button onclick="openDeliveryModal()" class="bg-slate-800 hover:bg-slate-750 text-white font-bold py-1.5 rounded-lg text-[10px] transition cursor-pointer text-center min-h-[48px] w-full">Registrar Cuenta Gratis</button>
-                    <span class="text-[9px] text-slate-500 leading-tight">Nota: Sin registro de correo y teléfono no se genera cashback.</span>
-                </div>
-            `;
-        }
+        const shippingSubnotice = shippingFee === 0 ? "¡Califica para Envío Gratis!" : "Envío gratis en piezas compactas a partir de $3,000.00 MXN";
         
         let displayImg = product.imagen;
         if (displayImg && typeof displayImg === 'string' && displayImg.startsWith('assets/img')) {
@@ -1302,7 +1269,7 @@ body { background-color: #020617; color: #f8fafc; margin: 0; font-family: system
                 <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4 flex flex-col gap-1.5 text-xs text-slate-300 shadow-sm">
                     <span class="font-black text-cyan-400 flex items-center gap-1.5"><i class="fa-solid fa-fire"></i> ¿Por qué elegir este artículo?</span>
                     <p class="leading-relaxed">Este producto oficial del Ecosistema es el favorito de los clientes por su durabilidad superior, componentes premium y garantía local directa inmediata de fábrica.</p>
-                    <span class="font-bold text-white mt-1">Precio Unitario Promocional: <span class="text-emerald-400 text-sm font-black">$${parseFloat(product.precio).toFixed(2)} MXN</span></span>
+                    <span class="font-bold text-white mt-1">Precio Unitario Directo: <span class="text-emerald-400 text-sm font-black">$${parseFloat(product.precio).toFixed(2)} MXN</span></span>
                 </div>
                 
                 <!-- Tabla de Especificaciones -->
@@ -1343,14 +1310,11 @@ body { background-color: #020617; color: #f8fafc; margin: 0; font-family: system
                     <span class="text-[9px] text-slate-500 leading-tight">${shippingSubnotice}</span>
                 </div>
                 
-                <!-- Mayoreo -->
+                <!-- Precio Directo -->
                 <div class="bg-slate-950 border border-slate-800 rounded-xl p-3 flex flex-col gap-0.5 text-[11px] text-slate-300">
-                    <span class="text-amber-500 font-bold uppercase text-[9px] tracking-wider">Módulo de Mayoreo</span>
-                    <span>${wholesaleText}</span>
+                    <span class="text-emerald-400 font-bold uppercase text-[9px] tracking-wider">Tarifa Directa VECTEC</span>
+                    <span>Precio neto en MXN directamente sobre costo mayorista desde la primera pieza.</span>
                 </div>
-                
-                <!-- Cashback -->
-                ${cashbackHtml}
 
                 <!-- Consejos y Labores de Venta (Buy Box) -->
                 <div class="bg-cyan-950/40 border border-cyan-850 rounded-xl p-3 text-[10px] text-slate-300 flex flex-col gap-1">
@@ -1440,8 +1404,8 @@ body { background-color: #020617; color: #f8fafc; margin: 0; font-family: system
                 resp = `Hacemos entregas locales. El costo de envío es de $49.00 MXN (GRATIS si tu compra supera los $1,500.00 MXN).`;
             } else if (low.includes("stock") || low.includes("disponibilidad") || low.includes("existencias")) {
                 resp = `Este producto está disponible para envío inmediato. Disponibilidad actual: ${product.inventario_tipo || 'En Stock'}.`;
-            } else if (low.includes("cashback") || low.includes("recompensa")) {
-                resp = `Ofrecemos un 5% de Cashback ($${(parseFloat(product.precio) * 0.05).toFixed(2)} MXN de regalo) en esta compra, únicamente si registras tu correo y teléfono.`;
+            } else if (low.includes("envío gratis") || low.includes("envio gratis")) {
+                resp = `Los pedidos mayores a $3,000.00 MXN en piezas compactas cuentan con envío estándar incluido.`;
             }
             
             const bDiv = document.createElement("div");
@@ -1555,19 +1519,19 @@ body { background-color: #020617; color: #f8fafc; margin: 0; font-family: system
                     </div>
                 </div>
 
-                <!-- Columna 3: Ahorro, 5% Cashback & Logística Uber Flash -->
+                <!-- Columna 3: Precios Directos & Logística Uber Flash -->
                 <div class="flex flex-col gap-3">
                     <h3 class="text-sm font-black text-white uppercase tracking-wider mb-1 flex items-center gap-2">
-                        <i class="fa-solid fa-coins text-emerald-400"></i> Ahorro, Cashback & Despacho Local
+                        <i class="fa-solid fa-truck-fast text-emerald-400"></i> Precios Directos & Despacho Local
                     </h3>
                     <div class="space-y-2.5 text-[11px] text-slate-300 leading-relaxed">
                         <div class="bg-slate-900/90 p-3 rounded-2xl border border-emerald-500/40 space-y-1">
                             <div class="flex items-center gap-2 text-emerald-400 font-mono font-black text-xs">
-                                <i class="fa-solid fa-piggy-bank text-amber-400 text-sm"></i>
-                                <span>5% DE CASHBACK EN CADA COMPRA</span>
+                                <i class="fa-solid fa-tags text-amber-400 text-sm"></i>
+                                <span>PRECIOS DIRECTOS VECTEC (+25%)</span>
                             </div>
                             <p class="text-[10.5px] text-slate-300">
-                                Registra tu domicilio para acumular 5% de saldo en todas tus órdenes de cualquier boutique del ecosistema.
+                                Catálogo actualizado con precios netos sobre costo mayorista para ofrecer el mejor precio desde la primera pieza.
                             </p>
                         </div>
 

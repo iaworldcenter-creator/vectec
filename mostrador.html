@@ -7,7 +7,7 @@
     <meta name="google-site-verification" content="2xIPYIU_imoZjFogZhoFRuepS7PFhXQloOamPV7ex6Q" />
     <meta name="google-site-verification" content="BwSy5nNuFFrHJUtxe189nJtPxM4h5QY-SxK1V8wqYDE" />
     <title>Modo Mostrador & Terminal POS | VECTEC Pedro Moreno 501 A</title>
-    <meta name="description" content="Terminal de alta densidad y punto de venta dedicado para consulta ágil de existencias, SKUs, precios de mayoreo y gestión de pedidos en VECTEC.">
+    <meta name="description" content="Terminal de alta densidad y punto de venta dedicado para consulta ágil de existencias, SKUs, precios directos y gestión de pedidos en VECTEC.">
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <script src="https://cdn.tailwindcss.com"></script>
@@ -25,7 +25,7 @@
 
         @media print {
             body { background: #ffffff !important; color: #000000 !important; height: auto !important; overflow: visible !important; }
-            header, main, #posActionsRow, #wholesaleToggleBtn, #wholesaleBadgeBtn, .no-print, button, .touch-btn { display: none !important; }
+            header, main, #posActionsRow, .no-print, button, .touch-btn { display: none !important; }
             aside { width: 100% !important; border: none !important; background: #ffffff !important; color: #000000 !important; padding: 0 !important; }
             #posTicketList { overflow: visible !important; max-height: none !important; padding: 0 !important; }
             #posTicketList * { color: #000000 !important; border-color: #cccccc !important; }
@@ -130,9 +130,9 @@
                         <span class="inline-flex items-center gap-1 bg-slate-950 px-2 py-0.5 rounded border border-slate-800 text-slate-300">
                             <kbd class="font-bold text-cyan-400">F4</kbd> Imprimir Ticket
                         </span>
-                        <button type="button" onclick="toggleWholesaleMode()" id="wholesaleBadgeBtn" class="inline-flex items-center gap-1.5 bg-slate-950 hover:bg-slate-800 px-2.5 py-0.5 rounded border border-slate-700 hover:border-amber-600 transition cursor-pointer">
-                            <kbd class="font-bold text-amber-400">F8</kbd> Tarifa: <span id="wholesaleStatusText" class="text-slate-300 font-bold">Menudeo Normal</span>
-                        </button>
+                        <span class="inline-flex items-center gap-1.5 bg-slate-950 px-2.5 py-0.5 rounded border border-emerald-700/50 text-emerald-300 font-bold">
+                            Tarifa Directa VECTEC (+25%)
+                        </span>
                     </div>
                     <span class="text-[10px] text-slate-500 hidden sm:inline">Lector de código de barras listo</span>
                 </div>
@@ -160,20 +160,13 @@
 
         <!-- PANEL DERECHO: TICKET DE VENTA / COTIZADOR EN TIEMPO REAL -->
         <aside class="w-full md:w-[380px] lg:w-[430px] bg-slate-900 flex flex-col shrink-0 border-t md:border-t-0 border-slate-800">
-            <!-- ENCABEZADO DEL TICKET CON CONTROLES F2 / F8 -->
+            <!-- ENCABEZADO DEL TICKET CON CONTROLES F2 -->
             <div class="p-3 bg-slate-950 border-b border-slate-800 flex items-center justify-between">
                 <div class="flex items-center gap-2">
                     <i class="fa-solid fa-receipt text-cyan-400 text-base"></i>
                     <span class="font-bold text-sm text-white">Ticket Mostrador</span>
                 </div>
                 <div class="flex items-center gap-2">
-                    <button type="button" 
-                            onclick="toggleWholesaleMode()" 
-                            id="wholesaleToggleBtn" 
-                            class="touch-btn h-9 px-2.5 bg-slate-800 hover:bg-amber-950 text-slate-300 hover:text-amber-300 text-xs font-mono font-bold rounded-lg border border-slate-700 hover:border-amber-600 flex items-center gap-1.5 transition cursor-pointer" 
-                            title="Conmutar entre precio menudeo y mayoreo general (F8)">
-                        <i class="fa-solid fa-tags text-cyan-400"></i> <span id="wholesaleBtnLabel">F8 Mayoreo</span>
-                    </button>
                     <button type="button" 
                             onclick="clearPosTicket()" 
                             class="touch-btn h-9 px-2.5 bg-red-950/50 hover:bg-red-900 text-red-300 text-xs font-mono font-bold rounded-lg border border-red-800/60 flex items-center gap-1 transition cursor-pointer" 
@@ -204,12 +197,8 @@
             <div class="p-4 bg-slate-950 border-t border-slate-800 space-y-3 shrink-0">
                 <div class="space-y-1.5 text-xs font-mono">
                     <div class="flex justify-between text-slate-400">
-                        <span>Subtotal Menudeo:</span>
+                        <span>Subtotal:</span>
                         <span id="pos-subtotal" class="font-bold text-white">$0.00 MXN</span>
-                    </div>
-                    <div class="flex justify-between text-emerald-400">
-                        <span>Descuento Mayoreo (-10%):</span>
-                        <span id="pos-discount" class="font-bold">$0.00 MXN</span>
                     </div>
                     <div class="flex justify-between text-sm sm:text-base font-black text-white border-t border-slate-800 pt-2">
                         <span>TOTAL A COBRAR:</span>
@@ -239,7 +228,6 @@
         let inventory = [];
         let ticketItems = [];
         let currentFilter = 'all';
-        let forceWholesaleMode = false;
 
         document.addEventListener("DOMContentLoaded", async () => {
             await loadPosInventory();
@@ -300,53 +288,8 @@
                 else if (e.key === 'F4') {
                     e.preventDefault();
                     printPosTicket();
-                } 
-                // F8: Conmutar entre precio menudeo y mayoreo (-10%)
-                else if (e.key === 'F8') {
-                    e.preventDefault();
-                    toggleWholesaleMode();
-                    focusSearchInput();
                 }
             });
-        }
-
-        function toggleWholesaleMode() {
-            forceWholesaleMode = !forceWholesaleMode;
-            updateWholesaleUI();
-            renderTicket();
-            focusSearchInput();
-        }
-
-        function updateWholesaleUI() {
-            const badgeText = document.getElementById("wholesaleStatusText");
-            const toggleBtn = document.getElementById("wholesaleToggleBtn");
-            const btnLabel = document.getElementById("wholesaleBtnLabel");
-
-            if (forceWholesaleMode) {
-                if (badgeText) {
-                    badgeText.innerText = "MAYOREO ACTIVO (-10%)";
-                    badgeText.className = "text-amber-300 font-black";
-                }
-                if (toggleBtn) {
-                    toggleBtn.classList.remove("bg-slate-800", "text-slate-300", "border-slate-700");
-                    toggleBtn.classList.add("bg-amber-950", "text-amber-300", "border-amber-500");
-                }
-                if (btnLabel) {
-                    btnLabel.innerText = "F8 Mayoreo ON";
-                }
-            } else {
-                if (badgeText) {
-                    badgeText.innerText = "Menudeo Normal";
-                    badgeText.className = "text-slate-300 font-bold";
-                }
-                if (toggleBtn) {
-                    toggleBtn.classList.remove("bg-amber-950", "text-amber-300", "border-amber-500");
-                    toggleBtn.classList.add("bg-slate-800", "text-slate-300", "border-slate-700");
-                }
-                if (btnLabel) {
-                    btnLabel.innerText = "F8 Mayoreo";
-                }
-            }
         }
 
         function setupSearch() {
@@ -427,15 +370,11 @@
                         </div>
                     </div>
 
-                    <!-- PRECIOS DUALES: MENUDEO Y MAYOREO -->
+                    <!-- PRECIO DIRECTO MOSTRADOR -->
                     <div class="pt-2 border-t border-slate-800/80 flex items-center justify-between text-xs font-mono">
                         <div>
-                            <span class="text-[9px] text-slate-400 block">Menudeo:</span>
-                            <span class="font-bold text-white text-xs">$${item.p.toLocaleString('es-MX', { minimumFractionDigits: 2 })}</span>
-                        </div>
-                        <div class="text-right">
-                            <span class="text-[9px] text-amber-300 font-bold block">Mayoreo (-10%):</span>
-                            <span class="font-black text-emerald-400 text-xs">$${(item.p * 0.90).toLocaleString('es-MX', { minimumFractionDigits: 2 })}</span>
+                            <span class="text-[9px] text-slate-400 block">Precio Directo:</span>
+                            <span class="font-black text-emerald-400 text-xs">$${item.p.toLocaleString('es-MX', { minimumFractionDigits: 2 })} MXN</span>
                         </div>
                     </div>
                 </div>
@@ -492,8 +431,7 @@
             }
 
             container.innerHTML = ticketItems.map(item => {
-                const isWholesale = forceWholesaleMode || (item.qty >= 10);
-                const unitPrice = isWholesale ? Math.round(item.price * 0.90 * 100) / 100 : item.price;
+                const unitPrice = item.price;
                 const itemTotal = unitPrice * item.qty;
 
                 return `
@@ -501,7 +439,6 @@
                         <div class="flex-1 min-w-0">
                             <div class="flex items-center gap-1.5">
                                 <span class="text-[10px] font-mono font-bold text-cyan-400">${item.sku}</span>
-                                ${isWholesale ? '<span class="text-[9px] font-mono font-bold px-1.5 py-0.2 rounded bg-amber-500/20 text-amber-300 border border-amber-500/40">MAYOREO -10%</span>' : ''}
                             </div>
                             <h4 class="text-xs font-medium text-white truncate">${escapeHtml(item.name)}</h4>
                             <div class="text-[11px] font-mono text-slate-400">
@@ -527,21 +464,13 @@
 
         function calculateTicketTotals() {
             let subtotal = 0;
-            let total = 0;
 
             ticketItems.forEach(item => {
-                const regular = item.price * item.qty;
-                const isWholesale = forceWholesaleMode || (item.qty >= 10);
-                const unit = isWholesale ? Math.round(item.price * 0.90 * 100) / 100 : item.price;
-                subtotal += regular;
-                total += unit * item.qty;
+                subtotal += (item.price * item.qty);
             });
 
-            const discount = subtotal - total;
-
             document.getElementById("pos-subtotal").innerText = `$${subtotal.toLocaleString('es-MX', { minimumFractionDigits: 2 })} MXN`;
-            document.getElementById("pos-discount").innerText = discount > 0 ? `-$${discount.toLocaleString('es-MX', { minimumFractionDigits: 2 })} MXN` : "$0.00 MXN";
-            document.getElementById("pos-total").innerText = `$${total.toLocaleString('es-MX', { minimumFractionDigits: 2 })} MXN`;
+            document.getElementById("pos-total").innerText = `$${subtotal.toLocaleString('es-MX', { minimumFractionDigits: 2 })} MXN`;
         }
 
         function clearPosTicket() {
@@ -551,8 +480,6 @@
             }
             if (confirm("¿Limpiar la venta actual y generar un nuevo ticket?")) {
                 ticketItems = [];
-                forceWholesaleMode = false;
-                updateWholesaleUI();
                 renderTicket();
             }
             focusSearchInput();
@@ -610,15 +537,11 @@
                 return;
             }
 
-            let subtotal = 0;
             let total = 0;
             const itemsText = ticketItems.map(item => {
-                const isWholesale = forceWholesaleMode || (item.qty >= 10);
-                const unit = isWholesale ? Math.round(item.price * 0.90 * 100) / 100 : item.price;
-                const itemTot = unit * item.qty;
-                subtotal += (item.price * item.qty);
+                const itemTot = item.price * item.qty;
                 total += itemTot;
-                return `• ${item.qty}x [${item.sku}] ${item.name} - $${itemTot.toLocaleString('es-MX', { minimumFractionDigits: 2 })} MXN ${isWholesale ? '(Mayoreo -10%)' : ''}`;
+                return `• ${item.qty}x [${item.sku}] ${item.name} - $${itemTot.toLocaleString('es-MX', { minimumFractionDigits: 2 })} MXN`;
             }).join('%0A');
 
             const msg = `*📋 TICKET DE VENTA / COTIZACIÓN MOSTRADOR VECTEC*%0A` +

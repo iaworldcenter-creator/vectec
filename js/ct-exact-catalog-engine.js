@@ -247,8 +247,8 @@ window.normalizeProductItem = function(p) {
     if (!p) return null;
     const priceMxn = p.precio_mxn || p.p || p.precio || p.priceMxn || 0;
     const priceUsd = p.precio_usd || p.u || p.priceUsd || (priceMxn / 19.50);
-    const orig = p.precio_original || p.o || p.orig || (priceMxn * 1.3333);
-    const may = p.precio_mayoreo_10pzs || p.y || p.may || (priceMxn * 0.90);
+    const orig = priceMxn;
+    const may = priceMxn;
     const mayUsd = p.precio_mayoreo_usd || p.mayUsd || (may / 19.50);
     const sku = p.sku || p.s || p.clave || '';
     const cat = p.categoria_clasificada || p.c || p.cat || 'accesorios_perifericos';
@@ -1108,10 +1108,6 @@ function renderProductCardHTML(p, viewStyle, isPriority = false) {
     if (viewStyle === 'grid') {
         return `
             <article class="bg-slate-900/95 hover:bg-slate-850 border border-slate-800 hover:border-cyan-400/80 rounded-2xl p-3.5 flex flex-col justify-between transition group shadow-xl hover:shadow-cyan-500/10 relative overflow-hidden text-slate-100">
-                <div class="absolute -top-7 -left-7 w-16 h-16 bg-gradient-to-br from-red-600 to-amber-600 rotate-[-45deg] flex items-end justify-center pb-0.5 shadow-md z-10">
-                    <span class="text-[7.5px] font-black text-white uppercase tracking-tighter">-25% DTO</span>
-                </div>
-
                 <div>
                     <!-- Foto Cuadrada 1080x1080 WebP -->
                     <div onclick="openProductDetailModal('${item.sku}')" class="w-full aspect-square bg-slate-950/90 border border-slate-800/80 rounded-xl p-2 mb-2 group-hover:border-cyan-500/40 transition cursor-pointer flex items-center justify-center">
@@ -1144,10 +1140,6 @@ function renderProductCardHTML(p, viewStyle, isPriority = false) {
                         <span class="text-sm font-black text-emerald-300 block font-mono tracking-tight drop-shadow-[0_0_8px_rgba(52,211,153,0.3)]">
                             ${window.formatPriceDisplay(item.priceMxn, item.priceUsd)}
                         </span>
-                        <div class="flex items-center justify-between gap-1 text-[10px] font-mono px-1">
-                            <span class="inline-block bg-red-950/70 border border-red-500/50 text-red-300 line-through text-[10px] font-mono px-1 py-0.5 rounded shadow-sm">${window.formatPriceDisplay(item.orig, (item.priceUsd || (item.priceMxn/19.5))*1.33)}</span>
-                            <span class="text-amber-300 font-bold text-[10px]">Mayoreo: ${window.formatPriceDisplay(item.may, item.mayUsd)}</span>
-                        </div>
                     </div>
 
                     <div class="text-center text-[9px] font-mono font-bold mb-1 flex items-center justify-center gap-1">
@@ -1213,7 +1205,6 @@ function renderProductCardHTML(p, viewStyle, isPriority = false) {
                 </div>
                 <div class="flex sm:flex-col items-center sm:items-end justify-between w-full sm:w-48 border-t sm:border-t-0 sm:border-l border-slate-800 pt-2 sm:pt-0 sm:pl-4 shrink-0 space-y-2">
                     <div class="text-right">
-                        <span class="text-[10px] text-slate-500 line-through font-mono block">${window.formatPriceDisplay(item.orig, (item.priceUsd || (item.priceMxn/19.5))*1.33)}</span>
                         <div class="text-sm sm:text-base font-black text-emerald-400 font-mono">${window.formatPriceDisplay(item.priceMxn, item.priceUsd)}</div>
                     </div>
                     <div class="flex gap-1.5 w-full">
@@ -2680,12 +2671,8 @@ window.openProductDetailModal = function(sku) {
                     <div class="p-4 bg-slate-950 rounded-2xl border border-slate-800 space-y-3">
                         <div class="flex items-baseline justify-between">
                             <div>
-                                <span class="text-xs text-slate-500 line-through font-mono block">${window.formatPriceDisplay(p.orig, (p.priceUsd)*1.33)}</span>
                                 <div class="text-xl font-black text-emerald-400 font-mono">${window.formatPriceDisplay(p.priceMxn, p.priceUsd)}</div>
                             </div>
-                            <span class="text-xs font-mono text-amber-400 font-bold bg-amber-500/10 px-2 py-1 rounded-lg">
-                                Mayoreo: ${window.formatPriceDisplay(p.may, p.mayUsd)}
-                            </span>
                         </div>
 
                         <div class="text-[11px] font-mono text-slate-400 space-y-1.5">

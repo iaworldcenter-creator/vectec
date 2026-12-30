@@ -91,7 +91,6 @@ function executeMasterSearchInstant(e) {
                         <h4 class="text-white text-xs font-bold truncate group-hover:text-cyan-300 leading-tight" title="${safeTitle}">${item.nombre}</h4>
                         <div class="flex items-baseline gap-2 mt-0.5">
                             <span class="text-xs font-mono font-black text-amber-400">$${item.precio.toLocaleString('es-MX', { minimumFractionDigits: 2 })} MXN</span>
-                            ${item.original ? `<span class="text-[9px] font-mono text-slate-500 line-through">$${item.original.toLocaleString('es-MX', { minimumFractionDigits: 2 })}</span>` : ''}
                         </div>
                     </div>
                 </div>

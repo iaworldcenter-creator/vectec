@@ -95,8 +95,8 @@ function normalizeProduct(p) {
     if (!p) return null;
     const priceMxn = p.precio_mxn || p.p || p.precio || 0;
     const priceUsd = p.precio_usd || p.u || (priceMxn / 19.50);
-    const orig = p.precio_original || p.o || (priceMxn * 1.3333);
-    const may = p.precio_mayoreo_10pzs || p.y || (priceMxn * 0.90);
+    const orig = priceMxn;
+    const may = priceMxn;
     const mayUsd = p.precio_mayoreo_usd || (may / 19.50);
     const sku = p.sku || p.s || p.clave || '';
     const cat = p.categoria_clasificada || p.c || 'accesorios_perifericos';
