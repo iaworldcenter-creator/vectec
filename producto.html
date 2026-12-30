@@ -350,7 +350,7 @@ body { background-color: #020617; color: #f8fafc; margin: 0; font-family: system
         }
     </style>
     <div class="marquee-track-active flex gap-8 items-center text-xs font-black uppercase tracking-wider whitespace-nowrap">
-        <span class="flex items-center gap-1.5">🚚 ¡ENVÍO GRATIS en piezas compactas a partir de $3,000 MXN!</span>
+        <span class="flex items-center gap-1.5">🚚 ENVÍOS EN TODO MÉXICO (Moto &lt; $2,000 MXN · Paquetería 2–7 días ≥ $2,000 MXN)</span>
         <span class="text-slate-900 font-bold">•</span>
         <span class="flex items-center gap-1.5">🏷️ PRECIOS DIRECTOS VECTEC desde la primera pieza.</span>
         <span class="text-slate-900 font-bold">•</span>
@@ -361,7 +361,7 @@ body { background-color: #020617; color: #f8fafc; margin: 0; font-family: system
         <span class="flex items-center gap-1.5">💳 Pagos con tarjeta bancaria y transferencias SPEI.</span>
         <span class="text-slate-900 font-bold">•</span>
         <!-- Bucle duplicado para ciclo continuo -->
-        <span class="flex items-center gap-1.5">🚚 ¡ENVÍO GRATIS en piezas compactas a partir de $3,000 MXN!</span>
+        <span class="flex items-center gap-1.5">🚚 ENVÍOS EN TODO MÉXICO (Moto &lt; $2,000 MXN · Paquetería 2–7 días ≥ $2,000 MXN)</span>
         <span class="text-slate-900 font-bold">•</span>
         <span class="flex items-center gap-1.5">🏷️ PRECIOS DIRECTOS VECTEC desde la primera pieza.</span>
         <span class="text-slate-900 font-bold">•</span>
@@ -1262,10 +1262,10 @@ body { background-color: #020617; color: #f8fafc; margin: 0; font-family: system
             return;
         }
         
-        const priceNum = parseFloat(product.precio);
-        const shippingFee = priceNum >= 1500 ? 0 : 49;
-        const shippingText = shippingFee === 0 ? "GRATIS" : `$${shippingFee.toFixed(2)} MXN`;
-        const shippingSubnotice = shippingFee === 0 ? "¡Califica para Envío Gratis!" : "Envío gratis en piezas compactas a partir de $3,000.00 MXN";
+        const priceNum = parseFloat(product.precio) || 0;
+        const shippingFee = priceNum >= 2000 ? 180 : 35;
+        const shippingText = priceNum >= 2000 ? `$180.00 MXN Paquetería (2–7 días)` : `Desde $${shippingFee.toFixed(2)} MXN Moto GDL / $180 Nacional`;
+        const shippingSubnotice = priceNum >= 2000 ? "Paquetería asegurada en 2 a 7 días hábiles · Flete pagado por el cliente" : "Entrega el mismo día en moto en ZMG (< $2,000 MXN) · Flete pagado por el cliente";
         
         let displayImg = product.imagen;
         if (displayImg && typeof displayImg === 'string' && displayImg.startsWith('assets/img')) {
@@ -1357,8 +1357,8 @@ body { background-color: #020617; color: #f8fafc; margin: 0; font-family: system
 
                 <!-- Consejos y Labores de Venta (Buy Box) -->
                 <div class="bg-cyan-950/40 border border-cyan-850 rounded-xl p-3 text-[10px] text-slate-300 flex flex-col gap-1">
-                    <span class="text-cyan-400 font-bold flex items-center gap-1"><i class="fa-solid fa-lightbulb"></i> Consejo de Ahorro</span>
-                    <span>Agrega más productos a tu pedido y supera los $1,500 MXN para conseguir <strong>Envío Gratis</strong> a domicilio.</span>
+                    <span class="text-cyan-400 font-bold flex items-center gap-1"><i class="fa-solid fa-truck-fast"></i> Envíos y Devoluciones</span>
+                    <span>Todo envío tiene costo a cargo del cliente (&lt;$2,000 Moto ZMG mismo día · ≥$2,000 Paquetería 2–7 días hábiles). Devoluciones hasta <strong>30 días</strong> (envío pagado por el cliente).</span>
                 </div>
                 
                 <!-- Botones de compra (Alto contraste garantizado) -->
@@ -1439,12 +1439,10 @@ body { background-color: #020617; color: #f8fafc; margin: 0; font-family: system
             const low = txt.toLowerCase();
             if (low.includes("precio") || low.includes("cuánto cuesta") || low.includes("costo")) {
                 resp = `El precio de este producto (${product.nombre}) es de $${parseFloat(product.precio).toFixed(2)} MXN.`;
-            } else if (low.includes("envío") || low.includes("entrega") || low.includes("domicilio")) {
-                resp = `Hacemos entregas locales. El costo de envío es de $49.00 MXN (GRATIS si tu compra supera los $1,500.00 MXN).`;
-            } else if (low.includes("stock") || low.includes("disponibilidad") || low.includes("existencias")) {
-                resp = `Este producto está disponible para envío inmediato. Disponibilidad actual: ${product.inventario_tipo || 'En Stock'}.`;
             } else if (low.includes("envío gratis") || low.includes("envio gratis")) {
-                resp = `Los pedidos mayores a $3,000.00 MXN en piezas compactas cuentan con envío estándar incluido.`;
+                resp = `Todas las compras a domicilio llevan costo de envío a cargo del cliente: desde $35 MXN en moto local (< $2,000 MXN en GDL) o $180 MXN en paquetería (2 a 7 días hábiles para ≥ $2,000 MXN o foráneo).`;
+            } else if (low.includes("envío") || low.includes("entrega") || low.includes("domicilio") || low.includes("devoluc")) {
+                resp = `Envío a cargo del cliente en todas las compras: moto el mismo día en GDL (< $2,000 MXN, desde $35 MXN) o paquetería asegurada en 2 a 7 días hábiles ($180 MXN). Devoluciones hasta 30 días (envío pagado por el cliente).`;
             }
             
             const bDiv = document.createElement("div");
@@ -1627,7 +1625,7 @@ body { background-color: #020617; color: #f8fafc; margin: 0; font-family: system
                     </p>
                     <p class="flex items-center gap-2">
                         <i class="fa-solid fa-phone text-cyan-400 shrink-0"></i>
-                        <span>Teléfono Fijo: <a href="tel:3336136348" class="text-slate-200 hover:text-cyan-400 font-mono font-bold">(33) 3613 6348</a></span>
+                        <span>Teléfono Fijo: <a href="tel:3336136648" class="text-slate-200 hover:text-cyan-400 font-mono font-bold">(33) 3613 6648</a></span>
                     </p>
                     <p class="flex items-center gap-2">
                         <i class="fa-brands fa-whatsapp text-emerald-400 shrink-0 text-sm"></i>
@@ -1733,10 +1731,10 @@ body { background-color: #020617; color: #f8fafc; margin: 0; font-family: system
     <script defer src="js/ct-showcase-data.js?v=20261229_fix3"></script>
     <script defer src="js/cart-engine.js?v=20261229_fix3"></script>
     <script defer src="js/ux-engine.js?v=20261229_fix3"></script>
-    <script defer src="js/shared-cart-whatsapp.js?v=20261229_fix3"></script>
+    <script defer src="js/shared-cart-whatsapp.js?v=20261229_ship1"></script>
     <script defer src="js/shared-flyout.js?v=20261229_fix3"></script>
     <script defer src="js/shared-instant-search.js?v=20261229_fix3"></script>
-    <script defer src="js/shared-product-modal.js?v=20261229_mxn2"></script>
+    <script defer src="js/shared-product-modal.js?v=20261229_ship1"></script>
     <script defer src="js/shared-analytics.js"></script>
     <script defer src="js/shared-webmcp.js"></script>
 </body>
