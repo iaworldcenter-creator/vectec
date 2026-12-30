@@ -202,7 +202,7 @@ async function loadDepartment(deptId, baseUrl = '') {
     if (!manifest || !manifest.departments[deptId]) {
         // Fallback: intentar cargar directamente data/departments/{deptId}.json
         try {
-            const fallbackUrl = resolveAssetUrl(`data/departments/${deptId}.json`, baseUrl) + '?v=20261230_145';
+            const fallbackUrl = resolveAssetUrl(`data/departments/${deptId}.json`, baseUrl) + '?v=20261230_img';
             const res = await fetch(fallbackUrl);
             if (res.ok) {
                 const data = await res.json();
@@ -226,7 +226,7 @@ async function loadDepartment(deptId, baseUrl = '') {
 
     try {
         for (const relPath of deptFiles) {
-            const url = resolveAssetUrl(relPath, baseUrl) + '?v=20261230_145';
+            const url = resolveAssetUrl(relPath, baseUrl) + '?v=20261230_img';
             const res = await fetch(url);
             if (!res.ok) {
                 console.error(`[Worker] Error HTTP ${res.status} al descargar partición: ${url}`);
@@ -254,7 +254,7 @@ async function loadMasterSearchPool(baseUrl = '') {
     if (masterSearchPromise) return masterSearchPromise;
     masterSearchPromise = (async () => {
         try {
-            const url = resolveAssetUrl('data/inventario_maestro_buscador.json', baseUrl) + '?v=20261230_145';
+            const url = resolveAssetUrl('data/inventario_maestro_buscador.json', baseUrl) + '?v=20261230_img';
             const res = await fetch(url);
             if (res.ok) {
                 const data = await res.json();

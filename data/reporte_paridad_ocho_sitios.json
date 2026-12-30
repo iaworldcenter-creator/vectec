@@ -1,5 +1,5 @@
 {
-  "post_deploy": true,
+  "post_deploy": false,
   "issues_count": 0,
   "issues": []
 }

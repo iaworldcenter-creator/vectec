@@ -1157,7 +1157,8 @@ function renderProductCardHTML(p, viewStyle, isPriority = false) {
     const title = item.name.replace(/'/g, "&#39;").replace(/"/g, '&quot;');
     const isClaveB = item.sku.startsWith('B-') || p.prov === 'B' || p.clave_proveedor === 'B';
     const rawSku = item.sku.replace(/^[AB]-/, '');
-    const localImg = item.img || item.image || (isClaveB ? `assets/img/B-${rawSku}.webp` : `assets/img/${rawSku}.webp`);
+    const rawLocalImg = item.img || item.image || (isClaveB ? `assets/img/B-${rawSku}.webp` : `assets/img/${rawSku}.webp`);
+    const localImg = (rawLocalImg.startsWith('assets/img/') && !rawLocalImg.includes('?')) ? `${rawLocalImg}?v=20261230_img` : rawLocalImg;
     const imgLoadingAttrs = isPriority 
         ? 'fetchpriority="high" decoding="async"' 
         : 'loading="lazy" decoding="async"';
@@ -1345,6 +1346,12 @@ function renderShowcaseVitrinas(container) {
                 if (aP !== bP) return bP - aP;
 
                 return aItem.priceMxn - bItem.priceMxn;
+            });
+        } else {
+            deptProducts = [...deptProducts].sort((a, b) => {
+                const aHasImg = (a && (a.has_verified_image === true || a.i === 1 || a.hasImg === true)) ? 1 : 0;
+                const bHasImg = (b && (b.has_verified_image === true || b.i === 1 || b.hasImg === true)) ? 1 : 0;
+                return bHasImg - aHasImg;
             });
         }
 
