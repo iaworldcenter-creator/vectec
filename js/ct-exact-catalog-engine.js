@@ -646,6 +646,32 @@ function initFullCatalog() {
             }
         }
 
+        // Respaldo resiliente si solo vino CT_SHOWCASE_SLICES sin CT_CATALOG_DATA_INITIAL
+        if ((!window.CT_CATALOG_DATA_INITIAL || !window.CT_CATALOG_DATA_INITIAL.length) && window.CT_SHOWCASE_SLICES && typeof window.CT_SHOWCASE_SLICES === 'object') {
+            const seenInitial = new Set();
+            const builtInitial = [];
+            const builtDepts = [];
+            for (const d of DEFAULT_PC_DEPARTAMENTOS) {
+                const sliceArr = Array.isArray(window.CT_SHOWCASE_SLICES[d.id]) ? window.CT_SHOWCASE_SLICES[d.id] : [];
+                let validCnt = 0;
+                for (const item of sliceArr) {
+                    const sk = item && (item.s || item.sku || item.id);
+                    if (sk && !seenInitial.has(sk)) {
+                        seenInitial.add(sk);
+                        builtInitial.push(item);
+                        validCnt++;
+                    }
+                }
+                builtDepts.push(Object.assign({}, d, { count: validCnt > 0 ? validCnt : 0 }));
+            }
+            if (builtInitial.length > 0) {
+                window.CT_CATALOG_DATA_INITIAL = builtInitial;
+                if (!window.PC_DEPARTAMENTOS || !window.PC_DEPARTAMENTOS.length) {
+                    window.PC_DEPARTAMENTOS = builtDepts;
+                }
+            }
+        }
+
         const data = window.CT_CATALOG_DATA || window.CT_CATALOG_DATA_INITIAL;
         if (data && Array.isArray(data) && data.length > 0) {
             isFullCatalogLoaded = true;
@@ -1222,7 +1248,16 @@ function renderProductCardHTML(p, viewStyle, isPriority = false) {
 }
 
 function renderShowcaseVitrinas(container) {
-    const all = window.CT_CATALOG_DATA || window.CT_CATALOG_DATA_INITIAL || [];
+    let all = window.CT_CATALOG_DATA || window.CT_CATALOG_DATA_INITIAL || [];
+    if ((!all || all.length === 0) && window.CT_SHOWCASE_SLICES && typeof window.CT_SHOWCASE_SLICES === 'object') {
+        const seenFallback = new Set();
+        all = Object.values(window.CT_SHOWCASE_SLICES).flat().filter(it => {
+            const sk = it && (it.s || it.sku || it.id);
+            if (!sk || seenFallback.has(sk)) return false;
+            seenFallback.add(sk);
+            return true;
+        });
+    }
     const depts = getMasterDepartmentsList();
 
     const bars = document.querySelectorAll(".pagination-target-bar");
@@ -1283,6 +1318,7 @@ function renderShowcaseVitrinas(container) {
         }
 
         const sample = deptProducts.slice(0, 4);
+        const totalDeptModels = (typeof dept.count === 'number' && dept.count > deptProducts.length) ? dept.count : deptProducts.length;
 
         return `
             <section class="vitrina-modulo mb-6 bg-slate-900/90 border border-slate-800 hover:border-cyan-500/50 rounded-3xl p-4 sm:p-5 shadow-2xl transition duration-200" data-dept-id="${dept.id}">
@@ -1297,7 +1333,7 @@ function renderShowcaseVitrinas(container) {
                                     ${dept.name}
                                 </h2>
                                 <span class="bg-cyan-950 text-cyan-300 border border-cyan-500/30 text-[10px] font-mono px-2 py-0.5 rounded-full font-bold">
-                                    ${deptProducts.length.toLocaleString('es-MX')} Modelos
+                                    ${totalDeptModels.toLocaleString('es-MX')} Modelos
                                 </span>
                             </div>
                             <span class="text-[11px] text-slate-400 font-mono">
@@ -1310,7 +1346,7 @@ function renderShowcaseVitrinas(container) {
                         onclick="window.selectCategoryFacet('${dept.id}')" 
                         class="btn-action bg-slate-950 hover:bg-slate-850 text-cyan-300 hover:text-white border border-cyan-500/40 hover:border-cyan-400 font-mono text-xs font-bold px-4 py-2 rounded-xl flex items-center gap-2 transition cursor-pointer shadow min-h-[40px] w-fit shrink-0"
                     >
-                        <span>Ver Vitrina Completa (${deptProducts.length.toLocaleString('es-MX')})</span>
+                        <span>Ver Vitrina Completa (${totalDeptModels.toLocaleString('es-MX')})</span>
                         <i class="fa-solid fa-arrow-right text-[11px]"></i>
                     </button>
                 </div>
@@ -2284,6 +2320,10 @@ function initPredictiveSearchEngine() {
 
             if (typeof window.ensureFullCatalogLoaded === 'function') {
                 window.ensureFullCatalogLoaded();
+            }
+
+            if (window.VECTEC_INSTANT_SEARCH_ACTIVE) {
+                return;
             }
 
             // Si el Web Worker está activo, delegar la búsqueda predictiva fuera del hilo principal

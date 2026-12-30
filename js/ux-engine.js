@@ -93,6 +93,9 @@ class HighConversionSearchEngine {
     }
 
     init() {
+        if (window.VECTEC_INSTANT_SEARCH_ACTIVE || document.getElementById('boutique-autocomplete-box') || document.getElementById('search-results-dropdown') || document.querySelector('script[src*="shared-instant-search"]')) {
+            return;
+        }
         // Asignar el placeholder oficial solicitado
         this.input.placeholder = "Encuentra aquí y compra lo que necesitas en un solo clic";
         this.input.setAttribute('autocomplete', 'off');

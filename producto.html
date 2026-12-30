@@ -160,7 +160,7 @@ body { background-color: #020617; color: #f8fafc; margin: 0; font-family: system
         if (!promptDiv) return;
         const stored = localStorage.getItem("user_delivery_address");
         // Check if we are inside VECTEC (uses relative path for checkout)
-        const isPcCustomLab = window.location.pathname.includes("VECTEC");
+        const isPcCustomLab = window.location.pathname.toLowerCase().includes("vectec");
         const checkoutUrl = isPcCustomLab ? "checkout.html" : "checkout.html";
         
         if (stored) {
@@ -217,7 +217,7 @@ body { background-color: #020617; color: #f8fafc; margin: 0; font-family: system
 <meta content="https://iaworldcenter-creator.github.io/vectec/assets/img/mascota_tigre.webp" property="og:image"/>
 <meta content="https://iaworldcenter-creator.github.io/vectec/" property="og:url"/>
 <meta content="website" property="og:type"/>
-<meta content="Puesto de Revistas &amp; Bazar" property="og:site_name"/>
+<meta content="VECTEC" property="og:site_name"/>
 <!-- Datos estructurados de Schema.org para Google, Bing y Apple Search -->
 
 
@@ -228,7 +228,7 @@ body { background-color: #020617; color: #f8fafc; margin: 0; font-family: system
             .mobile-video-fallback { display: block !important; }
         }
     </style>
-</meta></meta></meta><script type="application/ld+json">{
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "ComputerStore",
   "name": "VECTEC",
@@ -296,7 +296,6 @@ body { background-color: #020617; color: #f8fafc; margin: 0; font-family: system
                     <button onclick="typeof executeBoutiqueSearch==='function'?executeBoutiqueSearch():typeof executeMasterSearch==='function'?executeMasterSearch():null" aria-label="Buscar" class="bg-gradient-to-r from-amber-400 to-amber-500 hover:from-amber-300 text-slate-950 font-black px-3.5 sm:px-6 py-1.5 rounded-full text-[10px] sm:text-xs uppercase tracking-wider transition active:scale-95 shrink-0 shadow cursor-pointer">BUSCAR</button>
                 </div>
                 <div id="boutique-autocomplete-box" class="hidden absolute top-full left-0 right-0 mt-2 bg-slate-900 border-2 border-cyan-500/60 rounded-2xl shadow-2xl z-50 p-2.5 flex flex-col gap-2 max-h-96 overflow-y-auto no-scrollbar"></div>
-                <div id="master-autocomplete-box" class="hidden absolute top-full left-0 right-0 mt-2 bg-slate-900 border-2 border-cyan-500/60 rounded-2xl shadow-2xl z-50 p-2.5 flex flex-col gap-2 max-h-96 overflow-y-auto no-scrollbar"></div>
             </div>
 
             <!-- Canasta / Carrito con Total en Vivo -->
@@ -321,7 +320,7 @@ body { background-color: #020617; color: #f8fafc; margin: 0; font-family: system
         </div>
     </header>
 <!-- BANDA PROMOCIONAL MARQUEE ANIMADA -->
-<div class="w-full bg-[#f0c14b] border-b border-[#ddb347] text-slate-950 py-2.5 overflow-hidden select-none shadow-sm relative z-40">
+<div style="background-color: #f0c14b; color: #020617;" class="w-full bg-[#f0c14b] border-b border-[#ddb347] text-slate-950 py-2.5 overflow-hidden select-none shadow-sm relative z-40">
     <style>
         @keyframes marqueeContinuousMove {
             0% { transform: translateX(0%); }
@@ -340,7 +339,7 @@ body { background-color: #020617; color: #f8fafc; margin: 0; font-family: system
     <div class="marquee-track-active flex gap-8 items-center text-xs font-black uppercase tracking-wider whitespace-nowrap">
         <span class="flex items-center gap-1.5">🚚 ¡ENVÍO GRATIS en piezas compactas a partir de $3,000 MXN!</span>
         <span class="text-slate-900 font-bold">•</span>
-        <span class="flex items-center gap-1.5">🏷️ PRECIOS DIRECTOS VECTEC (+25%) desde la primera pieza.</span>
+        <span class="flex items-center gap-1.5">🏷️ PRECIOS DIRECTOS VECTEC desde la primera pieza.</span>
         <span class="text-slate-900 font-bold">•</span>
         <span class="flex items-center gap-1.5">📍 RECOLECCIÓN GRATIS en Pedro Moreno 501 A, GDL Centro.</span>
         <span class="text-slate-900 font-bold">•</span>
@@ -351,7 +350,7 @@ body { background-color: #020617; color: #f8fafc; margin: 0; font-family: system
         <!-- Bucle duplicado para ciclo continuo -->
         <span class="flex items-center gap-1.5">🚚 ¡ENVÍO GRATIS en piezas compactas a partir de $3,000 MXN!</span>
         <span class="text-slate-900 font-bold">•</span>
-        <span class="flex items-center gap-1.5">🏷️ PRECIOS DIRECTOS VECTEC (+25%) desde la primera pieza.</span>
+        <span class="flex items-center gap-1.5">🏷️ PRECIOS DIRECTOS VECTEC desde la primera pieza.</span>
         <span class="text-slate-900 font-bold">•</span>
         <span class="flex items-center gap-1.5">📍 RECOLECCIÓN GRATIS en Pedro Moreno 501 A, GDL Centro.</span>
         <span class="text-slate-900 font-bold">•</span>
@@ -370,6 +369,21 @@ body { background-color: #020617; color: #f8fafc; margin: 0; font-family: system
     <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-start" id="product-detail-root">
         <div class="col-span-full py-12 text-center text-slate-500 font-bold">Cargando detalles del producto...</div>
     </div>
+
+    <section id="producto-vitrinas-showcase" class="max-w-7xl mx-auto mt-12 pt-8 border-t border-slate-800 space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-slate-900/90 border border-cyan-500/40 rounded-2xl p-4 sm:p-5">
+            <div>
+                <h2 class="text-lg sm:text-xl font-black text-white flex items-center gap-2">
+                    <i class="fa-solid fa-layer-group text-cyan-400"></i> Vitrinas Oficiales VECTEC (67 Departamentos)
+                </h2>
+                <p class="text-xs text-slate-300 mt-1">Explora artículos disponibles con entrega inmediata o retiro en Pedro Moreno 501 A, Guadalajara.</p>
+            </div>
+            <a href="index.html" style="background: linear-gradient(90deg, #06b6d4, #2563eb); color: #ffffff;" class="px-5 py-3 rounded-xl font-black text-xs uppercase tracking-wider shadow-lg flex items-center justify-center gap-2 shrink-0">
+                <i class="fa-solid fa-grid-2"></i> Ver las 67 Vitrinas Completas
+            </a>
+        </div>
+        <div id="producto-vitrinas-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+    </section>
 </main>
 
 
@@ -1331,17 +1345,17 @@ body { background-color: #020617; color: #f8fafc; margin: 0; font-family: system
                 <!-- Consejos y Labores de Venta (Buy Box) -->
                 <div class="bg-cyan-950/40 border border-cyan-850 rounded-xl p-3 text-[10px] text-slate-300 flex flex-col gap-1">
                     <span class="text-cyan-400 font-bold flex items-center gap-1"><i class="fa-solid fa-lightbulb"></i> Consejo de Ahorro</span>
-                    <span>Agrega más productos a tu pedido y supera los $1,500 MXN para conseguir **Envío Gratis** a domicilio.</span>
+                    <span>Agrega más productos a tu pedido y supera los $1,500 MXN para conseguir <strong>Envío Gratis</strong> a domicilio.</span>
                 </div>
                 
-                <!-- Botones de compra (Amber buttons contrast and min-h-48px) -->
+                <!-- Botones de compra (Alto contraste garantizado) -->
                 <div class="flex flex-col gap-2.5 mt-2">
-                    <button onclick="comprarAhoraDirecto()" class="w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-black py-3.5 rounded-xl text-xs uppercase tracking-wider transition cursor-pointer flex items-center justify-center gap-2 active:scale-95 shadow-md">Pagar ahora <i class="fa-solid fa-credit-card"></i></button>
-                    <button onclick="addToCart('${product.sku}')" class="w-full bg-[#f59e0b] hover:bg-[#e08e00] text-[#111827] font-black py-3 rounded-xl text-xs transition active:scale-95 cursor-pointer flex items-center justify-center gap-2 min-h-[48px] border-none shadow-sm">
+                    <button onclick="comprarAhoraDirecto()" style="background: linear-gradient(90deg, #f59e0b, #fbbf24); color: #020617;" class="w-full font-black py-3.5 rounded-xl text-xs uppercase tracking-wider transition cursor-pointer flex items-center justify-center gap-2 active:scale-95 shadow-md min-h-[48px]">Pagar ahora <i class="fa-solid fa-credit-card"></i></button>
+                    <button onclick="addToCart('${product.sku}')" style="background: linear-gradient(90deg, #06b6d4, #2563eb); color: #ffffff;" class="w-full font-black py-3 rounded-xl text-xs transition active:scale-95 cursor-pointer flex items-center justify-center gap-2 min-h-[48px] border-none shadow-sm">
                         Agregar al carrito <i class="fa-solid fa-cart-plus text-sm"></i>
                     </button>
-                    <a href="index.html" class="w-full bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 rounded-xl text-xs transition text-center flex items-center justify-center gap-2 min-h-[48px]">
-                        <i class="fa-solid fa-arrow-left text-xs"></i> Seguir comprando
+                    <a href="index.html" class="w-full bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 rounded-xl text-xs transition text-center flex items-center justify-center gap-2 min-h-[48px] border border-cyan-500/40">
+                        <i class="fa-solid fa-layer-group text-cyan-400 text-xs"></i> Explorar todas las vitrinas
                     </a>
                 </div>
             </div>
@@ -1428,9 +1442,87 @@ body { background-color: #020617; color: #f8fafc; margin: 0; font-family: system
         }, 600);
     };
 
+    async function hydrateLiveSkuFromIndex() {
+        const skuParam = getQueryParam("sku");
+        if (!skuParam || productCatalog.some(p => p.sku === skuParam)) return;
+        try {
+            const res = await fetch("data/inventario_maestro_buscador.json");
+            if (!res.ok) return;
+            const rows = await res.json();
+            const cleanParam = skuParam.replace(/^[AB]-/, "");
+            const found = rows.find(r => {
+                const rs = String(r.sku || r.id || "");
+                return rs === skuParam || rs.replace(/^[AB]-/, "") === cleanParam;
+            });
+            if (found) {
+                const cleanSku = found.sku || found.id || skuParam;
+                productCatalog.unshift({
+                    sku: cleanSku,
+                    nombre: found.n || found.nombre || cleanSku,
+                    imagen: found.img || found.imagen || `assets/img/${cleanSku.replace(/^[AB]-/, '')}.webp`,
+                    precio: String(found.p || found.precio || 0),
+                    descripcion: found.d_desc || found.desc || "Producto oficial del catálogo VECTEC con entrega el mismo día en Guadalajara.",
+                    categoria: found.c || found.categoria || "componentes",
+                    inventario_tipo: (found.stk > 0 && found.d !== 0) ? "En Stock" : "Bajo Pedido"
+                });
+                renderProductDetail();
+            }
+        } catch (e) {}
+    }
+
+    function renderVitrinasDestacadasProducto() {
+        const grid = document.getElementById("producto-vitrinas-grid");
+        if (!grid) return;
+        const pool = (window.CT_CATALOG_DATA_INITIAL && window.CT_CATALOG_DATA_INITIAL.length)
+            ? window.CT_CATALOG_DATA_INITIAL
+            : Object.values(window.CT_SHOWCASE_SLICES || {}).flat();
+        const deptList = window.PC_DEPARTAMENTOS || [];
+        const deptNames = new Map(deptList.map(d => [d.id, d.name]));
+        const featured = (pool || []).filter(p => (p.i === 1 || (p.k && p.k.length > 0)) && parseFloat(p.p || 0) > 0).slice(0, 12);
+        if (!featured.length) return;
+        grid.innerHTML = featured.map(p => {
+            const sku = p.s || p.sku || "";
+            const name = p.n || p.nombre || "";
+            const price = parseFloat(p.p || p.precio || 0);
+            const rawImg = (p.k && p.k[0]) ? p.k[0] : (p.img || `assets/img/${sku.replace(/^[AB]-/, '')}.webp`);
+            const deptTitle = deptNames.get(p.c) || p.c || "VECTEC";
+            return `
+                <article class="bg-slate-900 border border-slate-800 hover:border-cyan-500/50 rounded-2xl p-3.5 flex flex-col justify-between gap-3 transition">
+                    <a href="producto.html?sku=${encodeURIComponent(sku)}" class="block bg-slate-950 rounded-xl p-3 h-40 flex items-center justify-center overflow-hidden">
+                        <img src="${rawImg}" alt="${name.replace(/"/g, '&quot;')}" loading="lazy" class="max-h-full max-w-full object-contain" onerror="this.onerror=null;this.src='assets/img/placeholders/acc_placeholder.jpg';" />
+                    </a>
+                    <div class="space-y-1 flex-1">
+                        <span class="text-[10px] font-mono text-cyan-400 font-bold uppercase block truncate">${deptTitle}</span>
+                        <h3 class="text-xs font-bold text-white line-clamp-2 leading-snug">${name}</h3>
+                    </div>
+                    <div class="pt-2 border-t border-slate-800 flex items-center justify-between gap-2">
+                        <span class="font-mono font-black text-emerald-400 text-sm">$${price.toLocaleString('es-MX', { minimumFractionDigits: 2 })}</span>
+                        <button type="button" onclick="window.openProductDetailModal ? window.openProductDetailModal('${sku}') : (window.location.href='producto.html?sku=${encodeURIComponent(sku)}')" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-cyan-600 text-cyan-300 hover:text-white text-[11px] font-bold cursor-pointer transition">Ver</button>
+                    </div>
+                </article>
+            `;
+        }).join("");
+    }
+
+    window.executeBoutiqueSearch = window.executeBoutiqueSearch || function() {
+        const inp = document.getElementById("boutiqueSearchInput");
+        if (inp) {
+            inp.focus();
+            inp.dispatchEvent(new Event("input", { bubbles: true }));
+        }
+    };
+    window.clearBoutiqueSearch = window.clearBoutiqueSearch || function() {
+        const inp = document.getElementById("boutiqueSearchInput");
+        const box = document.getElementById("boutique-autocomplete-box");
+        if (inp) { inp.value = ""; inp.focus(); }
+        if (box) { box.classList.add("hidden"); box.innerHTML = ""; }
+    };
+
     document.addEventListener("DOMContentLoaded", () => {
         updateCartBadge();
         renderProductDetail();
+        hydrateLiveSkuFromIndex();
+        setTimeout(renderVitrinasDestacadasProducto, 80);
     });
 </script>
 
@@ -1540,7 +1632,7 @@ body { background-color: #020617; color: #f8fafc; margin: 0; font-family: system
                         <div class="bg-slate-900/90 p-3 rounded-2xl border border-emerald-500/40 space-y-1">
                             <div class="flex items-center gap-2 text-emerald-400 font-mono font-black text-xs">
                                 <i class="fa-solid fa-tags text-amber-400 text-sm"></i>
-                                <span>PRECIOS DIRECTOS VECTEC (+25%)</span>
+                                <span>PRECIOS DIRECTOS VECTEC</span>
                             </div>
                             <p class="text-[10.5px] text-slate-300">
                                 Catálogo actualizado con precios netos sobre costo mayorista para ofrecer el mejor precio desde la primera pieza.
@@ -1577,9 +1669,13 @@ body { background-color: #020617; color: #f8fafc; margin: 0; font-family: system
     
     
     
-    <script defer src="js/cart-engine.js"></script>
-    <script defer src="js/ux-engine.js"></script>
-    <script defer src="js/ecosystem-catalog-engine.js"></script>
+    <script defer src="js/ct-showcase-data.js?v=20261229_fix2"></script>
+    <script defer src="js/cart-engine.js?v=20261229_fix2"></script>
+    <script defer src="js/ux-engine.js?v=20261229_fix2"></script>
+    <script defer src="js/shared-cart-whatsapp.js?v=20261229_fix2"></script>
+    <script defer src="js/shared-flyout.js?v=20261229_fix2"></script>
+    <script defer src="js/shared-instant-search.js?v=20261229_fix2"></script>
+    <script defer src="js/shared-product-modal.js?v=20261229_fix2"></script>
     <script defer src="js/shared-analytics.js"></script>
     <script defer src="js/shared-webmcp.js"></script>
 </body>

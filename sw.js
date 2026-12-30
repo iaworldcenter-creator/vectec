@@ -1,5 +1,5 @@
 // Service Worker v2.0.3 - Aceleración Extrema de Caché & 0ms Latencia
-const CACHE_NAME = 'bazar-nfl-static-v5';
+const CACHE_NAME = 'bazar-nfl-static-v6';
 const STATIC_ASSETS = [
   './',
   './index.html',

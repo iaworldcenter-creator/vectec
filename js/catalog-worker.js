@@ -171,11 +171,17 @@ async function loadDepartment(deptId, baseUrl = '') {
     }
 
     const deptInfo = manifest.departments[deptId];
+    if (!deptInfo) return [];
+    const deptFiles = (Array.isArray(deptInfo.files) && deptInfo.files.length > 0)
+        ? deptInfo.files
+        : (Array.isArray(deptInfo.parts)
+            ? deptInfo.parts.map(p => (typeof p === 'string' && p.includes('/')) ? p : `data/departments/${p}`)
+            : []);
     const deptProducts = [];
 
     try {
-        for (const relPath of deptInfo.files) {
-            const url = resolveAssetUrl(relPath, baseUrl) + '?v=20260904_chunk';
+        for (const relPath of deptFiles) {
+            const url = resolveAssetUrl(relPath, baseUrl) + '?v=20261229_fix';
             const res = await fetch(url);
             if (!res.ok) {
                 console.error(`[Worker] Error HTTP ${res.status} al descargar partición: ${url}`);
@@ -392,19 +398,20 @@ self.onmessage = async function(e) {
                         "ddr5": "memorias_ram_pc",
                         "gabinete": "gabinetes",
                         "chasis": "gabinetes",
-                        "fuente": "fuentes_poder",
+                        "fuente": "fuentes_energia",
+                        "fuentes": "fuentes_energia",
                         "laptop": "laptops_portatiles",
                         "laptops": "laptops_portatiles",
                         "monitor": "monitores_pantallas",
                         "monitores": "monitores_pantallas",
-                        "mouse": "mouses_ratones",
-                        "raton": "mouses_ratones",
+                        "mouse": "ratones_mouse",
+                        "raton": "ratones_mouse",
                         "teclado": "teclados",
                         "teclados": "teclados",
-                        "ssd": "unidades_ssd",
-                        "m2": "unidades_ssd",
-                        "nvme": "unidades_ssd",
-                        "disco": "discos_duros_internos",
+                        "ssd": "ssds_m2_nvme",
+                        "m2": "ssds_m2_nvme",
+                        "nvme": "ssds_m2_nvme",
+                        "disco": "discos_duros_hdd_internos",
                         "enfriamiento": "enfriamiento",
                         "disipador": "enfriamiento"
                     };
