@@ -600,7 +600,7 @@ function getAppBaseUrl() {
 function initCatalogWorker() {
     try {
         if (typeof Worker !== 'undefined' && typeof window !== 'undefined' && window.location && window.location.protocol && window.location.protocol.startsWith('http')) {
-            catalogWorker = new Worker('js/catalog-worker.js?v=20260904_chunk');
+            catalogWorker = new Worker('js/catalog-worker.js?v=20261230_145');
             catalogWorker.onmessage = function(e) {
                 const { id, action, success, data, error } = e.data || {};
                 if (action === 'ALL_LOADED') {

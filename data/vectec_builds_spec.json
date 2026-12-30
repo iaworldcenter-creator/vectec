@@ -13,9 +13,9 @@
         "cant": 1,
         "desc_resumen": "Intel Core i3-12100 (4C/8T hasta 4.3GHz, UHD Graphics 730 nativa)",
         "costo_unit": 2334.58,
-        "pub_unit": 2918.22,
+        "pub_unit": 3385.14,
         "sub_costo": 2334.58,
-        "sub_pub": 2918.22,
+        "sub_pub": 3385.14,
         "stock": 15
       },
       {
@@ -38,9 +38,9 @@
         "cant": 1,
         "desc_resumen": "ASUS PRO H610M-CT2 D4-CSM-SI (LGA1700, DDR4, 2x DP + 1x VGA)",
         "costo_unit": 659.45,
-        "pub_unit": 824.31,
+        "pub_unit": 956.2,
         "sub_costo": 659.45,
-        "sub_pub": 824.31,
+        "sub_pub": 956.2,
         "stock": 15
       },
       {
@@ -49,9 +49,9 @@
         "cant": 1,
         "desc_resumen": "ADATA XPG Gammix D35 8GB DDR4 3200MHz CL16 con disipador",
         "costo_unit": 1154.83,
-        "pub_unit": 1443.54,
+        "pub_unit": 1674.5,
         "sub_costo": 1154.83,
-        "sub_pub": 1443.54,
+        "sub_pub": 1674.5,
         "stock": 15
       },
       {
@@ -60,9 +60,9 @@
         "cant": 1,
         "desc_resumen": "Stylos 240GB SSD SATA III 2.5\" 500MB/s lectura",
         "costo_unit": 609.05,
-        "pub_unit": 761.31,
+        "pub_unit": 883.12,
         "sub_costo": 609.05,
-        "sub_pub": 761.31,
+        "sub_pub": 883.12,
         "stock": 15
       },
       {
@@ -71,9 +71,9 @@
         "cant": 1,
         "desc_resumen": "Balam Rush Pulsar 550PR 550W 80 Plus White",
         "costo_unit": 506.84,
-        "pub_unit": 633.55,
+        "pub_unit": 734.92,
         "sub_costo": 506.84,
-        "sub_pub": 633.55,
+        "sub_pub": 734.92,
         "stock": 15
       },
       {
@@ -82,15 +82,15 @@
         "cant": 1,
         "desc_resumen": "Acteck Panorak GC600 Micro-ATX, cristal templado, 3 fans FRGB",
         "costo_unit": 394.12,
-        "pub_unit": 492.65,
+        "pub_unit": 571.47,
         "sub_costo": 394.12,
-        "sub_pub": 492.65,
+        "sub_pub": 571.47,
         "stock": 15
       }
     ],
     "suma_costo_lista": 5658.87,
-    "precio_publico_total": 7073.58,
-    "margen_bruto": 1414.71
+    "precio_publico_total": 8205.35,
+    "margen_bruto": 2546.48
   },
   {
     "id": "1B",
@@ -106,9 +106,9 @@
         "cant": 1,
         "desc_resumen": "Intel Core i3-12100F (4C/8T hasta 4.3GHz, Sin gráficos integrados)",
         "costo_unit": 1828.23,
-        "pub_unit": 2285.29,
+        "pub_unit": 2650.93,
         "sub_costo": 1828.23,
-        "sub_pub": 2285.29,
+        "sub_pub": 2650.93,
         "stock": 15
       },
       {
@@ -131,9 +131,9 @@
         "cant": 1,
         "desc_resumen": "ASUS PRO H610M-CT2 D4-CSM-SI (LGA1700, DDR4, PCIe 4.0 x16)",
         "costo_unit": 659.45,
-        "pub_unit": 824.31,
+        "pub_unit": 956.2,
         "sub_costo": 659.45,
-        "sub_pub": 824.31,
+        "sub_pub": 956.2,
         "stock": 15
       },
       {
@@ -142,9 +142,9 @@
         "cant": 1,
         "desc_resumen": "ADATA XPG Gammix D35 8GB DDR4 3200MHz CL16 con disipador",
         "costo_unit": 1154.83,
-        "pub_unit": 1443.54,
+        "pub_unit": 1674.5,
         "sub_costo": 1154.83,
-        "sub_pub": 1443.54,
+        "sub_pub": 1674.5,
         "stock": 15
       },
       {
@@ -153,9 +153,9 @@
         "cant": 1,
         "desc_resumen": "Stylos 480GB SSD SATA III 2.5\" 500MB/s lectura",
         "costo_unit": 1003.17,
-        "pub_unit": 1253.96,
+        "pub_unit": 1454.6,
         "sub_costo": 1003.17,
-        "sub_pub": 1253.96,
+        "sub_pub": 1454.6,
         "stock": 15
       },
       {
@@ -164,9 +164,9 @@
         "cant": 1,
         "desc_resumen": "ASUS Dual GeForce RTX 3050 6GB GDDR6 (70W TDP, doble ventilador axial)",
         "costo_unit": 3670.59,
-        "pub_unit": 4588.24,
+        "pub_unit": 5322.36,
         "sub_costo": 3670.59,
-        "sub_pub": 4588.24,
+        "sub_pub": 5322.36,
         "stock": 15
       },
       {
@@ -175,9 +175,9 @@
         "cant": 1,
         "desc_resumen": "Balam Rush Pulsar 550PR 550W 80 Plus White",
         "costo_unit": 506.84,
-        "pub_unit": 633.55,
+        "pub_unit": 734.92,
         "sub_costo": 506.84,
-        "sub_pub": 633.55,
+        "sub_pub": 734.92,
         "stock": 15
       },
       {
@@ -186,15 +186,15 @@
         "cant": 1,
         "desc_resumen": "Acteck Panorak GC600 Micro-ATX, cristal templado, 3 fans FRGB",
         "costo_unit": 394.12,
-        "pub_unit": 492.65,
+        "pub_unit": 571.47,
         "sub_costo": 394.12,
-        "sub_pub": 492.65,
+        "sub_pub": 571.47,
         "stock": 15
       }
     ],
     "suma_costo_lista": 9217.23,
-    "precio_publico_total": 11521.54,
-    "margen_bruto": 2304.31
+    "precio_publico_total": 13364.98,
+    "margen_bruto": 4147.75
   },
   {
     "id": "2A",
@@ -210,9 +210,9 @@
         "cant": 1,
         "desc_resumen": "Intel Core i5-12400 (6C/12T hasta 4.4GHz, UHD Graphics 730 nativa)",
         "costo_unit": 2877.33,
-        "pub_unit": 3596.66,
+        "pub_unit": 4172.13,
         "sub_costo": 2877.33,
-        "sub_pub": 3596.66,
+        "sub_pub": 4172.13,
         "stock": 15
       },
       {
@@ -235,9 +235,9 @@
         "cant": 1,
         "desc_resumen": "ASUS PRO H610M-CT2 D4-CSM-SI (LGA1700, DDR4, 2x DP + 1x VGA)",
         "costo_unit": 659.45,
-        "pub_unit": 824.31,
+        "pub_unit": 956.2,
         "sub_costo": 659.45,
-        "sub_pub": 824.31,
+        "sub_pub": 956.2,
         "stock": 15
       },
       {
@@ -246,9 +246,9 @@
         "cant": 1,
         "desc_resumen": "Stylos ST-10 16GB DDR4 3200MHz CL22 UDIMM alta densidad",
         "costo_unit": 2342.17,
-        "pub_unit": 2927.71,
+        "pub_unit": 3396.15,
         "sub_costo": 2342.17,
-        "sub_pub": 2927.71,
+        "sub_pub": 3396.15,
         "stock": 15
       },
       {
@@ -257,9 +257,9 @@
         "cant": 1,
         "desc_resumen": "Stylos 512GB M.2 NVMe PCIe Gen3x4 (3000 MB/s lectura)",
         "costo_unit": 1474.42,
-        "pub_unit": 1843.03,
+        "pub_unit": 2137.91,
         "sub_costo": 1474.42,
-        "sub_pub": 1843.03,
+        "sub_pub": 2137.91,
         "stock": 15
       },
       {
@@ -268,9 +268,9 @@
         "cant": 1,
         "desc_resumen": "Balam Rush Pulsar 550PR 550W 80 Plus White",
         "costo_unit": 506.84,
-        "pub_unit": 633.55,
+        "pub_unit": 734.92,
         "sub_costo": 506.84,
-        "sub_pub": 633.55,
+        "sub_pub": 734.92,
         "stock": 15
       },
       {
@@ -279,15 +279,15 @@
         "cant": 1,
         "desc_resumen": "Acteck Rex Pro GI757 Micro-ATX, frontal mesh, USB Tipo-C",
         "costo_unit": 423.53,
-        "pub_unit": 529.41,
+        "pub_unit": 614.12,
         "sub_costo": 423.53,
-        "sub_pub": 529.41,
+        "sub_pub": 614.12,
         "stock": 15
       }
     ],
     "suma_costo_lista": 8283.74,
-    "precio_publico_total": 10354.67,
-    "margen_bruto": 2070.93
+    "precio_publico_total": 12011.43,
+    "margen_bruto": 3727.69
   },
   {
     "id": "2B",
@@ -303,9 +303,9 @@
         "cant": 1,
         "desc_resumen": "Intel Core i5-12400F (6C/12T hasta 4.4GHz, Sin gráficos integrados)",
         "costo_unit": 2881.67,
-        "pub_unit": 3602.09,
+        "pub_unit": 4178.42,
         "sub_costo": 2881.67,
-        "sub_pub": 3602.09,
+        "sub_pub": 4178.42,
         "stock": 15
       },
       {
@@ -328,9 +328,9 @@
         "cant": 1,
         "desc_resumen": "ASUS PRO H610M-CT2 D4-CSM-SI (LGA1700, DDR4, PCIe 4.0 x16)",
         "costo_unit": 659.45,
-        "pub_unit": 824.31,
+        "pub_unit": 956.2,
         "sub_costo": 659.45,
-        "sub_pub": 824.31,
+        "sub_pub": 956.2,
         "stock": 15
       },
       {
@@ -339,9 +339,9 @@
         "cant": 1,
         "desc_resumen": "Stylos ST-10 16GB DDR4 3200MHz CL22 UDIMM alta densidad",
         "costo_unit": 2342.17,
-        "pub_unit": 2927.71,
+        "pub_unit": 3396.15,
         "sub_costo": 2342.17,
-        "sub_pub": 2927.71,
+        "sub_pub": 3396.15,
         "stock": 15
       },
       {
@@ -350,9 +350,9 @@
         "cant": 1,
         "desc_resumen": "Stylos 512GB M.2 NVMe PCIe Gen3x4 (3000 MB/s lectura)",
         "costo_unit": 1474.42,
-        "pub_unit": 1843.03,
+        "pub_unit": 2137.91,
         "sub_costo": 1474.42,
-        "sub_pub": 1843.03,
+        "sub_pub": 2137.91,
         "stock": 15
       },
       {
@@ -361,9 +361,9 @@
         "cant": 1,
         "desc_resumen": "ASUS Dual Radeon RX 7600 EVO OC 8GB GDDR6 RDNA3 (165W TDP, 229mm)",
         "costo_unit": 5850.0,
-        "pub_unit": 7312.5,
+        "pub_unit": 8482.5,
         "sub_costo": 5850.0,
-        "sub_pub": 7312.5,
+        "sub_pub": 8482.5,
         "stock": 15
       },
       {
@@ -372,9 +372,9 @@
         "cant": 1,
         "desc_resumen": "Balam Rush Pulsar 550PR 550W 80 Plus White (2 conectores PCIe)",
         "costo_unit": 506.84,
-        "pub_unit": 633.55,
+        "pub_unit": 734.92,
         "sub_costo": 506.84,
-        "sub_pub": 633.55,
+        "sub_pub": 734.92,
         "stock": 15
       },
       {
@@ -383,15 +383,15 @@
         "cant": 1,
         "desc_resumen": "Acteck Rex Pro GI757 Micro-ATX, frontal mesh, soporte GPU 270mm",
         "costo_unit": 423.53,
-        "pub_unit": 529.41,
+        "pub_unit": 614.12,
         "sub_costo": 423.53,
-        "sub_pub": 529.41,
+        "sub_pub": 614.12,
         "stock": 15
       }
     ],
     "suma_costo_lista": 14138.08,
-    "precio_publico_total": 17672.6,
-    "margen_bruto": 3534.52
+    "precio_publico_total": 20500.22,
+    "margen_bruto": 6362.14
   },
   {
     "id": "3A",
@@ -407,9 +407,9 @@
         "cant": 1,
         "desc_resumen": "Intel Core i7-12700 (12C/20T hasta 4.9GHz, UHD Graphics 770 nativa)",
         "costo_unit": 5918.25,
-        "pub_unit": 7397.81,
+        "pub_unit": 8581.46,
         "sub_costo": 5918.25,
-        "sub_pub": 7397.81,
+        "sub_pub": 8581.46,
         "stock": 15
       },
       {
@@ -418,9 +418,9 @@
         "cant": 1,
         "desc_resumen": "Cooler Master MasterLiquid ML240L Core II AIO Líquido 240mm ARGB",
         "costo_unit": 1075.75,
-        "pub_unit": 1344.69,
+        "pub_unit": 1559.84,
         "sub_costo": 1075.75,
-        "sub_pub": 1344.69,
+        "sub_pub": 1559.84,
         "stock": 0
       },
       {
@@ -429,9 +429,9 @@
         "cant": 1,
         "desc_resumen": "GIGABYTE B760M D3HP WIFI6 (LGA1700, 4x DDR5 7600MHz OC, Wi-Fi 6, 2.5GbE)",
         "costo_unit": 2042.18,
-        "pub_unit": 2552.72,
+        "pub_unit": 2961.16,
         "sub_costo": 2042.18,
-        "sub_pub": 2552.72,
+        "sub_pub": 2961.16,
         "stock": 15
       },
       {
@@ -440,9 +440,9 @@
         "cant": 2,
         "desc_resumen": "Kingston FURY Beast 16GB DDR5 6000MT/s CL30 con disipador (2x16GB = 32GB Dual Channel)",
         "costo_unit": 3719.62,
-        "pub_unit": 4649.52,
+        "pub_unit": 5393.45,
         "sub_costo": 7439.24,
-        "sub_pub": 9299.04,
+        "sub_pub": 10786.9,
         "stock": 15
       },
       {
@@ -451,9 +451,9 @@
         "cant": 1,
         "desc_resumen": "SanDisk / WD Blue SN5000 1TB M.2 NVMe PCIe Gen4x4 (5,150 MB/s lectura)",
         "costo_unit": 2296.79,
-        "pub_unit": 2870.99,
+        "pub_unit": 3330.35,
         "sub_costo": 2296.79,
-        "sub_pub": 2870.99,
+        "sub_pub": 3330.35,
         "stock": 15
       },
       {
@@ -462,9 +462,9 @@
         "cant": 1,
         "desc_resumen": "Balam Rush GR Burst GR750G 750W 80 Plus Gold Full Modular",
         "costo_unit": 1156.25,
-        "pub_unit": 1445.31,
+        "pub_unit": 1676.56,
         "sub_costo": 1156.25,
-        "sub_pub": 1445.31,
+        "sub_pub": 1676.56,
         "stock": 15
       },
       {
@@ -473,15 +473,15 @@
         "cant": 1,
         "desc_resumen": "Einarex P100 RGB ATX, cristal templado, 3 fans RGB, soporte 240/360mm",
         "costo_unit": 885.1,
-        "pub_unit": 1106.38,
+        "pub_unit": 1283.39,
         "sub_costo": 885.1,
-        "sub_pub": 1106.38,
+        "sub_pub": 1283.39,
         "stock": 15
       }
     ],
     "suma_costo_lista": 20813.56,
-    "precio_publico_total": 26016.94,
-    "margen_bruto": 5203.38
+    "precio_publico_total": 30179.66,
+    "margen_bruto": 9366.1
   },
   {
     "id": "3B",
@@ -497,9 +497,9 @@
         "cant": 1,
         "desc_resumen": "Intel Core i7-12700KF (12C/20T hasta 5.0GHz, 125W base/190W turbo)",
         "costo_unit": 5741.67,
-        "pub_unit": 7177.09,
+        "pub_unit": 8325.42,
         "sub_costo": 5741.67,
-        "sub_pub": 7177.09,
+        "sub_pub": 8325.42,
         "stock": 15
       },
       {
@@ -508,9 +508,9 @@
         "cant": 1,
         "desc_resumen": "Cooler Master MasterLiquid ML240L Core II AIO Líquido 240mm ARGB",
         "costo_unit": 1075.75,
-        "pub_unit": 1344.69,
+        "pub_unit": 1559.84,
         "sub_costo": 1075.75,
-        "sub_pub": 1344.69,
+        "sub_pub": 1559.84,
         "stock": 0
       },
       {
@@ -519,9 +519,9 @@
         "cant": 1,
         "desc_resumen": "GIGABYTE B760M D3HP WIFI6 (LGA1700, 4x DDR5 7600MHz OC, Wi-Fi 6, 2.5GbE)",
         "costo_unit": 2042.18,
-        "pub_unit": 2552.72,
+        "pub_unit": 2961.16,
         "sub_costo": 2042.18,
-        "sub_pub": 2552.72,
+        "sub_pub": 2961.16,
         "stock": 15
       },
       {
@@ -530,9 +530,9 @@
         "cant": 2,
         "desc_resumen": "Kingston FURY Beast 16GB DDR5 6000MT/s CL30 con disipador (2x16GB = 32GB Dual Channel)",
         "costo_unit": 3719.62,
-        "pub_unit": 4649.52,
+        "pub_unit": 5393.45,
         "sub_costo": 7439.24,
-        "sub_pub": 9299.04,
+        "sub_pub": 10786.9,
         "stock": 15
       },
       {
@@ -541,9 +541,9 @@
         "cant": 1,
         "desc_resumen": "SanDisk / WD Blue SN5000 1TB M.2 NVMe PCIe Gen4x4 (5,150 MB/s lectura)",
         "costo_unit": 2296.79,
-        "pub_unit": 2870.99,
+        "pub_unit": 3330.35,
         "sub_costo": 2296.79,
-        "sub_pub": 2870.99,
+        "sub_pub": 3330.35,
         "stock": 15
       },
       {
@@ -552,9 +552,9 @@
         "cant": 1,
         "desc_resumen": "Gigabyte GeForce RTX 5060 WindForce 2X OC 8GB GDDR7 (Blackwell PCIe 5.0, 199mm)",
         "costo_unit": 6997.06,
-        "pub_unit": 8746.33,
+        "pub_unit": 10145.74,
         "sub_costo": 6997.06,
-        "sub_pub": 8746.33,
+        "sub_pub": 10145.74,
         "stock": 15
       },
       {
@@ -563,9 +563,9 @@
         "cant": 1,
         "desc_resumen": "Balam Rush GR Burst GR750G 750W 80 Plus Gold Full Modular",
         "costo_unit": 1156.25,
-        "pub_unit": 1445.31,
+        "pub_unit": 1676.56,
         "sub_costo": 1156.25,
-        "sub_pub": 1445.31,
+        "sub_pub": 1676.56,
         "stock": 15
       },
       {
@@ -574,15 +574,15 @@
         "cant": 1,
         "desc_resumen": "Einarex P100 RGB ATX, cristal templado, 3 fans RGB, soporte GPU 330mm",
         "costo_unit": 885.1,
-        "pub_unit": 1106.38,
+        "pub_unit": 1283.39,
         "sub_costo": 885.1,
-        "sub_pub": 1106.38,
+        "sub_pub": 1283.39,
         "stock": 15
       }
     ],
     "suma_costo_lista": 27634.04,
-    "precio_publico_total": 34542.55,
-    "margen_bruto": 6908.51
+    "precio_publico_total": 40069.36,
+    "margen_bruto": 12435.32
   },
   {
     "id": "4A",
@@ -598,9 +598,9 @@
         "cant": 1,
         "desc_resumen": "Intel Core Ultra 9 285 LGA1851 (24 núcleos [8P+16E], NPU IA integrada 13 TOPS)",
         "costo_unit": 11993.58,
-        "pub_unit": 14991.98,
+        "pub_unit": 17390.69,
         "sub_costo": 11993.58,
-        "sub_pub": 14991.98,
+        "sub_pub": 17390.69,
         "stock": 15
       },
       {
@@ -609,9 +609,9 @@
         "cant": 1,
         "desc_resumen": "Einarex Glide G300 Doble Torre 6 Heatpipes ARGB con Pantalla Digital (250W TDP)",
         "costo_unit": 964.69,
-        "pub_unit": 1205.86,
+        "pub_unit": 1398.8,
         "sub_costo": 964.69,
-        "sub_pub": 1205.86,
+        "sub_pub": 1398.8,
         "stock": 15
       },
       {
@@ -620,9 +620,9 @@
         "cant": 1,
         "desc_resumen": "ECS Z890H8-A2 ATX LGA1851 (Chipset Z890, 4x DDR5 6400MHz, PCIe 5.0, 4x M.2)",
         "costo_unit": 2459.66,
-        "pub_unit": 3074.57,
+        "pub_unit": 3566.51,
         "sub_costo": 2459.66,
-        "sub_pub": 3074.57,
+        "sub_pub": 3566.51,
         "stock": 15
       },
       {
@@ -631,9 +631,9 @@
         "cant": 2,
         "desc_resumen": "Kingston FURY Beast 16GB DDR5 6000MT/s CL30 con disipador (2x16GB = 32GB Dual Channel)",
         "costo_unit": 3719.62,
-        "pub_unit": 4649.52,
+        "pub_unit": 5393.45,
         "sub_costo": 7439.24,
-        "sub_pub": 9299.04,
+        "sub_pub": 10786.9,
         "stock": 15
       },
       {
@@ -642,9 +642,9 @@
         "cant": 1,
         "desc_resumen": "ADATA LEGEND 860 1TB M.2 PCIe Gen4x4 NVMe (5,000 MB/s lectura, disipador)",
         "costo_unit": 2838.33,
-        "pub_unit": 3547.91,
+        "pub_unit": 4115.58,
         "sub_costo": 2838.33,
-        "sub_pub": 3547.91,
+        "sub_pub": 4115.58,
         "stock": 15
       },
       {
@@ -653,9 +653,9 @@
         "cant": 1,
         "desc_resumen": "Balam Rush GR Burst GR750G 750W 80 Plus Gold Full Modular",
         "costo_unit": 1156.25,
-        "pub_unit": 1445.31,
+        "pub_unit": 1676.56,
         "sub_costo": 1156.25,
-        "sub_pub": 1445.31,
+        "sub_pub": 1676.56,
         "stock": 15
       },
       {
@@ -664,15 +664,15 @@
         "cant": 1,
         "desc_resumen": "Einarex P100 RGB ATX, cristal templado, 3 fans RGB, disipador hasta 175mm",
         "costo_unit": 885.1,
-        "pub_unit": 1106.38,
+        "pub_unit": 1283.39,
         "sub_costo": 885.1,
-        "sub_pub": 1106.38,
+        "sub_pub": 1283.39,
         "stock": 15
       }
     ],
     "suma_costo_lista": 27736.85,
-    "precio_publico_total": 34671.05,
-    "margen_bruto": 6934.2
+    "precio_publico_total": 40218.43,
+    "margen_bruto": 12481.58
   },
   {
     "id": "4B",
@@ -688,9 +688,9 @@
         "cant": 1,
         "desc_resumen": "Intel Core i9-12900KF LGA1700 (16C/24T hasta 5.2GHz, 125W base/241W turbo)",
         "costo_unit": 8330.83,
-        "pub_unit": 10413.54,
+        "pub_unit": 12079.7,
         "sub_costo": 8330.83,
-        "sub_pub": 10413.54,
+        "sub_pub": 12079.7,
         "stock": 15
       },
       {
@@ -699,9 +699,9 @@
         "cant": 1,
         "desc_resumen": "Gigabyte GME 360 AIO Enfriamiento Líquido Triple 360mm ARGB (320W TDP)",
         "costo_unit": 1345.5,
-        "pub_unit": 1681.88,
+        "pub_unit": 1950.97,
         "sub_costo": 1345.5,
-        "sub_pub": 1681.88,
+        "sub_pub": 1950.97,
         "stock": 15
       },
       {
@@ -710,9 +710,9 @@
         "cant": 1,
         "desc_resumen": "GIGABYTE Z790 EAGLE AX ATX (Chipset Z790, 4x DDR5 7600MHz, VRM Twin 12+1+1)",
         "costo_unit": 3632.98,
-        "pub_unit": 4541.23,
+        "pub_unit": 5267.82,
         "sub_costo": 3632.98,
-        "sub_pub": 4541.23,
+        "sub_pub": 5267.82,
         "stock": 15
       },
       {
@@ -721,9 +721,9 @@
         "cant": 2,
         "desc_resumen": "Kingston FURY Beast 16GB DDR5 6000MT/s CL30 con disipador (2x16GB = 32GB Dual Channel)",
         "costo_unit": 3719.62,
-        "pub_unit": 4649.52,
+        "pub_unit": 5393.45,
         "sub_costo": 7439.24,
-        "sub_pub": 9299.04,
+        "sub_pub": 10786.9,
         "stock": 15
       },
       {
@@ -732,9 +732,9 @@
         "cant": 1,
         "desc_resumen": "ADATA LEGEND 900 PRO 1TB M.2 PCIe Gen4x4 NVMe (Ultra velocidad 7,400 MB/s)",
         "costo_unit": 3055.0,
-        "pub_unit": 3818.75,
+        "pub_unit": 4429.75,
         "sub_costo": 3055.0,
-        "sub_pub": 3818.75,
+        "sub_pub": 4429.75,
         "stock": 15
       },
       {
@@ -743,9 +743,9 @@
         "cant": 1,
         "desc_resumen": "Gigabyte Radeon RX 9060 XT Gaming OC 16GB GDDR6 (PCIe 5.0, 16GB VRAM para IA)",
         "costo_unit": 8877.92,
-        "pub_unit": 11097.4,
+        "pub_unit": 12872.98,
         "sub_costo": 8877.92,
-        "sub_pub": 11097.4,
+        "sub_pub": 12872.98,
         "stock": 15
       },
       {
@@ -754,9 +754,9 @@
         "cant": 1,
         "desc_resumen": "Balam Rush GR Burst GR850G 850W 80 Plus Gold Full Modular (850W continuos)",
         "costo_unit": 1305.54,
-        "pub_unit": 1631.92,
+        "pub_unit": 1893.03,
         "sub_costo": 1305.54,
-        "sub_pub": 1631.92,
+        "sub_pub": 1893.03,
         "stock": 15
       },
       {
@@ -765,14 +765,14 @@
         "cant": 1,
         "desc_resumen": "Einarex P100 RGB ATX, radiador frontal 360mm, GPU hasta 330mm, 3 fans RGB",
         "costo_unit": 885.1,
-        "pub_unit": 1106.38,
+        "pub_unit": 1283.39,
         "sub_costo": 885.1,
-        "sub_pub": 1106.38,
+        "sub_pub": 1283.39,
         "stock": 15
       }
     ],
     "suma_costo_lista": 34872.11,
-    "precio_publico_total": 43590.14,
-    "margen_bruto": 8718.03
+    "precio_publico_total": 50564.54,
+    "margen_bruto": 15692.43
   }
 ]
