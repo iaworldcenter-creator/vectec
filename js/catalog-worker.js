@@ -39,35 +39,79 @@ function resolveAssetUrl(relPath, explicitBaseUrl = '') {
 
 // DICCIONARIO DE SINÓNIMOS Y HERRAMIENTAS DE TEXTO
 const SYNONYM_DICTIONARY = {
-    "ram": ["ram", "ddr5", "ddr4", "ddr3", "dimm", "sodimm", "udimm"],
-    "memoria": ["memoria", "memorias"],
-    "memorias": ["memoria", "memorias"],
-    "disco": ["disco duro", "ssd", "nvme", "disco solido", "hdd"],
-    "solido": ["ssd", "nvme", "disco solido", "m.2"],
-    "ssd": ["ssd", "nvme", "disco solido", "m.2"],
-    "fuente": ["fuente de poder", "power supply", "fuente atx", "psu"],
-    "gabinete": ["gabinete", "chasis", "case gamer", "media torre", "mini torre", "pecera", "aquarium"],
+    "ram": ["ram", "ddr5", "ddr4", "ddr3", "dimm", "sodimm", "udimm", "memorias_ram_pc", "memorias_ram_laptop", "memorias_ram_servidor"],
+    "memoria": ["memoria", "memorias", "ram", "usb", "microsd", "sd", "dimm", "sodimm"],
+    "memorias": ["memoria", "memorias", "ram", "usb", "microsd", "sd", "dimm", "sodimm"],
+    "usb": ["usb", "memorias_usb_pendrives", "pendrive", "flash", "tipo c"],
+    "pendrive": ["pendrive", "usb", "memorias_usb_pendrives", "flash"],
+    "disco": ["disco duro", "disco", "ssd", "nvme", "disco solido", "hdd", "discos_duros"],
+    "discos": ["disco duro", "disco", "ssd", "nvme", "disco solido", "hdd", "discos_duros"],
+    "solido": ["ssd", "nvme", "disco solido", "m.2", "ssds_m2_nvme"],
+    "ssd": ["ssd", "nvme", "disco solido", "m.2", "ssds_m2_nvme"],
+    "fuente": ["fuente de poder", "fuente", "power supply", "fuente atx", "psu", "fuentes_energia"],
+    "fuentes": ["fuente de poder", "fuente", "power supply", "fuente atx", "psu", "fuentes_energia"],
+    "poder": ["poder", "fuentes_energia", "fuente de poder", "psu", "watts", "80 plus"],
+    "gabinete": ["gabinete", "chasis", "case gamer", "media torre", "mini torre", "pecera", "aquarium", "gabinetes"],
+    "gabinetes": ["gabinete", "chasis", "case gamer", "gabinetes"],
     "pecera": ["pecera", "aquarium", "cristal templado", "panoramico", "panorámico", "dual chamber"],
-    "procesador": ["procesador", "cpu", "ryzen", "core i", "core ultra", "intel core", "amd ryzen"],
-    "cpu": ["procesador", "cpu", "ryzen", "core i", "core ultra"],
-    "grafica": ["tarjeta de video", "tarjeta grafica", "gpu", "geforce rtx", "radeon rx"],
-    "gpu": ["tarjeta de video", "gpu", "rtx", "gtx", "radeon rx"],
-    "madre": ["tarjeta madre", "motherboard", "placa madre"],
-    "motherboard": ["tarjeta madre", "motherboard", "placa madre"],
-    "teclado": ["teclado", "keyboard"],
-    "mouse": ["mouse", "raton", "ratón"],
-    "monitor": ["monitor", "pantalla gamer", "pantalla led"],
-    "laptop": ["laptop", "notebook", "macbook", "portatil", "portátil"],
-    "laptops": ["laptop", "notebook", "macbook", "portatil", "portátil"],
-    "toner": ["toner", "tóner", "cartucho de toner", "drum"],
-    "toners": ["toner", "tóner", "cartucho de toner"],
-    "impresora": ["impresora", "multifuncional", "copiadora", "ecotank", "laserjet"],
-    "impresoras": ["impresora", "multifuncional", "copiadora"],
-    "tablet": ["tablet", "tableta", "ipad", "galaxy tab"],
-    "tablets": ["tablet", "tableta", "ipad", "galaxy tab"],
-    "celular": ["celular", "smartphone", "telefono celular"],
-    "celulares": ["celular", "smartphone", "telefono celular"]
+    "procesador": ["procesador", "cpu", "ryzen", "core i", "core ultra", "intel core", "amd ryzen", "procesadores"],
+    "procesadores": ["procesador", "cpu", "ryzen", "core i", "core ultra", "procesadores"],
+    "cpu": ["procesador", "cpu", "ryzen", "core i", "core ultra", "procesadores"],
+    "grafica": ["tarjeta de video", "tarjeta grafica", "gpu", "geforce rtx", "radeon rx", "tarjetas_video"],
+    "gpu": ["tarjeta de video", "gpu", "rtx", "gtx", "radeon rx", "tarjetas_video"],
+    "tarjeta": ["tarjeta", "tarjetas", "motherboard", "madre", "video", "gpu", "microsd"],
+    "tarjetas": ["tarjeta", "tarjetas", "motherboard", "madre", "video", "gpu", "microsd"],
+    "madre": ["tarjeta madre", "madre", "motherboard", "placa madre", "tarjetas_madre"],
+    "madres": ["tarjeta madre", "madre", "motherboard", "placa madre", "tarjetas_madre"],
+    "motherboard": ["tarjeta madre", "motherboard", "placa madre", "tarjetas_madre"],
+    "cable": ["cable", "cables", "cables_adaptadores", "hdmi", "displayport", "utp", "patch cord", "corriente", "adaptador"],
+    "cables": ["cable", "cables", "cables_adaptadores", "hdmi", "displayport", "utp", "patch cord", "corriente", "adaptador"],
+    "servidor": ["servidor", "servidores", "servidores_enterprise", "rack", "torre", "xeon", "poweredge", "proliant"],
+    "servidores": ["servidor", "servidores", "servidores_enterprise", "rack", "torre", "xeon", "poweredge", "proliant"],
+    "teclado": ["teclado", "keyboard", "teclados"],
+    "teclados": ["teclado", "keyboard", "teclados"],
+    "mouse": ["mouse", "raton", "ratón", "ratones_mouse"],
+    "raton": ["mouse", "raton", "ratón", "ratones_mouse"],
+    "monitor": ["monitor", "pantalla", "pantalla gamer", "display", "monitores_pantallas"],
+    "monitores": ["monitor", "pantalla", "pantalla gamer", "display", "monitores_pantallas"],
+    "laptop": ["laptop", "notebook", "macbook", "portatil", "portátil", "laptops_portatiles"],
+    "laptops": ["laptop", "notebook", "macbook", "portatil", "portátil", "laptops_portatiles"],
+    "toner": ["toner", "tóner", "cartucho de toner", "drum", "toners_laser"],
+    "toners": ["toner", "tóner", "cartucho de toner", "toners_laser"],
+    "impresora": ["impresora", "multifuncional", "copiadora", "ecotank", "laserjet", "impresoras_multifuncionales"],
+    "impresoras": ["impresora", "multifuncional", "copiadora", "impresoras_multifuncionales"],
+    "ups": ["ups", "no_breaks_ups", "nobreak", "no-break", "respaldo"],
+    "nobreak": ["ups", "no_breaks_ups", "nobreak", "no-break", "respaldo"],
+    "regulador": ["regulador", "reguladores_voltaje", "supresor"],
+    "camara": ["camara", "camaras", "cctv", "domo", "bala", "webcam", "camaras_seguridad_cctv", "webcams_videoconferencia"],
+    "camaras": ["camara", "camaras", "cctv", "domo", "bala", "webcam", "camaras_seguridad_cctv", "webcams_videoconferencia"],
+    "switch": ["switch", "switches", "switches_red", "ethernet", "poe"],
+    "switches": ["switch", "switches", "switches_red", "ethernet", "poe"],
+    "router": ["router", "routers", "wifi", "access point", "routers_access_points"],
+    "bocina": ["bocina", "bocinas", "altavoz", "soundbar", "bocinas_sonido"],
+    "audifono": ["audifono", "audifonos", "diadema", "headset", "diademas_headsets"],
+    "diadema": ["diadema", "diademas", "audifono", "audifonos", "headset", "diademas_headsets"],
+    "tablet": ["tablet", "tableta", "ipad", "galaxy tab", "tablets_ipads"],
+    "tablets": ["tablet", "tableta", "ipad", "galaxy tab", "tablets_ipads"],
+    "celular": ["celular", "smartphone", "telefono celular", "smartphones_celulares"],
+    "celulares": ["celular", "smartphone", "telefono celular", "smartphones_celulares"]
 };
+
+function expandTokenVariants(t) {
+    const out = new Set(SYNONYM_DICTIONARY[t] || []);
+    out.add(t);
+    if (t.endsWith('es') && t.length > 4) {
+        const stemEs = t.slice(0, -2);
+        out.add(stemEs);
+        (SYNONYM_DICTIONARY[stemEs] || []).forEach(v => out.add(v));
+    }
+    if (t.endsWith('s') && t.length > 3) {
+        const stemS = t.slice(0, -1);
+        out.add(stemS);
+        (SYNONYM_DICTIONARY[stemS] || []).forEach(v => out.add(v));
+    }
+    return Array.from(out);
+}
 
 const STOP_WORDS_SET = new Set([
     "el", "la", "los", "las", "un", "una", "unos", "unas",
@@ -101,16 +145,17 @@ function normalizeProduct(p) {
     const sku = p.sku || p.s || p.clave || '';
     const cat = p.categoria_clasificada || p.c || 'accesorios_perifericos';
     const name = p.nombre || p.n || p.descripcion_completa || '';
-    const desc = p.descripcion_completa || p.d || name;
-    const marca = p.marca || p.m || 'Generica';
-    const isAgotado = (p.agotado === true || p.a === 1);
-    const hasImg = (p.has_verified_image === true || p.i === 1);
+    const desc = p.descripcion_completa || (typeof p.d === 'string' ? p.d : '') || p.d_desc || name;
+    const marca = p.marca || p.m || 'VECTEC';
+    const isAgotado = (p.agotado === true || p.a === 1 || p.d === 0 || p.disponible === false || parseInt(p.stk !== undefined ? p.stk : 1) <= 0 || p.est_com === 'bajo_pedido');
+    const hasImg = (p.has_verified_image === true || p.i === 1 || Boolean(p.img));
     const subLabel = p.subgrupo_label || '';
+    const cleanRawSku = String(sku).replace(/^[AB]-/, '');
     const imgs = (Array.isArray(p.k) && p.k.length > 0) 
         ? p.k 
         : (Array.isArray(p.imgs) && p.imgs.length > 0) 
             ? p.imgs 
-            : [`assets/img/${sku}.webp`];
+            : (p.img ? [p.img] : [`assets/img/${cleanRawSku}.webp`]);
     const isVolumetric = (p.is_volumetric === true || p.v === 1);
 
     return {
@@ -201,8 +246,34 @@ async function loadDepartment(deptId, baseUrl = '') {
 }
 
 // 3. CARGA GLOBAL PROGRESIVA EN HILO SECUNDARIO
+let masterSearchPool = [];
+let masterSearchPromise = null;
+
+async function loadMasterSearchPool(baseUrl = '') {
+    if (masterSearchPool.length > 0) return masterSearchPool;
+    if (masterSearchPromise) return masterSearchPromise;
+    masterSearchPromise = (async () => {
+        try {
+            const url = resolveAssetUrl('data/inventario_maestro_buscador.json', baseUrl) + '?v=20261229_fix3';
+            const res = await fetch(url);
+            if (res.ok) {
+                const data = await res.json();
+                if (Array.isArray(data)) masterSearchPool = data;
+            }
+        } catch (e) {
+            console.warn("Worker loadMasterSearchPool error:", e);
+        }
+        return masterSearchPool;
+    })();
+    return masterSearchPromise;
+}
+
 async function loadAllDepartments(baseUrl = '') {
-    if (isAllLoaded || isLoadingAll) return allLoadedProducts;
+    if (isAllLoaded) return allLoadedProducts;
+    if (isLoadingAll) {
+        while (isLoadingAll) await new Promise(r => setTimeout(r, 40));
+        return allLoadedProducts;
+    }
     isLoadingAll = true;
 
     if (!manifest) await loadManifest(baseUrl);
@@ -213,10 +284,11 @@ async function loadAllDepartments(baseUrl = '') {
 
     const deptIds = Object.keys(manifest.departments);
     const accumulated = [];
-
-    for (const dId of deptIds) {
-        const prods = await loadDepartment(dId, baseUrl);
-        accumulated.push(...prods);
+    const BATCH = 12;
+    for (let i = 0; i < deptIds.length; i += BATCH) {
+        const chunk = deptIds.slice(i, i + BATCH);
+        const results = await Promise.all(chunk.map(dId => loadDepartment(dId, baseUrl)));
+        for (const prods of results) accumulated.push(...prods);
     }
 
     allLoadedProducts = accumulated;
@@ -257,7 +329,7 @@ function executeScoredSearch(query, pool) {
 
         for (let j = 0; j < tokens.length; j++) {
             const t = tokens[j];
-            const syns = SYNONYM_DICTIONARY[t] || [t];
+            const syns = expandTokenVariants(t);
             let tokenFound = false;
 
             for (let k = 0; k < syns.length; k++) {
@@ -460,17 +532,41 @@ self.onmessage = async function(e) {
                 } = payload;
 
                 const targetDept = deptId || category || 'Todas';
+                const effectiveBaseUrl = baseUrl || defaultBaseUrl || '';
                 let pool = [];
 
                 if (targetDept !== 'Todas') {
-                    pool = await loadDepartment(targetDept, baseUrl);
+                    pool = await loadDepartment(targetDept, effectiveBaseUrl);
                 } else {
-                    if (isAllLoaded) {
+                    if (isAllLoaded && allLoadedProducts.length > 0) {
                         pool = allLoadedProducts;
                     } else {
-                        pool = allLoadedProducts.length > 0 ? allLoadedProducts : [];
+                        if (!manifest) await loadManifest(effectiveBaseUrl);
+                        if (query && query.trim() !== '') {
+                            const tokens = cleanSearchTokens(query);
+                            const matchedDepts = new Set();
+                            if (manifest && manifest.departments) {
+                                for (const tok of tokens) {
+                                    for (const variant of expandTokenVariants(tok)) {
+                                        for (const dId of Object.keys(manifest.departments)) {
+                                            const dName = stripAccents(manifest.departments[dId].name || '');
+                                            if (dId.includes(variant) || variant === dId || dName.includes(variant)) {
+                                                matchedDepts.add(dId);
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                            if (matchedDepts.size > 0 && matchedDepts.size <= 4) {
+                                const deptBatches = await Promise.all(Array.from(matchedDepts).map(dId => loadDepartment(dId, effectiveBaseUrl)));
+                                for (const arr of deptBatches) pool.push(...arr);
+                            }
+                        }
                         if (pool.length === 0) {
-                            for (const cached of departmentCache.values()) pool.push(...cached);
+                            pool = await loadMasterSearchPool(effectiveBaseUrl);
+                        }
+                        if (pool.length === 0) {
+                            pool = await loadAllDepartments(effectiveBaseUrl);
                         }
                     }
                 }

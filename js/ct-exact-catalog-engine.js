@@ -253,16 +253,17 @@ window.normalizeProductItem = function(p) {
     const sku = p.sku || p.s || p.clave || '';
     const cat = p.categoria_clasificada || p.c || p.cat || 'accesorios_perifericos';
     const name = p.nombre || p.n || p.descripcion_completa || p.name || '';
-    const desc = p.descripcion_completa || p.d || p.desc || name;
-    const marca = p.marca || p.m || 'Generica';
-    const isAgotado = (p.agotado === true || p.a === 1 || p.isAgotado === true);
-    const hasImg = (p.has_verified_image === true || p.i === 1 || p.hasImg === true);
+    const desc = p.descripcion_completa || (typeof p.d === 'string' ? p.d : '') || p.d_desc || name;
+    const marca = p.marca || p.m || 'VECTEC';
+    const isAgotado = (p.agotado === true || p.a === 1 || p.d === 0 || p.isAgotado === true || p.disponible === false || parseInt(p.stk !== undefined ? p.stk : 1) <= 0 || p.est_com === 'bajo_pedido');
+    const hasImg = (p.has_verified_image === true || p.i === 1 || p.hasImg === true || Boolean(p.img));
     const subLabel = p.subgrupo_label || p.subLabel || '';
+    const rawCleanSku = String(sku).replace(/^[AB]-/, '');
     const imgs = (Array.isArray(p.k) && p.k.length > 0) 
         ? p.k 
         : (Array.isArray(p.imgs) && p.imgs.length > 0) 
             ? p.imgs 
-            : [`assets/img/${sku}.webp`];
+            : (p.img ? [p.img] : [`assets/img/${rawCleanSku}.webp`]);
     const isVolumetric = (p.is_volumetric === true || p.v === 1 || p.isVolumetric === true);
 
     return {
@@ -318,11 +319,36 @@ const SYNONYM_DICTIONARY = {
     "toners": ["toner", "tóner", "cartucho de toner"],
     "impresora": ["impresora", "multifuncional", "copiadora", "ecotank", "laserjet"],
     "impresoras": ["impresora", "multifuncional", "copiadora"],
+    "teclados": ["teclado", "keyboard", "teclados"],
+    "fuentes": ["fuente", "fuente de poder", "fuentes_energia", "psu"],
+    "poder": ["poder", "fuentes_energia", "fuente de poder", "psu"],
+    "madres": ["madre", "tarjeta madre", "motherboard", "tarjetas_madre"],
+    "cable": ["cable", "cables", "cables_adaptadores", "hdmi", "usb", "utp"],
+    "cables": ["cable", "cables", "cables_adaptadores", "hdmi", "usb", "utp"],
+    "servidor": ["servidor", "servidores", "servidores_enterprise", "rack", "torre"],
+    "servidores": ["servidor", "servidores", "servidores_enterprise", "rack", "torre"],
+    "usb": ["usb", "memorias_usb_pendrives", "pendrive", "flash"],
     "tablet": ["tablet", "tableta", "ipad", "galaxy tab"],
     "tablets": ["tablet", "tableta", "ipad", "galaxy tab"],
     "celular": ["celular", "smartphone", "telefono celular"],
     "celulares": ["celular", "smartphone", "telefono celular"]
 };
+
+function expandEngineTokenVariants(t) {
+    const out = new Set(SYNONYM_DICTIONARY[t] || []);
+    out.add(t);
+    if (t.endsWith('es') && t.length > 4) {
+        const st = t.slice(0, -2);
+        out.add(st);
+        (SYNONYM_DICTIONARY[st] || []).forEach(v => out.add(v));
+    }
+    if (t.endsWith('s') && t.length > 3) {
+        const st = t.slice(0, -1);
+        out.add(st);
+        (SYNONYM_DICTIONARY[st] || []).forEach(v => out.add(v));
+    }
+    return Array.from(out);
+}
 
 const STOP_WORDS_SET = new Set([
     "el", "la", "los", "las", "un", "una", "unos", "unas",
@@ -361,7 +387,7 @@ function searchCatalogMaster(query) {
 
         for (let j = 0; j < tokens.length; j++) {
             const t = tokens[j];
-            const syns = SYNONYM_DICTIONARY[t] || [t];
+            const syns = expandEngineTokenVariants(t);
             let tokenFound = false;
 
             for (let k = 0; k < syns.length; k++) {
@@ -916,7 +942,12 @@ function bootMasterZeroBlank() {
 function handleUrlQueryParamSearch() {
     try {
         const sp = new URLSearchParams(window.location.search || '');
+        const dept = (sp.get('dept') || sp.get('cat') || '').trim();
         const q = (sp.get('q') || sp.get('search') || '').trim();
+        if (dept && typeof window.selectCategoryFacet === 'function') {
+            setTimeout(() => window.selectCategoryFacet(dept), 80);
+            return;
+        }
         if (q) {
             const inp = document.querySelector('#main-search-input, #boutiqueSearchInput');
             if (inp) inp.value = q;
@@ -1441,6 +1472,7 @@ function renderPaginatedDepartmentView(container, resultsCountTxt) {
         }, (data, err) => {
             if (container._activeQueryToken !== queryToken) return;
             if (data && Array.isArray(data.items)) {
+                window._lastWorkerItems = data.items;
                 if (data.items.length > 0) {
                     renderPaginatedDepartmentViewFromItems(container, resultsCountTxt, data.items, data.totalCount, data.totalPages, data.currentPage, data.availableSubs, data.subcategories);
                 } else if (activeSearchQuery && activeSearchQuery.trim() !== '') {
@@ -2419,12 +2451,30 @@ window.executeSearchQuery = function(query) {
     }
 };
 
+function findRawProductEverywhere(sku) {
+    const cleanTarget = String(sku || '').replace(/^[AB]-/, '');
+    const sources = [
+        window.CT_CATALOG_DATA,
+        window.CT_CATALOG_DATA_INITIAL,
+        window._lastWorkerItems,
+        window.searchCatalog
+    ];
+    for (const list of sources) {
+        if (!Array.isArray(list)) continue;
+        const hit = list.find(item => {
+            const s = String(item.sku || item.s || item.clave || item.id || '');
+            return s === sku || s.replace(/^[AB]-/, '') === cleanTarget;
+        });
+        if (hit) return hit;
+    }
+    return null;
+}
+
 // ACCIONES DE CARRITO UNIFICADO (IAWC_MASTER_CART)
 window.addToCartCT = function(sku, event) {
     try {
         if (event) event.stopPropagation();
-        const catalog = window.CT_CATALOG_DATA || window.CT_CATALOG_DATA_INITIAL || [];
-        const raw = catalog.find(item => (item.sku === sku || item.s === sku || item.clave === sku));
+        const raw = findRawProductEverywhere(sku);
         if (!raw) return;
 
         const p = window.normalizeProductItem(raw);
@@ -2466,8 +2516,7 @@ window.addToCartCT = function(sku, event) {
 window.buyNowCT = function(sku, event) {
     try {
         if (event) event.stopPropagation();
-        const catalog = window.CT_CATALOG_DATA || window.CT_CATALOG_DATA_INITIAL || [];
-        const raw = catalog.find(item => (item.sku === sku || item.s === sku || item.clave === sku));
+        const raw = findRawProductEverywhere(sku);
         if (raw) {
             const p = window.normalizeProductItem(raw);
             const cart = typeof window.getBoutiqueCart === 'function' ? window.getBoutiqueCart() : [];

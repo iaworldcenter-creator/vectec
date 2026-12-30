@@ -386,12 +386,12 @@ body { background-color: #020617; color: #f8fafc; margin: 0; font-family: system
     <section id="producto-vitrinas-showcase" class="max-w-7xl mx-auto mt-12 pt-8 border-t border-slate-800 space-y-6">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-slate-900/90 border border-cyan-500/40 rounded-2xl p-4 sm:p-5">
             <div>
-                <h2 class="text-lg sm:text-xl font-black text-white flex items-center gap-2">
+                <h2 id="producto-vitrinas-title" class="text-lg sm:text-xl font-black text-white flex items-center gap-2">
                     <i class="fa-solid fa-layer-group text-cyan-400"></i> Vitrinas Oficiales VECTEC (67 Departamentos)
                 </h2>
-                <p class="text-xs text-slate-300 mt-1">Explora artículos disponibles con entrega inmediata o retiro en Pedro Moreno 501 A, Guadalajara.</p>
+                <p id="producto-vitrinas-sub" class="text-xs text-slate-300 mt-1">Explora artículos disponibles con entrega inmediata o retiro en Pedro Moreno 501 A, Guadalajara.</p>
             </div>
-            <a href="index.html" style="background: linear-gradient(90deg, #06b6d4, #2563eb); color: #ffffff;" class="px-5 py-3 rounded-xl font-black text-xs uppercase tracking-wider shadow-lg flex items-center justify-center gap-2 shrink-0">
+            <a id="producto-vitrinas-cta" href="index.html" style="background: linear-gradient(90deg, #06b6d4, #2563eb); color: #ffffff;" class="px-5 py-3 rounded-xl font-black text-xs uppercase tracking-wider shadow-lg flex items-center justify-center gap-2 shrink-0">
                 <i class="fa-solid fa-grid-2"></i> Ver las 67 Vitrinas Completas
             </a>
         </div>
@@ -1457,11 +1457,17 @@ body { background-color: #020617; color: #f8fafc; margin: 0; font-family: system
 
     async function hydrateLiveSkuFromIndex() {
         const skuParam = getQueryParam("sku");
-        if (!skuParam || productCatalog.some(p => p.sku === skuParam)) return;
+        if (!skuParam) return;
+        const already = productCatalog.find(p => p.sku === skuParam);
+        if (already) {
+            renderVitrinasDestacadasProducto(already.categoria || already.c, already.sku);
+            return;
+        }
         try {
             const res = await fetch("data/inventario_maestro_buscador.json");
             if (!res.ok) return;
             const rows = await res.json();
+            window._vectecBuscadorRows = rows;
             const cleanParam = skuParam.replace(/^[AB]-/, "");
             const found = rows.find(r => {
                 const rs = String(r.sku || r.id || "");
@@ -1469,43 +1475,85 @@ body { background-color: #020617; color: #f8fafc; margin: 0; font-family: system
             });
             if (found) {
                 const cleanSku = found.sku || found.id || skuParam;
+                const itemCat = found.c || found.categoria || "componentes";
                 productCatalog.unshift({
                     sku: cleanSku,
                     nombre: found.n || found.nombre || cleanSku,
                     imagen: found.img || found.imagen || `assets/img/${cleanSku.replace(/^[AB]-/, '')}.webp`,
                     precio: String(found.p || found.precio || 0),
                     descripcion: found.d_desc || found.desc || "Producto oficial del catálogo VECTEC con entrega el mismo día en Guadalajara.",
-                    categoria: found.c || found.categoria || "componentes",
+                    categoria: itemCat,
                     inventario_tipo: (found.stk > 0 && found.d !== 0) ? "En Stock" : "Bajo Pedido"
                 });
                 renderProductDetail();
+                renderVitrinasDestacadasProducto(itemCat, cleanSku);
             }
         } catch (e) {}
     }
 
-    function renderVitrinasDestacadasProducto() {
+    async function renderVitrinasDestacadasProducto(targetCat, currentSku) {
         const grid = document.getElementById("producto-vitrinas-grid");
         if (!grid) return;
-        const pool = (window.CT_CATALOG_DATA_INITIAL && window.CT_CATALOG_DATA_INITIAL.length)
-            ? window.CT_CATALOG_DATA_INITIAL
-            : Object.values(window.CT_SHOWCASE_SLICES || {}).flat();
+        const skuParam = currentSku || getQueryParam("sku") || "";
+        const activeProd = productCatalog.find(p => p.sku === skuParam);
+        const catId = targetCat || (activeProd && (activeProd.categoria || activeProd.c)) || "";
         const deptList = window.PC_DEPARTAMENTOS || [];
         const deptNames = new Map(deptList.map(d => [d.id, d.name]));
-        const featured = (pool || []).filter(p => (p.i === 1 || (p.k && p.k.length > 0)) && parseFloat(p.p || 0) > 0).slice(0, 12);
+        const deptTitle = catId ? (deptNames.get(catId) || catId.replace(/_/g, " ").toUpperCase()) : "";
+
+        const titleEl = document.getElementById("producto-vitrinas-title");
+        const ctaEl = document.getElementById("producto-vitrinas-cta");
+        if (titleEl && deptTitle) {
+            titleEl.innerHTML = `<i class="fa-solid fa-cubes text-cyan-400"></i> Más disponibles en ${deptTitle}`;
+        }
+        if (ctaEl && catId) {
+            ctaEl.href = `index.html?dept=${encodeURIComponent(catId)}`;
+            ctaEl.innerHTML = `<i class="fa-solid fa-grid-2"></i> Ver todo el departamento`;
+        }
+
+        let pool = [];
+        if (catId) {
+            try {
+                const depRes = await fetch(`data/departments/${catId}_p1.json`);
+                if (depRes.ok) {
+                    const depRows = await depRes.json();
+                    if (Array.isArray(depRows)) pool = depRows;
+                }
+            } catch (e) {}
+            if (!pool.length && Array.isArray(window._vectecBuscadorRows)) {
+                pool = window._vectecBuscadorRows.filter(r => r.c === catId);
+            }
+            if (!pool.length && window.CT_SHOWCASE_SLICES && Array.isArray(window.CT_SHOWCASE_SLICES[catId])) {
+                pool = window.CT_SHOWCASE_SLICES[catId];
+            }
+        }
+        if (!pool.length) {
+            pool = (window.CT_CATALOG_DATA_INITIAL && window.CT_CATALOG_DATA_INITIAL.length)
+                ? window.CT_CATALOG_DATA_INITIAL
+                : Object.values(window.CT_SHOWCASE_SLICES || {}).flat();
+        }
+        const featured = (pool || [])
+            .filter(p => {
+                const s = p.s || p.sku || p.id || "";
+                const priceVal = parseFloat(p.p || p.precio_mxn || p.precio || 0);
+                const avail = p.d !== 0 && p.stk !== 0;
+                return s !== skuParam && priceVal > 0 && avail;
+            })
+            .slice(0, 16);
         if (!featured.length) return;
         grid.innerHTML = featured.map(p => {
-            const sku = p.s || p.sku || "";
+            const sku = p.s || p.sku || p.id || "";
             const name = p.n || p.nombre || "";
-            const price = parseFloat(p.p || p.precio || 0);
-            const rawImg = (p.k && p.k[0]) ? p.k[0] : (p.img || `assets/img/${sku.replace(/^[AB]-/, '')}.webp`);
-            const deptTitle = deptNames.get(p.c) || p.c || "VECTEC";
+            const price = parseFloat(p.p || p.precio_mxn || p.precio || 0);
+            const rawImg = (p.k && p.k[0]) ? p.k[0] : (p.img || p.imagen || `assets/img/${sku.replace(/^[AB]-/, '')}.webp`);
+            const pDeptTitle = deptNames.get(p.c || catId) || (p.c || deptTitle || "VECTEC");
             return `
                 <article class="bg-slate-900 border border-slate-800 hover:border-cyan-500/50 rounded-2xl p-3.5 flex flex-col justify-between gap-3 transition">
                     <a href="producto.html?sku=${encodeURIComponent(sku)}" class="block bg-slate-950 rounded-xl p-3 h-40 flex items-center justify-center overflow-hidden">
                         <img src="${rawImg}" alt="${name.replace(/"/g, '&quot;')}" loading="lazy" class="max-h-full max-w-full object-contain" onerror="this.onerror=null;this.src='assets/img/placeholders/acc_placeholder.jpg';" />
                     </a>
                     <div class="space-y-1 flex-1">
-                        <span class="text-[10px] font-mono text-cyan-400 font-bold uppercase block truncate">${deptTitle}</span>
+                        <span class="text-[10px] font-mono text-cyan-400 font-bold uppercase block truncate">${pDeptTitle}</span>
                         <h3 class="text-xs font-bold text-white line-clamp-2 leading-snug">${name}</h3>
                     </div>
                     <div class="pt-2 border-t border-slate-800 flex items-center justify-between gap-2">
@@ -1682,13 +1730,13 @@ body { background-color: #020617; color: #f8fafc; margin: 0; font-family: system
     
     
     
-    <script defer src="js/ct-showcase-data.js?v=20261229_fix2"></script>
-    <script defer src="js/cart-engine.js?v=20261229_fix2"></script>
-    <script defer src="js/ux-engine.js?v=20261229_fix2"></script>
-    <script defer src="js/shared-cart-whatsapp.js?v=20261229_fix2"></script>
-    <script defer src="js/shared-flyout.js?v=20261229_fix2"></script>
-    <script defer src="js/shared-instant-search.js?v=20261229_fix2"></script>
-    <script defer src="js/shared-product-modal.js?v=20261229_fix2"></script>
+    <script defer src="js/ct-showcase-data.js?v=20261229_fix3"></script>
+    <script defer src="js/cart-engine.js?v=20261229_fix3"></script>
+    <script defer src="js/ux-engine.js?v=20261229_fix3"></script>
+    <script defer src="js/shared-cart-whatsapp.js?v=20261229_fix3"></script>
+    <script defer src="js/shared-flyout.js?v=20261229_fix3"></script>
+    <script defer src="js/shared-instant-search.js?v=20261229_fix3"></script>
+    <script defer src="js/shared-product-modal.js?v=20261229_fix3"></script>
     <script defer src="js/shared-analytics.js"></script>
     <script defer src="js/shared-webmcp.js"></script>
 </body>
