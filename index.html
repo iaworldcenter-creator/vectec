@@ -558,11 +558,10 @@
                     <span class="text-[9px] sm:text-[10px] font-mono font-black text-cyan-300 bg-cyan-500/15 border border-cyan-500/40 px-2.5 py-1 rounded-full uppercase tracking-wider flex items-center gap-1">
                         <i class="fa-solid fa-triangle-exclamation text-amber-400"></i> Precios sujetos a cambio sin previo aviso
                     </span>
-                    <!-- BOTÓN CONVERSOR DE MONEDA (MXN / USD) -->
+                    <!-- INDICADOR DE MONEDA EXCLUSIVA EN PESOS MEXICANOS (MXN) -->
                     <div class="flex items-center bg-slate-900 border border-cyan-500/40 rounded-full p-0.5 text-[9px] sm:text-[10px] font-mono font-bold shadow">
                         <span class="text-slate-400 px-1.5 flex items-center gap-1"><i class="fa-solid fa-coins text-amber-400"></i> Moneda:</span>
-                        <button id="currencyToggleMXN" onclick="window.setCurrencyDisplay('MXN')" class="px-2 py-0.5 rounded-full bg-cyan-500 text-slate-950 font-black transition cursor-pointer">🇲🇽 MXN</button>
-                        <button id="currencyToggleUSD" onclick="window.setCurrencyDisplay('USD')" class="px-2 py-0.5 rounded-full text-slate-300 hover:text-white transition cursor-pointer">🇺🇸 USD</button>
+                        <span id="currencyToggleMXN" class="px-2 py-0.5 rounded-full bg-cyan-500 text-slate-950 font-black">🇲🇽 MXN</span>
                     </div>
 
                     <!-- BOTÓN ACCESO DIRECTO CÓDIGO QR MÓVIL -->
@@ -2909,7 +2908,7 @@
 
     <script src="js/ct-showcase-data.js?v=20261229_fix3" defer></script>
     <script src="js/cart.js?v=20261229_fix3" defer></script>
-    <script src="js/ct-exact-catalog-engine.js?v=20261229_fix3" defer></script>
+    <script src="js/ct-exact-catalog-engine.js?v=20261229_mxn1" defer></script>
     <script src="js/ux-engine.js?v=20261229_fix3" defer></script>
     <!-- ECOSYSTEM SHARED SERVICES (VECTEC) -->
     <script src="js/shared-cart-whatsapp.js?v=20261229_fix3" defer></script>

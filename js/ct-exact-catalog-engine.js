@@ -15,7 +15,8 @@ let activeMaxPrice = Infinity;
 let activeMinDiscount = 0;
 let currentSortCriterion = 'destacados';
 let isFullCatalogLoaded = false;
-window.activeCurrency = localStorage.getItem('pc_custom_currency') || 'MXN';
+window.activeCurrency = 'MXN';
+try { localStorage.setItem('pc_custom_currency', 'MXN'); } catch (e) {}
 
 // LISTA MAESTRA INQUEBRANTABLE DE DEPARTAMENTOS (FALLBACK INTEGRADO)
 const DEFAULT_PC_DEPARTAMENTOS = [
@@ -215,20 +216,13 @@ const MASTER_DEPARTMENTS = [
     }
 ];
 
-window.setCurrencyDisplay = function(curr) {
+window.setCurrencyDisplay = function() {
     try {
-        window.activeCurrency = curr;
-        localStorage.setItem('pc_custom_currency', curr);
+        window.activeCurrency = 'MXN';
+        localStorage.setItem('pc_custom_currency', 'MXN');
         const btnMxn = document.getElementById('currencyToggleMXN');
-        const btnUsd = document.getElementById('currencyToggleUSD');
-        if (btnMxn && btnUsd) {
-            if (curr === 'USD') {
-                btnUsd.className = 'px-2 py-0.5 rounded-full bg-cyan-500 text-slate-950 font-black transition cursor-pointer';
-                btnMxn.className = 'px-2 py-0.5 rounded-full text-slate-300 hover:text-white transition cursor-pointer';
-            } else {
-                btnMxn.className = 'px-2 py-0.5 rounded-full bg-cyan-500 text-slate-950 font-black transition cursor-pointer';
-                btnUsd.className = 'px-2 py-0.5 rounded-full text-slate-300 hover:text-white transition cursor-pointer';
-            }
+        if (btnMxn) {
+            btnMxn.className = 'px-2 py-0.5 rounded-full bg-cyan-500 text-slate-950 font-black transition cursor-pointer';
         }
         renderExactCatalogView();
         if (typeof window.syncBoutiqueCart === 'function') window.syncBoutiqueCart();
@@ -237,10 +231,9 @@ window.setCurrencyDisplay = function(curr) {
     }
 };
 
-window.formatPriceDisplay = function(priceMxn, priceUsd) {
-    const isUsd = window.activeCurrency === 'USD';
-    const val = isUsd ? (priceUsd || ((priceMxn || 0) / 19.50)) : (priceMxn || 0);
-    return `$${Number(val).toLocaleString('es-MX', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+window.formatPriceDisplay = function(priceMxn) {
+    const val = Number(priceMxn) || 0;
+    return `$${val.toLocaleString('es-MX', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
 };
 
 window.normalizeProductItem = function(p) {
@@ -663,14 +656,8 @@ function queryWorkerCatalog(params, callback) {
 
 function initFullCatalog() {
     try {
-        if (window.activeCurrency === 'USD') {
-            const btnMxn = document.getElementById('currencyToggleMXN');
-            const btnUsd = document.getElementById('currencyToggleUSD');
-            if (btnMxn && btnUsd) {
-                btnUsd.className = 'px-2 py-0.5 rounded-full bg-cyan-500 text-slate-950 font-black transition cursor-pointer';
-                btnMxn.className = 'px-2 py-0.5 rounded-full text-slate-300 hover:text-white transition cursor-pointer';
-            }
-        }
+        window.activeCurrency = 'MXN';
+        try { localStorage.setItem('pc_custom_currency', 'MXN'); } catch(e) {}
 
         // Respaldo resiliente si solo vino CT_SHOWCASE_SLICES sin CT_CATALOG_DATA_INITIAL
         if ((!window.CT_CATALOG_DATA_INITIAL || !window.CT_CATALOG_DATA_INITIAL.length) && window.CT_SHOWCASE_SLICES && typeof window.CT_SHOWCASE_SLICES === 'object') {
