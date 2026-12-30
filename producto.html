@@ -1271,6 +1271,9 @@ body { background-color: #020617; color: #f8fafc; margin: 0; font-family: system
         if (displayImg && typeof displayImg === 'string' && displayImg.startsWith('assets/img')) {
             displayImg = './' + displayImg;
         }
+        if (displayImg && typeof displayImg === 'string' && displayImg.includes('assets/img/') && !displayImg.includes('?')) {
+            displayImg += '?v=20261230_img';
+        }
         
         detailRoot.innerHTML = `
             <!-- Columna Izquierda: Visualización de Imagen -->
