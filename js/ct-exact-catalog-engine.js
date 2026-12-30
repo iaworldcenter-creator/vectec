@@ -913,10 +913,23 @@ function bootMasterZeroBlank() {
     }
 }
 
+function handleUrlQueryParamSearch() {
+    try {
+        const sp = new URLSearchParams(window.location.search || '');
+        const q = (sp.get('q') || sp.get('search') || '').trim();
+        if (q) {
+            const inp = document.querySelector('#main-search-input, #boutiqueSearchInput');
+            if (inp) inp.value = q;
+            setTimeout(() => { if (typeof window.executeSearchQuery === 'function') window.executeSearchQuery(q); }, 80);
+        }
+    } catch(e) {}
+}
+
 if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", bootMasterZeroBlank);
+    document.addEventListener("DOMContentLoaded", () => { bootMasterZeroBlank(); handleUrlQueryParamSearch(); });
 } else {
     bootMasterZeroBlank();
+    handleUrlQueryParamSearch();
 }
 
 function setViewStyle(style) {

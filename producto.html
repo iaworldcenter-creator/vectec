@@ -80,7 +80,20 @@ window.comprarAhoraDirecto = function() {
 <link rel="llms" href="llms.txt" />
 <link rel="llms-txt" href="llms.txt" />
 <meta charset="utf-8"/>
-    <link rel="canonical" href="https://iaworldcenter-creator.github.io/vectec/producto.html">
+    <script>
+    (function(){
+      try {
+        var sp = new URLSearchParams(window.location.search || '');
+        if (!sp.get('sku')) {
+          var q = sp.get('q') || sp.get('search') || '';
+          var dest = q ? ('https://iaworldcenter-creator.github.io/vectec/?q=' + encodeURIComponent(q)) : 'https://iaworldcenter-creator.github.io/vectec/';
+          if (window.location.protocol === 'file:') dest = 'index.html' + (q ? ('?q=' + encodeURIComponent(q)) : '');
+          window.location.replace(dest);
+        }
+      } catch(e) {}
+    })();
+    </script>
+    <link rel="canonical" href="https://iaworldcenter-creator.github.io/vectec/">
     <meta name="robots" content="index, follow">
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="BwSy5nNuFFrHJUtxe189nJtPxM4h5QY-SxK1V8wqYDE" name="google-site-verification">
@@ -1262,8 +1275,8 @@ body { background-color: #020617; color: #f8fafc; margin: 0; font-family: system
         detailRoot.innerHTML = `
             <!-- Columna Izquierda: Visualización de Imagen -->
             <div class="lg:col-span-5 flex flex-col gap-4">
-                <div class="w-full aspect-[3/4] overflow-hidden rounded-3xl bg-slate-900 border border-slate-800 shadow-md flex items-center justify-center p-4">
-                    <img id="main-product-img" loading="lazy" decoding="async" src="${displayImg}" alt="${product.nombre}" class="max-w-full max-h-full object-contain">
+                <div style="max-height: 420px; min-height: 280px;" class="w-full overflow-hidden rounded-3xl bg-slate-900 border border-slate-800 shadow-md flex items-center justify-center p-4">
+                    <img id="main-product-img" loading="lazy" decoding="async" src="${displayImg}" alt="${product.nombre}" style="max-height: 360px; width: auto; height: auto; object-fit: contain;" class="max-w-full max-h-full object-contain">
                 </div>
                 <div class="flex gap-2 justify-center">
                     <button onclick="document.getElementById('main-product-img').src='${displayImg}'" class="w-12 h-16 object-contain bg-slate-900 rounded-md border-2 border-cyan-500 cursor-pointer shadow-sm overflow-hidden flex items-center justify-center p-0.5">
